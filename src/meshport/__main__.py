@@ -5,8 +5,16 @@ from __future__ import annotations
 import argparse
 import sys
 import time
+from pathlib import Path
 
 from . import FORMATS, MeshportError, __version__, load, save
+
+
+def _same_file(src: Path, dst: Path) -> bool:
+    try:
+        return src.samefile(dst)  # includes hard links and symlinks
+    except FileNotFoundError:
+        return src.resolve() == dst.resolve()
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -18,6 +26,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--version", action="version", version=f"meshport {__version__}")
     args = ap.parse_args(argv)
     try:
+        if args.dst is not None and _same_file(Path(args.src), Path(args.dst)):
+            raise MeshportError("input and output are the same file; choose a different output path")
         start = time.perf_counter()
         scene = load(args.src)
         if args.dst is None:
