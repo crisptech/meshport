@@ -91,10 +91,13 @@ class _Reader:
         has_o = False
         group = ""
         for line in _text(data).splitlines():
-            head = line[:2]
-            if head == "f ":
-                parts = line.split()
-                if len(parts) < 4:
+            statement = line.split(None, 1)
+            if not statement:
+                continue
+            word = statement[0]
+            if word == "f":
+                parts = statement[1].split() if len(statement) == 2 else []
+                if len(parts) < 3:
                     continue  # a face needs three corners
                 if obj is None:
                     objects.append(group)
@@ -103,19 +106,18 @@ class _Reader:
                     marks.append((len(sizes), obj, material_slots.setdefault(material, len(material_slots)),
                                   smooth, len(v_lines), len(vt_lines), len(vn_lines)))
                     changed = False
-                corners.extend(parts[1:])
-                sizes.append(len(parts) - 1)
+                corners.extend(parts)
+                sizes.append(len(parts))
                 continue
             changed = True
-            if head == "v ":
+            if word == "v" and len(statement) == 2:
                 v_lines.append(line)
-            elif head == "vt":
+            elif word == "vt" and len(statement) == 2:
                 vt_lines.append(line)
-            elif head == "vn":
+            elif word == "vn" and len(statement) == 2:
                 vn_lines.append(line)
             else:
-                word, _, rest = line.strip().partition(" ")
-                rest = rest.strip()
+                rest = statement[1].rstrip() if len(statement) == 2 else ""
                 if word == "o":
                     has_o = True
                     objects.append(rest)
