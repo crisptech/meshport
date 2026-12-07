@@ -218,3 +218,14 @@ def test_obj_mtllib_outside_the_folder_rule_is_not_read(tmp_path, how):
     name = {"absolute": far.as_posix(), "two levels up": "../../far.mtl", "not an mtl": "../far.txt"}[how]
     (folder / "m.obj").write_text(f"mtllib {name}\n" + QUAD + "usemtl a\nf 1 2 3\n")
     assert meshport.load(folder / "m.obj").roots[0].materials[0].base_color[:3] == (0.8, 0.8, 0.8)
+
+
+@pytest.mark.parametrize("vertices, face", [
+    ("  v 0 0 0\nv 1 0 0\nv 0 1 0\n", "f 1 2 3\n"),
+    ("v 0 0 0\nv 1 0 0\nv 0 1 0\n", "\tf 1 2 3\n"),
+    ("v\t0 0 0\nv\t1 0 0\nv\t0 1 0\n", "f\t1 2 3\n"),
+])
+def test_obj_accepts_whitespace_around_keywords(vertices, face):
+    control = meshport.read(b"v 0 0 0\nv 1 0 0\nv 0 1 0\nf 1 2 3\n", "obj")
+    varied = meshport.read((vertices + face).encode(), "obj")
+    np.testing.assert_array_equal(world_triangles(varied), world_triangles(control))

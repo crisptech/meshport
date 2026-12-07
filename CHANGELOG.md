@@ -2,6 +2,10 @@
 
 Newest first. Each entry is dated by when it landed.
 
+## Unreleased
+
+- **Fixed: OBJ reading** now accepts indented statements and tabs between keywords and values without dropping vertices or faces. Contributed by [@kilisamemarisaaa](https://github.com/kilisamemarisaaa) in [#12](https://github.com/crisptech/meshport/pull/12).
+
 ## 2026-11-12: meshport 0.5.0, sharp edges, faster curves and rigs, and a hardening pass
 
 - **Fixed: shading from .blend files now matches Blender's.** Sharp edges split the shading (hard-surface models used to come out smeared across them), and so do edges three faces share and neighbours wound opposite ways; files from before Blender 4.1 follow Auto Smooth and its angle. Smooth normals are weighted by each face's angle at the vertex, as Blender weights them, instead of by face area. On six test objects saved by Blender 5.1, every corner normal now matches Blender's own to 1e-5; they used to be up to 150 degrees off (6.6 on a plain smooth sphere). Custom split normals and the Smooth by Angle modifier are still left out.
