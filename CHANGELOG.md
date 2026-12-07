@@ -2,9 +2,9 @@
 
 Newest first. Each entry is dated by when it landed.
 
-## 2026-12-07
+## Unreleased
 
-- **Fixed: OBJ reading** now accepts indented statements and tabs between keywords and values without dropping vertices or faces.
+- **Fixed: OBJ reading** now accepts indented statements and tabs between keywords and values without dropping vertices or faces. Contributed by [@kilisamemarisaaa](https://github.com/kilisamemarisaaa) in [#12](https://github.com/crisptech/meshport/pull/12).
 
 ## 2026-11-12: meshport 0.5.0, sharp edges, faster curves and rigs, and a hardening pass
 
