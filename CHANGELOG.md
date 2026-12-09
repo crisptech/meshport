@@ -4,7 +4,7 @@ Newest first. Each entry is dated by when it landed.
 
 ## Unreleased
 
-- **Fixed: OBJ faces that mix corner styles** (such as `f 1/1/1 2 3`, or a `v/vt/vn` face followed by a plain `f 1 3 4`) no longer come out as the wrong triangles. Each corner is read by itself when the corners of a file are not all written the same way.
+- **Fixed: OBJ faces that mix corner styles** (such as `f 1/1/1 2 3`, or a `v/vt/vn` face followed by a plain `f 1 3 4`) no longer come out as the wrong triangles. Each corner is read by itself when the corners of a file are not all written the same way. Contributed by [@dongheun89](https://github.com/dongheun89) in [#14](https://github.com/crisptech/meshport/pull/14).
 - **Fixed: the CLI no longer overwrites its input** when the output path is the same file, a hard link or a symlink to it. Contributed by [@friedman-max](https://github.com/friedman-max) in [#13](https://github.com/crisptech/meshport/pull/13).
 - **Fixed: OBJ reading** now accepts indented statements and tabs between keywords and values without dropping vertices or faces. Contributed by [@kilisamemarisaaa](https://github.com/kilisamemarisaaa) in [#12](https://github.com/crisptech/meshport/pull/12).
 
