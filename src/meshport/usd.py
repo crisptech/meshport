@@ -44,6 +44,7 @@ joints whose animation carries the weights.
 
 from __future__ import annotations
 
+import dataclasses
 import io
 import os
 import re
@@ -1089,7 +1090,7 @@ class _Builder:
             if mesh is None:
                 return None
             mat = self._bound_material(path) or self._display_material(path)
-            return mesh, [mat] if mat else []
+            return mesh, self._sided(path, [mat] if mat else [])
         points = st.attribute(path, "points")
         counts = st.attribute(path, "faceVertexCounts")
         indices = st.attribute(path, "faceVertexIndices")
@@ -1108,6 +1109,7 @@ class _Builder:
         face_of_corner = np.repeat(np.arange(n_faces), counts)
 
         slots, materials = self._face_materials(path, n_faces)
+        materials = self._sided(path, materials)
         normals = None
         for name in ("primvars:normals", "normals"):
             got = self._primvar(path, name, counts, indices, "vertex")
@@ -1242,6 +1244,22 @@ class _Builder:
             self.materials[key] = Material("displayColor", (*map(float, rgb), a),
                                            alpha_mode="BLEND" if a < 1 else "OPAQUE")
         return self.materials[key]
+
+    def _sided(self, path: str, materials: list[Material]) -> list[Material]:
+        """The materials of a prim, two-sided when the prim says ``doubleSided``. USD keeps the flag
+        on the geometry and meshport on the material, so a material shared with a one-sided prim is
+        copied (once) instead of changed."""
+        if not self.stage.attribute(path, "doubleSided"):
+            return materials
+        out = []
+        for mat in materials:
+            if not mat.double_sided:
+                key = ("double-sided", id(mat))
+                if key not in self.materials:
+                    self.materials[key] = dataclasses.replace(mat, double_sided=True)
+                mat = self.materials[key]
+            out.append(mat)
+        return out
 
     def _face_materials(self, path: str, n_faces: int):
         st = self.stage
