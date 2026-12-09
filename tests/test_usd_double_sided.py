@@ -161,3 +161,20 @@ def test_many_two_sided_meshes_each_keep_their_own_material(tmp_path):
         assert by_node[f"A{i}"] == ["default", f"X{i}"]
     assert all(m.double_sided for node, _world in back.walk() for m in node.materials)
 
+
+def test_a_cache_entry_left_by_a_freed_material_is_not_reused():
+    # What id reuse does, made certain: the cache holds an entry under this material's id that
+    # belongs to another material (one that was freed, in the file above).
+    from meshport.usd import _Builder, _Stage
+
+    builder = _Builder(_Stage(SHARED.encode(), None))
+    gone, here = Material("default"), Material("Y7")
+    stale = builder._sided("/Root/Leaf", [gone])[0]
+    builder.two_sided[id(here)] = builder.two_sided.pop(id(gone))
+
+    got = builder._sided("/Root/Leaf", [here])[0]
+
+    assert got is not stale
+    assert (got.name, got.double_sided) == ("Y7", True)
+    assert builder._sided("/Root/Leaf", [here])[0] is got, "the copy is still made once"
+
