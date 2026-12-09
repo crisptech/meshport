@@ -693,7 +693,7 @@ class _Builder:
         if reset:  # ignores the parents' transforms
             local = safe_inverse(parent_world) @ local
         self.nodes.spend()
-        node = Node(element_name(path), local)
+        node = Node(self._name(path), local)
         if self._animated_ops(path):
             self.animated.append((node, path, parent_world if reset else None))
         world = parent_world @ local
@@ -1142,7 +1142,7 @@ class _Builder:
             normals = normals[flip] if normals is not None else None
             uvs = [u[flip] for u in uvs]
             colors = colors[flip] if colors is not None else None
-        mesh = Mesh(element_name(path), points, sizes, corners,
+        mesh = Mesh(self._name(path), points, sizes, corners,
                     normals.astype(np.float64) if normals is not None else None, uvs,
                     colors, slots)
         try:
@@ -1211,6 +1211,12 @@ class _Builder:
 
     # -- materials
 
+    def _name(self, path: str) -> str:
+        """What a prim is called: its ``displayName`` when it has one, since a prim path holds only
+        ASCII letters, digits and underscores, and otherwise the last part of its path."""
+        shown = self.stage.prim_field(path, "displayName")
+        return shown if isinstance(shown, str) and shown else element_name(path)
+
     def _binding(self, path: str) -> str | None:
         """The material bound to a prim, directly or through an ancestor."""
         st = self.stage
@@ -1274,7 +1280,7 @@ class _Builder:
     def _material(self, path: str) -> Material:
         if path in self.materials:
             return self.materials[path]
-        mat = Material(element_name(path))
+        mat = Material(self._name(path))
         self.materials[path] = mat
         st = self.stage
         surface = None
@@ -1609,6 +1615,7 @@ class _LayerWriter:
                     "primChildren": usdcrate.TOKEN_VECTOR, "properties": usdcrate.TOKEN_VECTOR,
                     "defaultPrim": usdcrate.TOKEN, "upAxis": usdcrate.TOKEN, "metersPerUnit": usdcrate.DOUBLE,
                     "interpolation": usdcrate.TOKEN, "kind": usdcrate.TOKEN, "documentation": usdcrate.STRING,
+                    "displayName": usdcrate.STRING,
                     "elementSize": usdcrate.INT, "timeCodesPerSecond": usdcrate.DOUBLE,
                     "framesPerSecond": usdcrate.DOUBLE, "startTimeCode": usdcrate.DOUBLE,
                     "endTimeCode": usdcrate.DOUBLE}[name]
@@ -1665,9 +1672,16 @@ class _LayerWriter:
         if name not in props:
             self.set(spec, "properties", props + [name])
 
-    def prim(self, parent: str, name: str, type_name: str) -> str:
+    def prim(self, parent: str, name: str, type_name: str, shown: str | None = None) -> str:
+        """A new prim. *shown* is the name the scene gave it: when the prim name had to differ
+        (another alphabet, a space, a name used twice), it is kept as the prim's ``displayName``."""
         path = child_path(parent, name)
-        self.spec(path, SPEC_PRIM, specifier="def", typeName=type_name)
+        spec = self.spec(path, SPEC_PRIM, specifier="def", typeName=type_name)
+        # A NUL ends a string in the crate's string table, and every string after it would then
+        # be read one place off, so it is left out of the name; the rest of the name is kept.
+        shown = (shown or "").replace("\x00", "")
+        if shown and shown != name:
+            self.set(spec, "displayName", shown)
         parent_spec = self.layer.specs[parent]
         if "primChildren" in parent_spec.fields:
             parent_spec.fields["primChildren"].append(name)  # (typed holds the same list)
@@ -1706,16 +1720,17 @@ class _LayerWriter:
             name = _prim_name(node.name, taken, "node")
             has_mesh = node.mesh is not None and len(node.mesh.corners) > 0
             if has_mesh and not node.children:
-                path = self.prim(parent, name, "Mesh")
+                path = self.prim(parent, name, "Mesh", node.name)
                 self._xform(path, node)
                 self._mesh(path, node.mesh, node.materials)
                 self.mesh_prims[id(node)] = path
                 continue
-            path = self.prim(parent, name, "Xform")
+            path = self.prim(parent, name, "Xform", node.name)
             self._xform(path, node)
             kids: set[str] = set()
             if has_mesh:  # a mesh can't have mesh children in USD: it goes in a child of its own
-                mesh_path = self.prim(path, _prim_name(node.mesh.name or "mesh", kids, "mesh"), "Mesh")
+                mesh_path = self.prim(path, _prim_name(node.mesh.name or "mesh", kids, "mesh"), "Mesh",
+                                      node.mesh.name)
                 self._mesh(mesh_path, node.mesh, node.materials)
                 self.mesh_prims[id(node)] = mesh_path
             todo.extend((path, child, kids) for child in reversed(node.children))
@@ -1942,7 +1957,7 @@ class _LayerWriter:
             return self.materials[id(mat)]
         if self.looks is None:
             self.looks = self.prim("/Root", "Materials", "Scope")
-        path = self.prim(self.looks, _prim_name(mat.name, self.mat_names, "material"), "Material")
+        path = self.prim(self.looks, _prim_name(mat.name, self.mat_names, "material"), "Material", mat.name)
         self.materials[id(mat)] = path
         shader = self.prim(path, "PreviewSurface", "Shader")
         self.attr(shader, "info:id", "token", "UsdPreviewSurface", uniform=True)
