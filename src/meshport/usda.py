@@ -577,6 +577,8 @@ def _write_prim(layer: Layer, top: str, out: list[str], depth: int) -> None:
             meta.append(f'{pad}    prepend apiSchemas = [{", ".join(_quote(s) for s in f["apiSchemas"].items())}]')
         if "kind" in f:
             meta.append(f"{pad}    kind = {_quote(f['kind'])}")
+        if "displayName" in f:
+            meta.append(f"{pad}    displayName = {_quote(f['displayName'])}")
         out.append(head + (" (" if meta else ""))
         if meta:
             out += meta
