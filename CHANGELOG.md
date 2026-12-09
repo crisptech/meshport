@@ -5,6 +5,8 @@ Newest first. Each entry is dated by when it landed.
 ## Unreleased
 
 - **Fixed: USD files read back two-sided materials.** A mesh's `doubleSided` flag, which meshport already wrote, is now read, so leaves, cloth and paper stay two-sided through a USDA, USDC or USDZ round trip.
+- **Fixed: USD files keep names in any alphabet.** A name a USD prim path cannot hold (`日本語`, `Tür 1`, or one used twice) is written as the prim's `displayName` and read back from it, for objects, meshes and materials, where it used to come back as `___` or `T_r_1`.
+- **Fixed: glTF emissive colors above 1** retain their brightness and color when read or written using `KHR_materials_emissive_strength`. Contributed by [@friedman-max](https://github.com/friedman-max) in [#15](https://github.com/crisptech/meshport/pull/15).
 - **Fixed: OBJ faces that mix corner styles** (such as `f 1/1/1 2 3`, or a `v/vt/vn` face followed by a plain `f 1 3 4`) no longer come out as the wrong triangles. Each corner is read by itself when the corners of a file are not all written the same way. Contributed by [@dongheun89](https://github.com/dongheun89) in [#14](https://github.com/crisptech/meshport/pull/14).
 - **Fixed: the CLI no longer overwrites its input** when the output path is the same file, a hard link or a symlink to it. Contributed by [@friedman-max](https://github.com/friedman-max) in [#13](https://github.com/crisptech/meshport/pull/13).
 - **Fixed: OBJ reading** now accepts indented statements and tabs between keywords and values without dropping vertices or faces. Contributed by [@kilisamemarisaaa](https://github.com/kilisamemarisaaa) in [#12](https://github.com/crisptech/meshport/pull/12).
