@@ -1677,6 +1677,9 @@ class _LayerWriter:
         (another alphabet, a space, a name used twice), it is kept as the prim's ``displayName``."""
         path = child_path(parent, name)
         spec = self.spec(path, SPEC_PRIM, specifier="def", typeName=type_name)
+        # A NUL ends a string in the crate's string table, and every string after it would then
+        # be read one place off, so it is left out of the name; the rest of the name is kept.
+        shown = (shown or "").replace("\x00", "")
         if shown and shown != name:
             self.set(spec, "displayName", shown)
         parent_spec = self.layer.specs[parent]

@@ -80,3 +80,19 @@ def test_display_name_from_another_writer_is_read(tmp_path):
     )
 
     assert [node.name for node in _mesh_nodes(meshport.load(path))] == ["扉", "Mesh_002"]
+
+
+@pytest.mark.parametrize("fmt", USD)
+def test_a_nul_in_a_name_is_dropped_and_the_names_after_it_stay_in_place(fmt):
+    # In the crate formats a NUL split the string table, so every later string read one place off.
+    names = ["A", "x\x00y", "B", "\x00", "C"]
+    scene = Scene([Node("Root", np.eye(4), None, [],
+                        [Node(n, np.eye(4), _triangle(), [Material("mat " + n)]) for n in names])])
+
+    back = meshport.read(meshport.write(scene, fmt), fmt)
+
+    nodes = _mesh_nodes(back)
+    assert [node.name for node in nodes] == ["A", "xy", "B", "_", "C"]
+    assert [node.materials[0].name for node in nodes] == ["mat A", "mat xy", "mat B", "mat ", "mat C"]
+    assert all("\x00" not in node.name + node.materials[0].name for node in nodes)
+
