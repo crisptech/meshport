@@ -354,6 +354,9 @@ def _corner_indices(tokens: list[str]) -> tuple[np.ndarray, np.ndarray | None, n
         if slashes == 0:
             return np.array(tokens, dtype=object).astype(np.int64), None, None
         doubles = joined.count("//")
+        # the quick ways below read every corner the same way, so they need every corner written
+        # the same way: equal totals alone also fit a file mixing 1/1/1 corners with plain ones
+        slashes = slashes if len({token.count("/") for token in tokens}) == 1 else -1
         if slashes == n and doubles == 0:
             t = np.array(joined.replace("/", " ").split(), dtype=object).astype(np.int64).reshape(n, 2)
             return t[:, 0], t[:, 1], None
