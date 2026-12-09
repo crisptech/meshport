@@ -116,3 +116,48 @@ def test_a_material_shared_with_a_one_sided_prim_is_not_changed(tmp_path):
     assert leaf[0] is ball[0], "the two-sided copy is made once"
     assert {m.name for m in (*leaf, *wall, *ball)} == {"cloth"}
     assert leaf[0].base_color[:3] == pytest.approx((0.2, 0.4, 0.6))
+
+
+def test_many_two_sided_meshes_each_keep_their_own_material(tmp_path):
+    # A<i> has no binding of its own and one GeomSubset, so the reader makes a "default" material
+    # for it that nothing else keeps. B<i> binds Y<i>. A two-sided copy made for one of those
+    # short-lived defaults must not be handed to a later material that happens to get its id.
+    pairs = 200
+    mesh = (
+        "        uniform bool doubleSided = true\n"
+        "        int[] faceVertexCounts = [3, 3]\n"
+        "        int[] faceVertexIndices = [0, 1, 2, 0, 2, 3]\n"
+        "        point3f[] points = [(0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0)]\n"
+    )
+    prims, looks = [], []
+    for i in range(pairs):
+        prims.append(
+            f'    def Mesh "A{i}"\n    {{\n{mesh}'
+            f'        def GeomSubset "part" (\n            prepend apiSchemas = ["MaterialBindingAPI"]\n        )\n'
+            "        {\n"
+            '            uniform token elementType = "face"\n'
+            "            int[] indices = [1]\n"
+            f"            rel material:binding = </Root/Looks/X{i}>\n"
+            "        }\n    }\n"
+        )
+        prims.append(
+            f'    def Mesh "B{i}" (\n        prepend apiSchemas = ["MaterialBindingAPI"]\n    )\n    {{\n{mesh}'
+            f"        rel material:binding = </Root/Looks/Y{i}>\n    }}\n"
+        )
+        looks.append(f'        def Material "X{i}"\n        {{\n        }}\n')
+        looks.append(f'        def Material "Y{i}"\n        {{\n        }}\n')
+    path = tmp_path / "pairs.usda"
+    path.write_text(
+        '#usda 1.0\n(\n    defaultPrim = "Root"\n)\n\ndef Xform "Root"\n{\n' + "".join(prims)
+        + '    def Scope "Looks"\n    {\n' + "".join(looks) + "    }\n}\n"
+    )
+
+    back = meshport.load(path)
+
+    by_node = {node.name: [m.name for m in node.materials] for node, _world in back.walk() if node.mesh is not None}
+    assert len(by_node) == 2 * pairs
+    for i in range(pairs):
+        assert by_node[f"B{i}"] == [f"Y{i}"]
+        assert by_node[f"A{i}"] == ["default", f"X{i}"]
+    assert all(m.double_sided for node, _world in back.walk() for m in node.materials)
+

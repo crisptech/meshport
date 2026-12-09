@@ -625,6 +625,7 @@ class _Builder:
     def __init__(self, stage: _Stage):
         self.stage = stage
         self.materials: dict[str, Material] = {}
+        self.two_sided: dict[int, tuple[Material, Material]] = {}  # see _sided
         self.images: dict[tuple, Image | None] = {}
         self.uv_names: dict[str, str] = {}  # material path -> the UV set its textures read
         self.animated: list[tuple[Node, str, np.ndarray | None]] = []  # (node, prim, parent world if reset)
@@ -1254,10 +1255,12 @@ class _Builder:
         out = []
         for mat in materials:
             if not mat.double_sided:
-                key = ("double-sided", id(mat))
-                if key not in self.materials:
-                    self.materials[key] = dataclasses.replace(mat, double_sided=True)
-                mat = self.materials[key]
+                # Keyed by identity, so the entry holds the original too: an id is only unique
+                # while its object is alive, and a freed material's id can be given to another.
+                entry = self.two_sided.get(id(mat))
+                if entry is None or entry[0] is not mat:
+                    entry = self.two_sided[id(mat)] = (mat, dataclasses.replace(mat, double_sided=True))
+                mat = entry[1]
             out.append(mat)
         return out
 
