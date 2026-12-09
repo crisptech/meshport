@@ -49,6 +49,7 @@ _JSON_CHUNK, _BIN_CHUNK = 0x4E4F534A, 0x004E4942
 _COMPONENT = {5120: np.int8, 5121: np.uint8, 5122: np.int16, 5123: np.uint16, 5125: np.uint32, 5126: np.float32}
 _WIDTH = {"SCALAR": 1, "VEC2": 2, "VEC3": 3, "VEC4": 4, "MAT2": 4, "MAT3": 9, "MAT4": 16}
 MAX_ACCESSOR_VALUES = 1 << 28  # values a file's accessors may hold in all, plus 4 per byte of its buffers
+_EMISSIVE_STRENGTH = "KHR_materials_emissive_strength"
 _UNSUPPORTED = {"KHR_draco_mesh_compression": "Draco", "EXT_meshopt_compression": "meshopt",
                 "KHR_meshopt_compression": "meshopt"}
 
@@ -508,11 +509,12 @@ class _Reader:
         else:
             data = self._list("materials")[i]
             pbr = data.get("pbrMetallicRoughness", {})
+            strength = float(data.get("extensions", {}).get(_EMISSIVE_STRENGTH, {}).get("emissiveStrength", 1.0))
             mat = Material(data.get("name", f"material{i}"),
                            tuple(pbr.get("baseColorFactor", (1.0, 1.0, 1.0, 1.0))),
                            self._image(pbr.get("baseColorTexture")),
                            float(pbr.get("metallicFactor", 1.0)), float(pbr.get("roughnessFactor", 1.0)),
-                           tuple(data.get("emissiveFactor", (0.0, 0.0, 0.0))),
+                           tuple(c * strength for c in data.get("emissiveFactor", (0.0, 0.0, 0.0))),
                            self._image(data.get("emissiveTexture")), self._image(data.get("normalTexture")),
                            bool(data.get("doubleSided", False)), data.get("alphaMode", "OPAQUE"))
         self._materials[i] = mat
@@ -869,7 +871,13 @@ class _Writer:
         if tex is not None:
             pbr["baseColorTexture"] = {"index": tex}
         if any(mat.emissive):
-            out["emissiveFactor"] = [float(np.clip(c, 0, 1)) for c in mat.emissive]
+            strength = float(max(1.0, *mat.emissive))
+            out["emissiveFactor"] = [float(np.clip(c / strength, 0, 1)) for c in mat.emissive]
+            if strength > 1:
+                out.setdefault("extensions", {})[_EMISSIVE_STRENGTH] = {"emissiveStrength": strength}
+                used = self.doc.setdefault("extensionsUsed", [])
+                if _EMISSIVE_STRENGTH not in used:
+                    used.append(_EMISSIVE_STRENGTH)
         tex = self._texture(mat.emissive_texture)
         if tex is not None:
             out["emissiveTexture"] = {"index": tex}
