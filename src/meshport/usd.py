@@ -1377,8 +1377,13 @@ class _Builder:
                     file_value, site = st.attribute(prim, "inputs:file", with_site=True)
                     if file_value:
                         self._remember_uv(shader, prim)
-                        # the texture's scale is the factor its colors are multiplied by
+                        # the texture's scale is the factor its colors are multiplied by; an input
+                        # fed by one channel (opacity from outputs:a) takes that channel's factor
                         scale = st.attribute(prim, "inputs:scale")
+                        channel = "rgba".find(prop.removeprefix("outputs:")) if len(prop) == 9 else -1
+                        if scale is not None and channel >= 0:
+                            factors = np.asarray(scale, np.float64).ravel()
+                            scale = float(factors[channel]) if channel < len(factors) else None
                         return scale, (str(file_value), site.source if site else None)
                 return None, None
         return None, None
