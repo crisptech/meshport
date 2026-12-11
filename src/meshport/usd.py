@@ -1325,8 +1325,8 @@ class _Builder:
             mat.base_color = (1.0, 1.0, 1.0, 1.0)
         if tex is not None:
             mat.base_color_texture = self._image(*tex)
-        opacity, op_tex = self._input(shader, "opacity")
-        threshold, _ = self._input(shader, "opacityThreshold")
+        opacity, op_tex = self._input(shader, "opacity", scalar=True)
+        threshold, _ = self._input(shader, "opacityThreshold", scalar=True)
         if opacity is not None:
             mat.base_color = (*mat.base_color[:3], float(np.asarray(opacity).ravel()[0]))
         if threshold is not None and float(np.asarray(threshold).ravel()[0]) > 0:
@@ -1334,7 +1334,7 @@ class _Builder:
         elif mat.base_color[3] < 1 or op_tex is not None:
             mat.alpha_mode = "BLEND"
         for key, attr in (("metallic", "metallic"), ("roughness", "roughness")):
-            v, _ = self._input(shader, key)
+            v, _ = self._input(shader, key, scalar=True)
             if v is not None:
                 setattr(mat, attr, float(np.asarray(v).ravel()[0]))
         emissive, em_tex = self._input(shader, "emissiveColor")
@@ -1362,8 +1362,10 @@ class _Builder:
             return prim, prop
         return None
 
-    def _input(self, shader: str, name: str):
-        """(value, texture) for a shader input: a value, or a texture it's connected to."""
+    def _input(self, shader: str, name: str, scalar: bool = False):
+        """(value, texture) for a shader input: a value, or a texture it's connected to.
+        ``scalar``: the input is one number (opacity, metallic, roughness), so a texture's scale
+        is cut down to the factor of the channel the input is fed by."""
         st = self.stage
         attr = f"inputs:{name}"
         prim, prop = shader, attr
@@ -1379,6 +1381,13 @@ class _Builder:
                         self._remember_uv(shader, prim)
                         # the texture's scale is the factor its colors are multiplied by
                         scale = st.attribute(prim, "inputs:scale")
+                        if scalar and scale is not None:
+                            # one number from one channel (opacity from outputs:a) takes that
+                            # channel's factor. A scale with no number for the channel (a float3
+                            # scale and outputs:a) leaves it as it is: a factor of 1
+                            factors = np.asarray(scale, np.float64).ravel()
+                            channel = max("rgba".find(prop.removeprefix("outputs:")), 0) if len(prop) == 9 else 0
+                            scale = float(factors[channel]) if channel < len(factors) else 1.0
                         return scale, (str(file_value), site.source if site else None)
                 return None, None
         return None, None
