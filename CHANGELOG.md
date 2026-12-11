@@ -4,7 +4,7 @@ Newest first. Each entry is dated by when it landed.
 
 ## Unreleased
 
-- **Fixed: USD files read back the opacity of a see-through material that has a texture.** The opacity was taken from the red part of the colour, so a half-transparent green material came back invisible and a red one solid. It is now read from the alpha factor of the texture, as GLB and FBX already did.
+- **Fixed: USD files read back the opacity of a see-through material that has a texture.** The opacity was taken from the red part of the colour, so a half-transparent green material came back invisible and a red one solid. It is now read from the alpha factor of the texture, as GLB and FBX already did. Contributed by [@dongheun89](https://github.com/dongheun89) in [#18](https://github.com/crisptech/meshport/pull/18).
 - **Fixed: USD files read back two-sided materials.** A mesh's `doubleSided` flag, which meshport already wrote, is now read, so leaves, cloth and paper stay two-sided through a USDA, USDC or USDZ round trip. Contributed by [@dongheun89](https://github.com/dongheun89) in [#16](https://github.com/crisptech/meshport/pull/16).
 - **Fixed: USD files keep names in any alphabet.** A name a USD prim path cannot hold (`日本語`, `Tür 1`, or one used twice) is written as the prim's `displayName` and read back from it, for objects, meshes and materials, where it used to come back as `___` or `T_r_1`. Contributed by [@dongheun89](https://github.com/dongheun89) in [#17](https://github.com/crisptech/meshport/pull/17).
 - **Fixed: glTF emissive colors above 1** retain their brightness and color when read or written using `KHR_materials_emissive_strength`. Contributed by [@friedman-max](https://github.com/friedman-max) in [#15](https://github.com/crisptech/meshport/pull/15).
