@@ -122,6 +122,7 @@ class Material:
     normal_texture: Image | None = None
     double_sided: bool = False
     alpha_mode: str = "OPAQUE"  # OPAQUE, MASK or BLEND, as in glTF
+    alpha_cutoff: float = 0.5  # Only used in MASK mode.
 
 
 @dataclass(eq=False)

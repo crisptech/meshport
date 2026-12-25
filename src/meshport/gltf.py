@@ -517,6 +517,8 @@ class _Reader:
                            tuple(c * strength for c in data.get("emissiveFactor", (0.0, 0.0, 0.0))),
                            self._image(data.get("emissiveTexture")), self._image(data.get("normalTexture")),
                            bool(data.get("doubleSided", False)), data.get("alphaMode", "OPAQUE"))
+            if mat.alpha_mode == "MASK" and "alphaCutoff" in data:
+                mat.alpha_cutoff = float(data["alphaCutoff"])
         self._materials[i] = mat
         return mat
 
@@ -886,6 +888,8 @@ class _Writer:
             out["normalTexture"] = {"index": tex}
         if mat.alpha_mode != "OPAQUE":
             out["alphaMode"] = mat.alpha_mode
+        if mat.alpha_mode == "MASK" and mat.alpha_cutoff != 0.5:
+            out["alphaCutoff"] = float(mat.alpha_cutoff)
         if mat.double_sided:
             out["doubleSided"] = True
         self._arr("materials").append(out)
