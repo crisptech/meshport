@@ -412,7 +412,9 @@ class _Reader:
             pos = self.accessor(attrs["POSITION"]).astype(np.float64)
             if not np.isfinite(pos).all():
                 raise MeshportError("This glTF file is damaged (a position isn't a number)")
-            pos_key = attrs["POSITION"]
+            # Shared base positions can have different morph displacements per primitive.
+            target_specs = prim.get("targets", [])
+            pos_key = attrs["POSITION"], tuple(t.get("POSITION") for t in target_specs)
             idx = _whole(self.accessor(prim["indices"]).ravel(), "a mesh's indices") if "indices" in prim \
                 else np.arange(len(pos), dtype=np.int64)
             tris = _to_triangles(idx, mode)
@@ -437,7 +439,7 @@ class _Reader:
                     c = np.hstack([c, np.ones((len(c), 1))])
                 colors = c[corner_vertex]
             targets = []
-            for t in prim.get("targets", []):
+            for t in target_specs:
                 offsets = self.accessor(t["POSITION"]).astype(np.float64) if "POSITION" in t else np.zeros_like(pos)
                 shift = self.accessor(t["NORMAL"]).astype(np.float64) if "NORMAL" in t else None
                 if offsets.shape != pos.shape or (shift is not None and shift.shape != pos.shape):
@@ -550,7 +552,7 @@ def _merge_parts(name: str, parts: list) -> tuple[Mesh, tuple[np.ndarray, np.nda
     skinned = all(p[8] is not None for p in parts)
     width = max(p[8][0].shape[1] for p in parts) if skinned else 0
     joints, weights = [], []
-    offsets: dict[int, int] = {}  # primitives often share one vertex buffer: store it once
+    offsets: dict[tuple[int, tuple[int | None, ...]], int] = {}
     total = 0
     for key, pos, tris, nrm, uv, col, slot, targets, influence in parts:
         if key not in offsets:

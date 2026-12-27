@@ -50,6 +50,38 @@ def _glb(doc: dict, blob: bytes) -> bytes:
     return struct.pack("<4sII", b"glTF", 2, 12 + len(body)) + body
 
 
+@pytest.mark.parametrize("second_target", [1, 2])
+def test_primitives_with_shared_positions_keep_their_morph_offsets(second_target):
+    positions = np.array([[0, 0, 0], [1, 0, 0], [0, 1, 0]], dtype="<f4")
+    first_offsets = np.tile(np.array([0, 0, 1], dtype="<f4"), (3, 1))
+    second_offsets = np.tile(np.array([0, 0, 2], dtype="<f4"), (3, 1))
+    arrays = [positions, first_offsets, second_offsets]
+    blob = b"".join(array.tobytes() for array in arrays)
+    stride = positions.nbytes
+    doc = _doc(
+        scenes=[{"nodes": [0]}],
+        nodes=[{"mesh": 0}],
+        meshes=[{"primitives": [
+            {"attributes": {"POSITION": 0}, "targets": [{"POSITION": 1}]},
+            {"attributes": {"POSITION": 0}, "targets": [{"POSITION": second_target}]},
+        ]}],
+        buffers=[{"byteLength": len(blob)}],
+        bufferViews=[{"buffer": 0, "byteOffset": i * stride, "byteLength": stride} for i in range(3)],
+        accessors=[
+            {"bufferView": i, "componentType": 5126, "count": 3, "type": "VEC3",
+             "min": array.min(axis=0).tolist(), "max": array.max(axis=0).tolist()}
+            for i, array in enumerate(arrays)
+        ],
+    )
+
+    scene = gltf.read(_glb(doc, blob))
+    for result in (scene, gltf.read(gltf.write(scene))):
+        mesh = result.roots[0].mesh
+        offsets = mesh.targets[0].positions[mesh.corners]
+        np.testing.assert_array_equal(offsets, np.concatenate([first_offsets, arrays[second_target]]))
+    assert len(scene.roots[0].mesh.positions) == (3 if second_target == 1 else 6)
+
+
 def test_interleaved_strip_and_sparse():
     # 4 vertices interleaved as position + uv (20 bytes each), drawn as a triangle strip,
     # with a sparse accessor moving vertex 3 up.
