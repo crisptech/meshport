@@ -110,16 +110,28 @@ class Image:
         return sniff_mime(self.data) if self.data else None
 
 
+@dataclass(frozen=True)
+class TextureSampler:
+    """glTF wrapping and filtering for one use of an image. An unset filter is automatic."""
+    wrap_s: int = 10497  # REPEAT
+    wrap_t: int = 10497
+    mag_filter: int | None = None
+    min_filter: int | None = None
+
+
 @dataclass(eq=False)
 class Material:
     name: str
     base_color: tuple[float, float, float, float] = (0.8, 0.8, 0.8, 1.0)
     base_color_texture: Image | None = None
+    base_color_sampler: TextureSampler | None = field(default=None, kw_only=True)
     metallic: float = 0.0
     roughness: float = 0.5
     emissive: tuple[float, float, float] = (0.0, 0.0, 0.0)
     emissive_texture: Image | None = None
+    emissive_sampler: TextureSampler | None = field(default=None, kw_only=True)
     normal_texture: Image | None = None
+    normal_sampler: TextureSampler | None = field(default=None, kw_only=True)
     double_sided: bool = False
     alpha_mode: str = "OPAQUE"  # OPAQUE, MASK or BLEND, as in glTF
 

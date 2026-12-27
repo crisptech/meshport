@@ -39,6 +39,7 @@ from .scene import (
     Node,
     Scene,
     Skin,
+    TextureSampler,
     linked_path,
     node_budget,
     read_image_file,
@@ -50,6 +51,8 @@ _COMPONENT = {5120: np.int8, 5121: np.uint8, 5122: np.int16, 5123: np.uint16, 51
 _WIDTH = {"SCALAR": 1, "VEC2": 2, "VEC3": 3, "VEC4": 4, "MAT2": 4, "MAT3": 9, "MAT4": 16}
 MAX_ACCESSOR_VALUES = 1 << 28  # values a file's accessors may hold in all, plus 4 per byte of its buffers
 _EMISSIVE_STRENGTH = "KHR_materials_emissive_strength"
+_AUTO_SAMPLER = TextureSampler()  # glTF without a sampler: repeat and let the renderer choose the filters
+_LINEAR_SAMPLER = TextureSampler(mag_filter=9729, min_filter=9987)  # existing export default for other formats
 _UNSUPPORTED = {"KHR_draco_mesh_compression": "Draco", "EXT_meshopt_compression": "meshopt",
                 "KHR_meshopt_compression": "meshopt"}
 
@@ -473,18 +476,36 @@ class _Reader:
             k += 1
         return (np.hstack(joints), np.hstack(weights)) if joints else None
 
-    def _image(self, tex_info: dict | None) -> Image | None:
+    def _sampler(self, index: object) -> TextureSampler:
+        if index is None:
+            return _AUTO_SAMPLER
+        samplers = self._list("samplers")
+        if isinstance(index, float) and index.is_integer():  # glTF allows 0.0 for an integer
+            index = int(index)
+        if type(index) is not int or not 0 <= index < len(samplers):
+            raise MeshportError("This glTF texture has an invalid sampler index")
+        data = samplers[index]
+        sampler = TextureSampler(data.get("wrapS", 10497), data.get("wrapT", 10497),
+                                 data.get("magFilter"), data.get("minFilter"))
+        wraps = (33071, 33648, 10497)
+        if (sampler.wrap_s not in wraps or sampler.wrap_t not in wraps
+                or sampler.mag_filter not in (None, 9728, 9729)
+                or sampler.min_filter not in (None, 9728, 9729, 9984, 9985, 9986, 9987)):
+            raise MeshportError("This glTF sampler has an invalid wrapping mode or filter")
+        return sampler
+
+    def _texture(self, tex_info: dict | None) -> tuple[Image | None, TextureSampler | None]:
         if not tex_info or "index" not in tex_info:
-            return None
+            return None, None
         textures = self._list("textures")
         if tex_info["index"] >= len(textures):
-            return None
+            return None, None
         tex = textures[tex_info["index"]]
         source = tex.get("source")
         for ext in tex.get("extensions", {}).values():  # KHR_texture_basisu, EXT_texture_webp, ...
             source = ext.get("source", source) if source is None else source
         if source is None:
-            return None
+            return None, None
         if source not in self._images:
             img = self._list("images")[source]
             name = img.get("name") or Path(unquote(img.get("uri", ""))).stem or f"image{source}"
@@ -499,7 +520,7 @@ class _Reader:
                 self._images[source] = Image(name, data, path)
             except MeshportError:
                 self._images[source] = Image(name, None, unquote(img.get("uri", "")) or None)
-        return self._images[source]
+        return self._images[source], self._sampler(tex.get("sampler"))
 
     def _material(self, i: int) -> Material:
         if i in self._materials:
@@ -510,13 +531,16 @@ class _Reader:
             data = self._list("materials")[i]
             pbr = data.get("pbrMetallicRoughness", {})
             strength = float(data.get("extensions", {}).get(_EMISSIVE_STRENGTH, {}).get("emissiveStrength", 1.0))
+            base, base_sampler = self._texture(pbr.get("baseColorTexture"))
+            emissive, emissive_sampler = self._texture(data.get("emissiveTexture"))
+            normal, normal_sampler = self._texture(data.get("normalTexture"))
             mat = Material(data.get("name", f"material{i}"),
                            tuple(pbr.get("baseColorFactor", (1.0, 1.0, 1.0, 1.0))),
-                           self._image(pbr.get("baseColorTexture")),
+                           base,
                            float(pbr.get("metallicFactor", 1.0)), float(pbr.get("roughnessFactor", 1.0)),
                            tuple(c * strength for c in data.get("emissiveFactor", (0.0, 0.0, 0.0))),
-                           self._image(data.get("emissiveTexture")), self._image(data.get("normalTexture")),
-                           bool(data.get("doubleSided", False)), data.get("alphaMode", "OPAQUE"))
+                           emissive, normal, bool(data.get("doubleSided", False)), data.get("alphaMode", "OPAQUE"),
+                           base_color_sampler=base_sampler, emissive_sampler=emissive_sampler, normal_sampler=normal_sampler)
         self._materials[i] = mat
         return mat
 
@@ -625,6 +649,8 @@ class _Writer:
         self.meshes: dict[tuple, int] = {}
         self.materials: dict[int, int] = {}
         self.images: dict[int, int | None] = {}
+        self.samplers: dict[TextureSampler, int] = {}
+        self.textures: dict[tuple[int, TextureSampler], int] = {}
         self.nodes: dict[int, int] = {}
         self.animated = {id(c.node) for a in scene.animations for c in a.channels if c.path in PATHS}
         in_scene = {id(n) for n, _ in scene.walk()}
@@ -867,7 +893,7 @@ class _Writer:
         pbr = {"baseColorFactor": [float(np.clip(c, 0, 1)) for c in mat.base_color],
                "metallicFactor": float(mat.metallic), "roughnessFactor": float(mat.roughness)}
         out = {"name": mat.name, "pbrMetallicRoughness": pbr}
-        tex = self._texture(mat.base_color_texture)
+        tex = self._texture(mat.base_color_texture, mat.base_color_sampler)
         if tex is not None:
             pbr["baseColorTexture"] = {"index": tex}
         if any(mat.emissive):
@@ -878,10 +904,10 @@ class _Writer:
                 used = self.doc.setdefault("extensionsUsed", [])
                 if _EMISSIVE_STRENGTH not in used:
                     used.append(_EMISSIVE_STRENGTH)
-        tex = self._texture(mat.emissive_texture)
+        tex = self._texture(mat.emissive_texture, mat.emissive_sampler)
         if tex is not None:
             out["emissiveTexture"] = {"index": tex}
-        tex = self._texture(mat.normal_texture)
+        tex = self._texture(mat.normal_texture, mat.normal_sampler)
         if tex is not None:
             out["normalTexture"] = {"index": tex}
         if mat.alpha_mode != "OPAQUE":
@@ -892,7 +918,18 @@ class _Writer:
         self.materials[id(mat)] = len(self.doc["materials"]) - 1
         return self.materials[id(mat)]
 
-    def _texture(self, image: Image | None) -> int | None:
+    def _sampler(self, sampler: TextureSampler) -> int:
+        if sampler not in self.samplers:
+            data = {"wrapS": sampler.wrap_s, "wrapT": sampler.wrap_t}
+            if sampler.mag_filter is not None:
+                data["magFilter"] = sampler.mag_filter
+            if sampler.min_filter is not None:
+                data["minFilter"] = sampler.min_filter
+            self._arr("samplers").append(data)
+            self.samplers[sampler] = len(self.doc["samplers"]) - 1
+        return self.samplers[sampler]
+
+    def _texture(self, image: Image | None, sampler: TextureSampler | None) -> int | None:
         if image is None or not image.data:
             return None
         if id(image) not in self.images:
@@ -903,11 +940,19 @@ class _Writer:
                 self.images[id(image)] = None
             else:
                 self._arr("images").append({"name": image.name, "mimeType": mime, "bufferView": self._view(data)})
-                if not self.doc.get("samplers"):
-                    self.doc["samplers"] = [{"magFilter": 9729, "minFilter": 9987, "wrapS": 10497, "wrapT": 10497}]
-                self._arr("textures").append({"sampler": 0, "source": len(self.doc["images"]) - 1})
-                self.images[id(image)] = len(self.doc["textures"]) - 1
-        return self.images[id(image)]
+                self.images[id(image)] = len(self.doc["images"]) - 1
+        source = self.images[id(image)]
+        if source is None:
+            return None
+        sampler = sampler or _LINEAR_SAMPLER
+        key = (source, sampler)
+        if key not in self.textures:
+            texture = {"source": source}
+            if sampler != _AUTO_SAMPLER:
+                texture["sampler"] = self._sampler(sampler)
+            self._arr("textures").append(texture)
+            self.textures[key] = len(self.doc["textures"]) - 1
+        return self.textures[key]
 
 
 def _to_png(data: bytes) -> tuple[bytes | None, str | None]:
