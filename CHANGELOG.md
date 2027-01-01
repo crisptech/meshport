@@ -2,6 +2,12 @@
 
 Newest first. Each entry is dated by when it landed.
 
+## 2027-01-01
+
+### Fixed
+
+- Binary STL writes each triangle's colour in its attribute bytes (VisCAM), so coloured parts no longer come back grey.
+
 ## 2026-12-26: meshport 0.6.0, STL, 3MF, PLY, OFF and COLLADA, and CAD parts in less memory
 
 ### Added
