@@ -129,6 +129,26 @@ def _read(text: str, tmp_path=None, mtl: str | None = None) -> meshport.Scene:
 QUAD = "v 0 0 0\nv 1 0 0\nv 1 1 0\nv 0 1 0\n"
 
 
+def test_a_mesh_without_a_material_does_not_take_the_one_written_before_it(tmp_path):
+    """OBJ keeps a material until the next is named: a bare mesh after a painted one gets one of its own."""
+    from conftest import cube
+
+    from meshport import Material, Node, Scene
+    bare = cube()
+    bare.face_materials = None
+    moved = np.eye(4)
+    moved[:3, 3] = (5, 0, 0)
+    red, blue = Material("red", (1.0, 0.0, 0.0, 1.0)), Material("blue", (0.0, 0.0, 1.0, 1.0))
+    scene = Scene([Node("painted", mesh=cube(), materials=[red, blue]), Node("bare", moved, bare)])
+    meshport.save(scene, tmp_path / "two.obj")
+    back = {node.name: node for node, _ in meshport.load(tmp_path / "two.obj").walk() if node.mesh is not None}
+    assert sorted(back) == ["bare", "painted"]
+    assert sorted(m.name for m in back["painted"].materials) == ["blue", "red"]   # the control: these did come through
+    assert [m.base_color[:3] for m in back["bare"].materials] in ([], [(0.8, 0.8, 0.8)])
+    alone = Scene([Node("bare", moved, bare)])
+    assert [p.name for p in meshport.save(alone, tmp_path / "one.obj")] == ["one.obj"]   # no material at all: no .mtl made up
+
+
 def test_obj_is_detected_from_its_content():
     assert meshport.read(("# a comment\n\n" + QUAD + "f 1 2 3 4\n").encode()).meshes[0].face_sizes.tolist() == [4]
     assert meshport._sniff(b"solid cube\n") is None
@@ -218,6 +238,93 @@ def test_obj_mtllib_outside_the_folder_rule_is_not_read(tmp_path, how):
     name = {"absolute": far.as_posix(), "two levels up": "../../far.mtl", "not an mtl": "../far.txt"}[how]
     (folder / "m.obj").write_text(f"mtllib {name}\n" + QUAD + "usemtl a\nf 1 2 3\n")
     assert meshport.load(folder / "m.obj").roots[0].materials[0].base_color[:3] == (0.8, 0.8, 0.8)
+
+
+# ============================================================================ writing in blocks
+
+
+def _plain_lines(scene) -> str:
+    """The OBJ text of a scene, written the slow way: one line, one corner at a time."""
+    from meshport.geometry import transform_normals, transform_points, unique_rows
+    lines, offsets = ["# meshport", "mtllib out.mtl"], [1, 1, 1]
+    for node, world in scene.walk():
+        m = node.mesh
+        lines.append(f"o {node.name}")
+        lines += [f"v {x:.9g} {y:.9g} {z:.9g}" for x, y, z in transform_points(world, m.positions)]
+        corner = [[str(c + offsets[0]) for c in m.corners]]
+        offsets[0] += len(m.positions)
+        for k, tag, table in ((1, "vt", m.uvs[0] if m.uvs else None),
+                              (2, "vn", None if m.normals is None else transform_normals(world, m.normals))):
+            if table is None:
+                corner.append(None)
+                continue
+            first, index = unique_rows(np.ascontiguousarray(table))
+            lines += [tag + "".join(f" {x:.6g}" for x in row) for row in table[first]]
+            corner.append([str(i + offsets[k]) for i in index])
+            offsets[k] += len(first)
+        slots = m.face_materials if m.face_materials is not None else [0] * len(m.face_sizes)
+        for slot in sorted(set(slots)):
+            lines.append(f"usemtl {node.materials[slot].name if node.materials else 'default'}")
+            for start, size, s in zip(m.face_starts, m.face_sizes, slots):
+                if s != slot:
+                    continue
+                order = range(start, start + size)
+                if np.linalg.det(world[:3, :3]) < 0:
+                    order = order[::-1]
+                words = []
+                for c in order:
+                    word = "/".join("" if a is None else a[c] for a in corner)
+                    words.append(word.rstrip("/"))
+                lines.append("f " + " ".join(words))
+    return "\n".join(lines) + "\n"
+
+
+def _many_faces(sizes, normals: bool, uvs: bool, seed: int = 0) -> meshport.Mesh:
+    rng = np.random.default_rng(seed)
+    sizes = np.asarray(sizes, np.int64)
+    n, points = int(sizes.sum()), 23
+    mesh = meshport.Mesh("m", rng.random((points, 3)), sizes, rng.integers(0, points, n))
+    if normals:
+        mesh.normals = rng.random((n, 3))
+    if uvs:
+        mesh.uvs = [rng.random((n, 2))]
+    return mesh
+
+
+@pytest.mark.parametrize("block", [1, 7, 8, 1000])
+def test_obj_written_in_blocks_reads_line_by_line_the_same(tmp_path, monkeypatch, block):
+    """Rows and faces are turned into text a block at a time: no block size may show in the file.
+    Faces of 3 to 19 corners (larger than a block), mirrored parts, and every way of writing a corner."""
+    from meshport import Material, Node, Scene, obj
+    monkeypatch.setattr(obj, "BLOCK", block)
+    mirrored = np.diag([-1.0, 1.0, 1.0, 1.0])
+    painted = _many_faces([3, 4, 3, 19, 5, 3, 3, 4] * 3, True, True)
+    painted.face_materials = np.arange(24) % 2
+    nodes = [Node("a", mesh=painted, materials=[Material("red"), Material("blue")]),
+             Node("b", mirrored, _many_faces([3, 8, 4, 3, 3], True, False, 1)),
+             Node("c", mesh=_many_faces([4, 3, 3], False, True, 2)),
+             Node("d", mirrored, _many_faces([3] * 9, False, False, 3))]
+    scene = Scene(nodes)
+    meshport.save(scene, tmp_path / "out.obj")
+    assert (tmp_path / "out.obj").read_text() == _plain_lines(scene)
+
+
+def test_obj_writing_holds_only_part_of_the_text_in_memory(tmp_path):
+    """60,000 triangles with normals and UVs, a 6 MB file: every line and every corner's text held
+    at once took over 150 MB."""
+    import tracemalloc
+
+    from meshport import Node, Scene, obj
+    mesh = _many_faces([3] * 60_000, True, True)
+    scene = Scene([Node("m", mesh=mesh)])
+    tracemalloc.start()
+    try:
+        meshport.save(scene, tmp_path / "big.obj")
+        peak = tracemalloc.get_traced_memory()[1]
+    finally:
+        tracemalloc.stop()
+    assert peak < 80e6, f"{peak / 1e6:.0f} MB"
+    assert len(mesh.face_sizes) * 3 > 2 * obj.BLOCK  # the control: this mesh is several blocks
 
 
 @pytest.mark.parametrize("vertices, face", [

@@ -5,7 +5,8 @@ Readers convert into this; writers convert out of it.
 
 Meshes keep polygons as they are (no forced triangulation). Every per-corner attribute
 (normals, UVs, colors) is stored per *corner*, so a cube is 8 positions, 6 faces and 24
-corners. UV coordinates use the FBX/OpenGL convention: v = 0 at the bottom of the image.
+corners. A mesh without faces is a cloud of points (as PLY files hold them), each point with
+its colour in point_colors. UV coordinates use the FBX/OpenGL convention: v = 0 at the bottom of the image.
 """
 
 from __future__ import annotations
@@ -145,6 +146,7 @@ class Mesh:
     face_materials: np.ndarray | None = None  # (F,) int64 into the node's material slots
     targets: list[Morph] = field(default_factory=list)
     target_weights: np.ndarray | None = None  # (M,) the targets' weights when nothing animates them
+    point_colors: np.ndarray | None = None   # (V, 4), linear 0..1: each point's colour, for a mesh of points only
 
     @property
     def face_starts(self) -> np.ndarray:
@@ -164,6 +166,8 @@ class Mesh:
                 raise MeshportError(f"Mesh {self.name!r}: blend shape {m.name!r} doesn't fit the mesh")
         if self.target_weights is not None and len(self.target_weights) != len(self.targets):
             raise MeshportError(f"Mesh {self.name!r}: it has a different number of blend shapes and weights")
+        if self.point_colors is not None and len(self.point_colors) != len(self.positions):
+            raise MeshportError(f"Mesh {self.name!r}: its points don't have one colour each")
 
     def morphed(self, weights: np.ndarray | None = None) -> np.ndarray:
         """The positions with the blend shapes applied at these weights (by default the mesh's own)."""

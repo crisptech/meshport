@@ -4,14 +4,40 @@ Newest first. Each entry is dated by when it landed.
 
 ## Unreleased
 
-- **Fixed (2026-12-27): glTF morph targets keep their own position offsets.** Primitives that share base positions now retain their distinct morph displacements.
-- **Fixed: USD files read back the opacity of a see-through material that has a texture.** The opacity was taken from the red part of the colour, so a half-transparent green material came back invisible and a red one solid. It is now read from the alpha factor of the texture, as GLB and FBX already did. Contributed by [@dongheun89](https://github.com/dongheun89) in [#18](https://github.com/crisptech/meshport/pull/18).
-- **Fixed: USD files read back two-sided materials.** A mesh's `doubleSided` flag, which meshport already wrote, is now read, so leaves, cloth and paper stay two-sided through a USDA, USDC or USDZ round trip. Contributed by [@dongheun89](https://github.com/dongheun89) in [#16](https://github.com/crisptech/meshport/pull/16).
-- **Fixed: USD files keep names in any alphabet.** A name a USD prim path cannot hold (`日本語`, `Tür 1`, or one used twice) is written as the prim's `displayName` and read back from it, for objects, meshes and materials, where it used to come back as `___` or `T_r_1`. Contributed by [@dongheun89](https://github.com/dongheun89) in [#17](https://github.com/crisptech/meshport/pull/17).
-- **Fixed: glTF emissive colors above 1** retain their brightness and color when read or written using `KHR_materials_emissive_strength`. Contributed by [@friedman-max](https://github.com/friedman-max) in [#15](https://github.com/crisptech/meshport/pull/15).
-- **Fixed: OBJ faces that mix corner styles** (such as `f 1/1/1 2 3`, or a `v/vt/vn` face followed by a plain `f 1 3 4`) no longer come out as the wrong triangles. Each corner is read by itself when the corners of a file are not all written the same way. Contributed by [@dongheun89](https://github.com/dongheun89) in [#14](https://github.com/crisptech/meshport/pull/14).
-- **Fixed: the CLI no longer overwrites its input** when the output path is the same file, a hard link or a symlink to it. Contributed by [@friedman-max](https://github.com/friedman-max) in [#13](https://github.com/crisptech/meshport/pull/13).
-- **Fixed: OBJ reading** now accepts indented statements and tabs between keywords and values without dropping vertices or faces. Contributed by [@kilisamemarisaaa](https://github.com/kilisamemarisaaa) in [#12](https://github.com/crisptech/meshport/pull/12).
+### Fixed
+
+- glTF meshes that share their base positions keep their own morph target offsets. Contributed by [@ihprokinguni2042-crypto](https://github.com/ihprokinguni2042-crypto) in [#23](https://github.com/crisptech/meshport/pull/23).
+
+## 2026-12-26: meshport 0.6.0, STL, 3MF, PLY, OFF and COLLADA, and CAD parts in less memory
+
+### Added
+
+- STEP reading (AP203, AP214, AP242): solids and surface models as triangle meshes, at coarse, normal or fine detail, with no CAD kernel.
+- STEP assemblies as a tree of nodes, with the names, placements and colours of the file.
+- BREP reading (OpenCASCADE's text format, versions 1 to 3), through the same mesher.
+- IGES reading: trimmed and bounded surfaces closed into solids where they meet, solids with topology, subfigures and names. `report()` in `meshport.iges` gives the edges shared and left free.
+- STL reading and writing (binary and text read, binary written), with the attribute-byte colours.
+- 3MF reading and writing: objects, components, transforms, units, materials, colour groups and textures.
+- PLY and OFF reading and writing, clouds of points included (`mesh.point_colors`).
+- COLLADA (1.4 and 1.5) reading and writing, with materials, textures, units and up axis.
+- `--detail` on the command line and `load(path, detail=...)` for CAD files.
+
+### Changed
+
+- OBJ files are written with much less memory, byte for byte the same: a 1,000,000-triangle mesh peaks at 621 MB where it took 3,035 MB, in 5.2 s instead of 9.1.
+- Pure Tech is now Crisp Tech. The repository is at [github.com/crisptech/meshport](https://github.com/crisptech/meshport) (old links still lead there); the license and package details say Crisp Tech.
+
+### Fixed
+
+- An Alembic save that fails leaves the file that was already there as it was, instead of empty.
+- OBJ writing no longer gives a mesh without a material the material of the mesh written before it.
+- USD files read back the opacity of a see-through material that has a texture; a half-transparent green one came back invisible. Contributed by [@dongheun89](https://github.com/dongheun89) in [#18](https://github.com/crisptech/meshport/pull/18).
+- USD files read back two-sided materials (`doubleSided`), so leaves, cloth and paper stay two-sided. Contributed by [@dongheun89](https://github.com/dongheun89) in [#16](https://github.com/crisptech/meshport/pull/16).
+- USD files keep names in any alphabet, and repeated names, through the prim's `displayName`. Contributed by [@dongheun89](https://github.com/dongheun89) in [#17](https://github.com/crisptech/meshport/pull/17).
+- glTF emissive colors above 1 keep their brightness and color (`KHR_materials_emissive_strength`). Contributed by [@friedman-max](https://github.com/friedman-max) in [#15](https://github.com/crisptech/meshport/pull/15).
+- OBJ faces that mix corner styles (such as `f 1/1/1 2 3`) no longer come out as the wrong triangles. Contributed by [@dongheun89](https://github.com/dongheun89) in [#14](https://github.com/crisptech/meshport/pull/14).
+- The command line no longer overwrites its input when the output path is the same file or a link to it. Contributed by [@friedman-max](https://github.com/friedman-max) in [#13](https://github.com/crisptech/meshport/pull/13).
+- OBJ reading accepts indented statements and tabs without dropping vertices or faces. Contributed by [@kilisamemarisaaa](https://github.com/kilisamemarisaaa) in [#12](https://github.com/crisptech/meshport/pull/12).
 
 ## 2026-11-12: meshport 0.5.0, sharp edges, faster curves and rigs, and a hardening pass
 
@@ -174,7 +200,7 @@ Newest first. Each entry is dated by when it landed.
 
 - **Added:** a "Why meshport?" section in the README. It compares meshport with Blender, ufbx, Assimp and the Autodesk FBX SDK on 2,079 real FBX files: size, what each can read and write, crashes, correctness and speed. It also lists where the others are ahead.
 - **Added:** `benchmarks/compare_readers.py`, which reruns that comparison on any folder of FBX files.
-- **Added:** a "Where it came from" section: meshport replaced Blender for FBX in [ConvertAll](https://github.com/puretechteam/ConvertAll). The app grew by 74 KB instead of needing a 963 MB install, and every measured conversion got 1.6–4.9× faster.
+- **Added:** a "Where it came from" section: meshport replaced Blender for FBX in [Latheport](https://github.com/crisptech/Latheport). The app grew by 74 KB instead of needing a 963 MB install, and every measured conversion got 1.6–4.9× faster.
 
 ## 2026-10-25: OBJ export
 
