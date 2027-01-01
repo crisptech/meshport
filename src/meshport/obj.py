@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
+from typing import TextIO
 
 import numpy as np
 
@@ -445,72 +446,80 @@ def _fans(corners: np.ndarray, nxt: np.ndarray, group: np.ndarray, wound: bool =
 
 # ============================================================================ writing
 
+BLOCK = 50_000  # rows or face corners turned into text at a time: the whole file as text takes far more memory
+
 
 def write_file(scene: Scene, path: str | os.PathLike) -> list[Path]:
     """Write path (.obj), plus a .mtl and texture files when there are materials.
     Returns every file written. Skins and blend shapes are applied where they stand."""
     path = Path(path)
     scene = scene.deformed()
-    lines = ["# meshport"]
+    meshed = [node for node, _ in scene.walk() if node.mesh is not None and len(node.mesh.corners)]
+    if not meshed:
+        raise MeshportError("No 3D geometry to write")
     mtl_name = f"{path.stem}.mtl"
     materials: dict[int, str] = {}
     images: dict[int, str] = {}
     written = [path]
     offsets = [1, 1, 1]  # OBJ indices are 1-based and global across objects
     used_names: set[str] = set()
-    any_mesh = False
-    for node, world in scene.walk():
-        mesh = node.mesh
-        if mesh is None or not len(mesh.corners):
-            continue
-        any_mesh = True
-        lines.append(f"o {_name(node.name or mesh.name, used_names)}")
-        points = transform_points(world, mesh.positions)
-        if mesh.colors is not None:  # OBJ colors are per vertex and sRGB: each vertex's first corner's
-            first = np.full(len(points), -1)
-            first[mesh.corners[::-1]] = np.arange(len(mesh.corners))[::-1]
-            c = np.clip(np.where(first[:, None] >= 0, mesh.colors[np.maximum(first, 0), :3], 1.0), 0.0, 1.0)
-            points = np.hstack([points, np.where(c <= 0.0031308, c * 12.92, 1.055 * c ** (1 / 2.4) - 0.055)])
-        lines.append(_rows("v", points, 9))  # 9 digits: world-space points far from the origin keep their place
-        corner_v = mesh.corners + offsets[0]
-        offsets[0] += len(mesh.positions)
-        corner_vt = corner_vn = None
-        if mesh.uvs:
-            first, index = unique_rows(np.ascontiguousarray(mesh.uvs[0]))
-            lines.append(_rows("vt", mesh.uvs[0][first]))
-            corner_vt = index + offsets[1]
-            offsets[1] += len(first)
-        if mesh.normals is not None:
-            normals = transform_normals(world, mesh.normals)
-            first, index = unique_rows(np.ascontiguousarray(normals))
-            lines.append(_rows("vn", normals[first]))
-            corner_vn = index + offsets[2]
-            offsets[2] += len(first)
-        tokens = _corner_tokens(corner_v, corner_vt, corner_vn)
-        sizes = mesh.face_sizes
-        starts = mesh.face_starts
-        if np.linalg.det(world[:3, :3]) < 0:  # mirrored: reverse each face
-            tokens = tokens[_reversed_corners(sizes, starts)]
-        slots = mesh.face_materials if mesh.face_materials is not None else np.zeros(len(sizes), np.int64)
-        for slot in np.unique(slots):
-            if node.materials:
-                mat = node.materials[min(int(slot), len(node.materials) - 1)]
-                if id(mat) not in materials:
-                    materials[id(mat)] = _name(mat.name or "material", set(materials.values()))
-                lines.append(f"usemtl {materials[id(mat)]}")
-            faces = np.nonzero(slots == slot)[0]
-            lines.append("\n".join("f " + " ".join(tokens[starts[f]:starts[f] + sizes[f]]) for f in faces))
-    if not any_mesh:
-        raise MeshportError("No 3D geometry to write")
+    plain = None  # a material for meshes that have none, once some other mesh has one
+    with open(path, "w", encoding="utf-8") as out:
+        out.write("# meshport\n")
+        if any(node.materials for node in meshed):
+            out.write(f"mtllib {mtl_name}\n")
+        for node, world in scene.walk():
+            mesh = node.mesh
+            if mesh is None or not len(mesh.corners):
+                continue
+            out.write(f"o {_name(node.name or mesh.name, used_names)}\n")
+            points = transform_points(world, mesh.positions)
+            if mesh.colors is not None:  # OBJ colors are per vertex and sRGB: each vertex's first corner's
+                first = np.full(len(points), -1)
+                first[mesh.corners[::-1]] = np.arange(len(mesh.corners))[::-1]
+                c = np.clip(np.where(first[:, None] >= 0, mesh.colors[np.maximum(first, 0), :3], 1.0), 0.0, 1.0)
+                points = np.hstack([points, np.where(c <= 0.0031308, c * 12.92, 1.055 * c ** (1 / 2.4) - 0.055)])
+            _write_rows(out, "v", points, 9)  # 9 digits: world-space points far from the origin keep their place
+            corner_v = mesh.corners + offsets[0]
+            offsets[0] += len(mesh.positions)
+            corner_vt = corner_vn = None
+            if mesh.uvs:
+                first, index = unique_rows(np.ascontiguousarray(mesh.uvs[0]))
+                _write_rows(out, "vt", mesh.uvs[0][first])
+                corner_vt = index + offsets[1]
+                offsets[1] += len(first)
+            if mesh.normals is not None:
+                normals = transform_normals(world, mesh.normals)
+                first, index = unique_rows(np.ascontiguousarray(normals))
+                _write_rows(out, "vn", normals[first])
+                corner_vn = index + offsets[2]
+                offsets[2] += len(first)
+            sizes = mesh.face_sizes
+            starts = mesh.face_starts
+            mirrored = np.linalg.det(world[:3, :3]) < 0  # then each face is written reversed
+            slots = mesh.face_materials if mesh.face_materials is not None else np.zeros(len(sizes), np.int64)
+            for slot in np.unique(slots):
+                if node.materials:
+                    mat = node.materials[min(int(slot), len(node.materials) - 1)]
+                    if id(mat) not in materials:
+                        materials[id(mat)] = _name(mat.name or "material", set(materials.values()))
+                    out.write(f"usemtl {materials[id(mat)]}\n")
+                elif materials:  # OBJ keeps a material until the next is named: this mesh would take the last one's
+                    if plain is None:
+                        plain = Material("default")
+                        materials[id(plain)] = _name("default", set(materials.values()))
+                    out.write(f"usemtl {materials[id(plain)]}\n")
+                faces = np.nonzero(slots == slot)[0]
+                _write_faces(out, faces, sizes, starts, mirrored, corner_v, corner_vt, corner_vn)
     if materials:
-        lines.insert(1, f"mtllib {mtl_name}")
         mtl = []
         lookup = {id(m): m for node, _ in scene.walk() for m in node.materials}
+        if plain is not None:
+            lookup[id(plain)] = plain
         for mid, name in materials.items():
             mtl += _material(lookup[mid], name, path.parent, images, written)
         (path.parent / mtl_name).write_text("\n".join(mtl) + "\n", encoding="utf-8")
         written.append(path.parent / mtl_name)
-    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return written
 
 
@@ -524,21 +533,28 @@ def _name(name: str, taken: set[str]) -> str:
     return out
 
 
-def _rows(tag: str, values: np.ndarray, digits: int = 6) -> str:
+def _write_rows(out: TextIO, tag: str, values: np.ndarray, digits: int = 6) -> None:
     """One line per row; the first three numbers to digits significant digits, any after (colors) to 6."""
-    fmt = f"{tag}" + f" %.{digits}g" * min(values.shape[1], 3) + " %.6g" * max(values.shape[1] - 3, 0)
-    return "\n".join(fmt % tuple(r) for r in values.tolist())
+    fmt = f"{tag}" + f" %.{digits}g" * min(values.shape[1], 3) + " %.6g" * max(values.shape[1] - 3, 0) + "\n"
+    out.writelines("".join(fmt % tuple(r) for r in values[i:i + BLOCK].tolist()) for i in range(0, len(values), BLOCK))
 
 
-def _corner_tokens(v, vt, vn) -> np.ndarray:
-    v = v.astype(str)
-    if vt is None and vn is None:
-        return v
-    vt_s = vt.astype(str) if vt is not None else np.full(len(v), "")
-    out = np.char.add(np.char.add(v, "/"), vt_s)
-    if vn is not None:
-        out = np.char.add(np.char.add(out, "/"), vn.astype(str))
-    return out
+def _write_faces(out: TextIO, faces, sizes, starts, mirrored: bool, v, vt, vn) -> None:
+    """An "f" line for each of faces, its corners as v, v/vt, v//vn or v/vt/vn."""
+    used = [a for a in (v, vt, vn) if a is not None]
+    token = "%d/%d/%d" if len(used) == 3 else "%d//%d" if vn is not None else "%d/%d" if vt is not None else "%d"
+    ends = np.cumsum(sizes[faces])
+    # a block ends with the face that fills it, so no face is cut in two
+    for block in np.split(faces, np.unique(ends // BLOCK, return_index=True)[1][1:]):
+        n = sizes[block]
+        first = np.cumsum(n) - n
+        if mirrored:
+            corners = np.repeat(starts[block] + n - 1 + first, n) - np.arange(int(n.sum()))
+        else:
+            corners = np.repeat(starts[block] - first, n) + np.arange(int(n.sum()))
+        n = n.tolist()
+        line = {k: "f " + " ".join([token] * k) + "\n" for k in set(n)}
+        out.write("".join(line[k] for k in n) % tuple(np.stack([a[corners] for a in used], axis=1).ravel().tolist()))
 
 
 def _reversed_corners(sizes, starts) -> np.ndarray:

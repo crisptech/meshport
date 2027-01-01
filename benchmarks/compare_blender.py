@@ -2,7 +2,7 @@
 
     python benchmarks/compare_blender.py FILE_OR_FOLDER... [--blender PATH] [--apply-modifiers] [--surface]
 
-For each USD, Alembic or .blend file: Blender (in the background, the way ConvertAll ran it)
+For each USD, Alembic or .blend file: Blender (in the background, the way Latheport ran it)
 and meshport (in a fresh Python process, so start-up counts for both) each write a GLB. Both
 GLBs are then read with meshport and compared: same world-space points (within 0.1 mm and
 0.01% of the model's size) means the conversions agree. Prints a line per file and a summary.

@@ -876,5 +876,6 @@ def write(scene: Scene) -> bytes:
 
 
 def write_file(scene: Scene, path: str | os.PathLike) -> None:
+    data = write(scene)  # first: a scene that can't be written leaves the file as it was
     with open(path, "wb") as f:
-        f.write(write(scene))
+        f.write(data)

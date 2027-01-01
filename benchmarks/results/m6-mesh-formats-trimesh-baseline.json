@@ -1,0 +1,6494 @@
+{
+ "engines": [
+  "trimesh"
+ ],
+ "rounds": 3,
+ "files": {
+  "sphere-1k.tm.stl": {
+   "bytes": 48084,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0020767000096384436,
+      "write_s": 0.0009886999905575067,
+      "read_peak_mb": 94.7109375,
+      "peak_mb": 94.82421875,
+      "import_mb": 93.84765625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0017066000145860016,
+      "write_s": 0.0008024999988265336,
+      "read_peak_mb": 94.515625,
+      "peak_mb": 94.62890625,
+      "import_mb": 93.65234375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0017103999853134155,
+      "write_s": 0.0008382000087294728,
+      "read_peak_mb": 94.83203125,
+      "peak_mb": 94.9453125,
+      "import_mb": 93.9375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1k.tm.stl"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "9bf36db149c7afef"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "9bf36db149c7afef"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0017103999853134155,
+    "median_write_s": 0.0008382000087294728,
+    "median_peak_mb": 94.82421875,
+    "median_read_peak_mb": 94.7109375
+   }
+  },
+  "sphere-1k.tm-ascii.stl": {
+   "bytes": 275743,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.005397100001573563,
+      "write_s": 0.001025000005029142,
+      "read_peak_mb": 96.1328125,
+      "peak_mb": 96.24609375,
+      "import_mb": 93.73828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.005899000010685995,
+      "write_s": 0.0009320999961346388,
+      "read_peak_mb": 95.8671875,
+      "peak_mb": 95.9765625,
+      "import_mb": 93.390625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0057240000169258565,
+      "write_s": 0.0009846000175457448,
+      "read_peak_mb": 96.04296875,
+      "peak_mb": 96.15234375,
+      "import_mb": 93.6484375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_1"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "ba60e97e4064a614"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "9bf36db149c7afef"
+    },
+    "round_trip_bit_for_bit": false,
+    "median_read_s": 0.0057240000169258565,
+    "median_write_s": 0.0009846000175457448,
+    "median_peak_mb": 96.15234375,
+    "median_read_peak_mb": 96.04296875
+   }
+  },
+  "sphere-1k.tm.ply": {
+   "bytes": 18479,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0010744000028353184,
+      "write_s": 0.001108700002077967,
+      "read_peak_mb": 94.42578125,
+      "peak_mb": 94.609375,
+      "import_mb": 94.046875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.000971200002823025,
+      "write_s": 0.0011288999812677503,
+      "read_peak_mb": 93.92578125,
+      "peak_mb": 94.11328125,
+      "import_mb": 93.55078125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0010504999954719096,
+      "write_s": 0.0011501999979373068,
+      "read_peak_mb": 94.20703125,
+      "peak_mb": 94.41796875,
+      "import_mb": 93.83203125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1k.tm.ply"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "9bf36db149c7afef"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "9bf36db149c7afef"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0010504999954719096,
+    "median_write_s": 0.0011288999812677503,
+    "median_peak_mb": 94.41796875,
+    "median_read_peak_mb": 94.20703125
+   }
+  },
+  "sphere-1k.tm-ascii.ply": {
+   "bytes": 29571,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0034007999929599464,
+      "write_s": 0.0012829999905079603,
+      "read_peak_mb": 94.625,
+      "peak_mb": 94.75390625,
+      "import_mb": 93.6875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0031826999911572784,
+      "write_s": 0.0010792000102810562,
+      "read_peak_mb": 94.6484375,
+      "peak_mb": 94.76953125,
+      "import_mb": 93.65625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0034035999851766974,
+      "write_s": 0.0011633999820332974,
+      "read_peak_mb": 94.65234375,
+      "peak_mb": 94.7890625,
+      "import_mb": 93.70703125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1k.tm-ascii.ply"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "742ef4fcf98aa174"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "742ef4fcf98aa174"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0034007999929599464,
+    "median_write_s": 0.0011633999820332974,
+    "median_peak_mb": 94.76953125,
+    "median_read_peak_mb": 94.6484375
+   }
+  },
+  "sphere-1k.tm.off": {
+   "bytes": 32277,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0017838999920058995,
+      "write_s": 0.0017941999831236899,
+      "read_peak_mb": 94.65625,
+      "peak_mb": 94.8671875,
+      "import_mb": 93.828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0017966999730560929,
+      "write_s": 0.0019328999915160239,
+      "read_peak_mb": 94.921875,
+      "peak_mb": 95.140625,
+      "import_mb": 94.078125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0018941000162158161,
+      "write_s": 0.0019339999998919666,
+      "read_peak_mb": 94.3359375,
+      "peak_mb": 94.6015625,
+      "import_mb": 93.4140625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1k.tm.off"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "5fbff23766081d76"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "5fbff23766081d76"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0017966999730560929,
+    "median_write_s": 0.0019328999915160239,
+    "median_peak_mb": 94.8671875,
+    "median_read_peak_mb": 94.65625
+   }
+  },
+  "sphere-1k.tm.3mf": {
+   "bytes": 12114,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.005861900019226596,
+      "write_s": 0.0035849999985657632,
+      "read_peak_mb": 96.125,
+      "peak_mb": 96.42578125,
+      "import_mb": 93.4453125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.006779000017559156,
+      "write_s": 0.004031699994811788,
+      "read_peak_mb": 96.73046875,
+      "peak_mb": 97.08203125,
+      "import_mb": 94.0859375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.005878700001630932,
+      "write_s": 0.003532000002451241,
+      "read_peak_mb": 96.87109375,
+      "peak_mb": 97.1640625,
+      "import_mb": 94.0703125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "ba60e97e4064a614"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "ba60e97e4064a614"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.005878700001630932,
+    "median_write_s": 0.0035849999985657632,
+    "median_peak_mb": 97.08203125,
+    "median_read_peak_mb": 96.73046875
+   }
+  },
+  "sphere-1k.tm.dae": {
+   "bytes": 54111,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.028737999993609264,
+      "write_s": 0.004510099999606609,
+      "read_peak_mb": 97.90625,
+      "peak_mb": 98.63671875,
+      "import_mb": 93.58203125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.028683100012131035,
+      "write_s": 0.004445800004759803,
+      "read_peak_mb": 98.01171875,
+      "peak_mb": 98.76953125,
+      "import_mb": 94.01953125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.029434299998683855,
+      "write_s": 0.004596600017976016,
+      "read_peak_mb": 98.0625,
+      "peak_mb": 98.8984375,
+      "import_mb": 93.859375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "662ea4c5d7a048cc8b7c2405440ebd11"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "b2578d7579f86fc0"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "b2578d7579f86fc0"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.028737999993609264,
+    "median_write_s": 0.004510099999606609,
+    "median_peak_mb": 98.76953125,
+    "median_read_peak_mb": 98.01171875
+   }
+  },
+  "sphere-1k.mp.stl": {
+   "bytes": 48084,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0016281999996863306,
+      "write_s": 0.0008607000054325908,
+      "read_peak_mb": 94.88671875,
+      "peak_mb": 95.0,
+      "import_mb": 94.0546875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0016974999743979424,
+      "write_s": 0.0007871999987401068,
+      "read_peak_mb": 94.6328125,
+      "peak_mb": 94.74609375,
+      "import_mb": 93.8046875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0016889999969862401,
+      "write_s": 0.0008227000071201473,
+      "read_peak_mb": 94.62109375,
+      "peak_mb": 94.734375,
+      "import_mb": 93.75,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1k.mp.stl"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "9bf36db149c7afef"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "9bf36db149c7afef"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0016889999969862401,
+    "median_write_s": 0.0008227000071201473,
+    "median_peak_mb": 94.74609375,
+    "median_read_peak_mb": 94.6328125
+   }
+  },
+  "knot-1k.tm.stl": {
+   "bytes": 50084,
+   "truth": {
+    "triangles": 1000,
+    "points": 500,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.00164309999672696,
+      "write_s": 0.0010572999890428036,
+      "read_peak_mb": 94.92578125,
+      "peak_mb": 95.0390625,
+      "import_mb": 94.125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0015149999817367643,
+      "write_s": 0.0008166999905370176,
+      "read_peak_mb": 94.25390625,
+      "peak_mb": 94.3671875,
+      "import_mb": 93.42578125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.001510500005679205,
+      "write_s": 0.0008191000088118017,
+      "read_peak_mb": 94.94921875,
+      "peak_mb": 95.06640625,
+      "import_mb": 94.07421875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-1k.tm.stl"
+     ],
+     "triangles": 1000,
+     "points": 500,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "0301373c68fd0142"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1000,
+     "points": 500,
+     "positions": "0301373c68fd0142"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0015149999817367643,
+    "median_write_s": 0.0008191000088118017,
+    "median_peak_mb": 95.0390625,
+    "median_read_peak_mb": 94.92578125
+   }
+  },
+  "knot-1k.tm-ascii.stl": {
+   "bytes": 291264,
+   "truth": {
+    "triangles": 1000,
+    "points": 500,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0056715999962762,
+      "write_s": 0.0008458999800495803,
+      "read_peak_mb": 96.1484375,
+      "peak_mb": 96.32421875,
+      "import_mb": 93.8828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0059006999945268035,
+      "write_s": 0.001170800009276718,
+      "read_peak_mb": 96.35546875,
+      "peak_mb": 96.50390625,
+      "import_mb": 94.06640625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.005718400003388524,
+      "write_s": 0.0009787000017240644,
+      "read_peak_mb": 96.3984375,
+      "peak_mb": 96.54296875,
+      "import_mb": 94.08203125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_1"
+     ],
+     "triangles": 1000,
+     "points": 500,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "fb1f1bebe70d5c83"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1000,
+     "points": 500,
+     "positions": "0301373c68fd0142"
+    },
+    "round_trip_bit_for_bit": false,
+    "median_read_s": 0.005718400003388524,
+    "median_write_s": 0.0009787000017240644,
+    "median_peak_mb": 96.50390625,
+    "median_read_peak_mb": 96.35546875
+   }
+  },
+  "knot-1k.tm.ply": {
+   "bytes": 19216,
+   "truth": {
+    "triangles": 1000,
+    "points": 500,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0010955000179819763,
+      "write_s": 0.0011930999753531069,
+      "read_peak_mb": 94.24609375,
+      "peak_mb": 94.50390625,
+      "import_mb": 93.84375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0010639000101946294,
+      "write_s": 0.0011378000199329108,
+      "read_peak_mb": 94.0546875,
+      "peak_mb": 94.2578125,
+      "import_mb": 93.6640625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0010686999885365367,
+      "write_s": 0.001107799995224923,
+      "read_peak_mb": 94.08203125,
+      "peak_mb": 94.2734375,
+      "import_mb": 93.7109375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-1k.tm.ply"
+     ],
+     "triangles": 1000,
+     "points": 500,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "0301373c68fd0142"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1000,
+     "points": 500,
+     "positions": "0301373c68fd0142"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0010686999885365367,
+    "median_write_s": 0.0011378000199329108,
+    "median_peak_mb": 94.2734375,
+    "median_read_peak_mb": 94.08203125
+   }
+  },
+  "knot-1k.tm-ascii.ply": {
+   "bytes": 31004,
+   "truth": {
+    "triangles": 1000,
+    "points": 500,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0034198999928776175,
+      "write_s": 0.00110530000529252,
+      "read_peak_mb": 94.7890625,
+      "peak_mb": 94.89453125,
+      "import_mb": 93.83984375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0034204999974463135,
+      "write_s": 0.001126599992858246,
+      "read_peak_mb": 94.9609375,
+      "peak_mb": 95.1015625,
+      "import_mb": 94.0078125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0032990000036079437,
+      "write_s": 0.0011495999933686107,
+      "read_peak_mb": 95.24609375,
+      "peak_mb": 95.3515625,
+      "import_mb": 94.2890625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-1k.tm-ascii.ply"
+     ],
+     "triangles": 1000,
+     "points": 500,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "55162d4eaa6c8df7"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1000,
+     "points": 500,
+     "positions": "55162d4eaa6c8df7"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0034198999928776175,
+    "median_write_s": 0.001126599992858246,
+    "median_peak_mb": 95.1015625,
+    "median_read_peak_mb": 94.9609375
+   }
+  },
+  "knot-1k.tm.off": {
+   "bytes": 33818,
+   "truth": {
+    "triangles": 1000,
+    "points": 500,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.001890799991087988,
+      "write_s": 0.0019069999980274588,
+      "read_peak_mb": 94.70703125,
+      "peak_mb": 94.94140625,
+      "import_mb": 93.81640625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0018521999882068485,
+      "write_s": 0.0018866000173147768,
+      "read_peak_mb": 95.015625,
+      "peak_mb": 95.2265625,
+      "import_mb": 94.0703125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0020297000010032207,
+      "write_s": 0.0019336000259499997,
+      "read_peak_mb": 94.828125,
+      "peak_mb": 95.05078125,
+      "import_mb": 93.9765625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-1k.tm.off"
+     ],
+     "triangles": 1000,
+     "points": 500,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "52268f8892e9fb98"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1000,
+     "points": 500,
+     "positions": "52268f8892e9fb98"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.001890799991087988,
+    "median_write_s": 0.0019069999980274588,
+    "median_peak_mb": 95.05078125,
+    "median_read_peak_mb": 94.828125
+   }
+  },
+  "knot-1k.tm.3mf": {
+   "bytes": 21692,
+   "truth": {
+    "triangles": 1000,
+    "points": 500,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0059775999980047345,
+      "write_s": 0.004100299993297085,
+      "read_peak_mb": 96.60546875,
+      "peak_mb": 96.90234375,
+      "import_mb": 93.91015625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.005926200014073402,
+      "write_s": 0.004159800009801984,
+      "read_peak_mb": 96.6953125,
+      "peak_mb": 96.99609375,
+      "import_mb": 93.98828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.005833800008986145,
+      "write_s": 0.004100300022400916,
+      "read_peak_mb": 96.58203125,
+      "peak_mb": 96.92578125,
+      "import_mb": 93.80859375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 1000,
+     "points": 500,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "fb1f1bebe70d5c83"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1000,
+     "points": 500,
+     "positions": "fb1f1bebe70d5c83"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.005926200014073402,
+    "median_write_s": 0.004100300022400916,
+    "median_peak_mb": 96.92578125,
+    "median_read_peak_mb": 96.60546875
+   }
+  },
+  "knot-1k.tm.dae": {
+   "bytes": 56271,
+   "truth": {
+    "triangles": 1000,
+    "points": 500,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.031351300014648587,
+      "write_s": 0.005171900003915653,
+      "read_peak_mb": 98.2109375,
+      "peak_mb": 98.9609375,
+      "import_mb": 93.8828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.02848959999391809,
+      "write_s": 0.004511999984970316,
+      "read_peak_mb": 98.1640625,
+      "peak_mb": 98.94140625,
+      "import_mb": 93.890625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.032607900007860735,
+      "write_s": 0.00504039999214001,
+      "read_peak_mb": 98.30078125,
+      "peak_mb": 99.0625,
+      "import_mb": 93.94921875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "79616a4faf21447b910a8390b8d966fb"
+     ],
+     "triangles": 1000,
+     "points": 500,
+     "material_colours": [
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "f27d6c01b0afb0c5"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1000,
+     "points": 500,
+     "positions": "f27d6c01b0afb0c5"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.031351300014648587,
+    "median_write_s": 0.00504039999214001,
+    "median_peak_mb": 98.9609375,
+    "median_read_peak_mb": 98.2109375
+   }
+  },
+  "pieces-1k.tm.stl": {
+   "bytes": 49884,
+   "truth": {
+    "triangles": 996,
+    "points": 664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0017257999861612916,
+      "write_s": 0.0010689000191632658,
+      "read_peak_mb": 94.5,
+      "peak_mb": 94.61328125,
+      "import_mb": 93.58203125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0017638999852351844,
+      "write_s": 0.0008265000069513917,
+      "read_peak_mb": 94.265625,
+      "peak_mb": 94.3828125,
+      "import_mb": 93.34375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0016448000096715987,
+      "write_s": 0.0008535000088158995,
+      "read_peak_mb": 94.75390625,
+      "peak_mb": 94.8671875,
+      "import_mb": 93.90234375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-1k.tm.stl"
+     ],
+     "triangles": 996,
+     "points": 664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "13142fd4e31f10cb"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 996,
+     "points": 664,
+     "positions": "13142fd4e31f10cb"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0017257999861612916,
+    "median_write_s": 0.0008535000088158995,
+    "median_peak_mb": 94.61328125,
+    "median_read_peak_mb": 94.5
+   }
+  },
+  "pieces-1k.tm-ascii.stl": {
+   "bytes": 110324,
+   "truth": {
+    "triangles": 996,
+    "points": 664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.003659300011349842,
+      "write_s": 0.0008098000253085047,
+      "read_peak_mb": 95.19140625,
+      "peak_mb": 95.30078125,
+      "import_mb": 93.8515625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.003640200011432171,
+      "write_s": 0.0008162999874912202,
+      "read_peak_mb": 95.0625,
+      "peak_mb": 95.171875,
+      "import_mb": 93.65234375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0037976000166963786,
+      "write_s": 0.0008314999868161976,
+      "read_peak_mb": 95.25,
+      "peak_mb": 95.359375,
+      "import_mb": 93.75,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_1"
+     ],
+     "triangles": 996,
+     "points": 664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "13142fd4e31f10cb"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 996,
+     "points": 664,
+     "positions": "13142fd4e31f10cb"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.003659300011349842,
+    "median_write_s": 0.0008162999874912202,
+    "median_peak_mb": 95.30078125,
+    "median_read_peak_mb": 95.19140625
+   }
+  },
+  "pieces-1k.tm.ply": {
+   "bytes": 21131,
+   "truth": {
+    "triangles": 996,
+    "points": 664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0011607999913394451,
+      "write_s": 0.0011493000201880932,
+      "read_peak_mb": 94.20703125,
+      "peak_mb": 94.41796875,
+      "import_mb": 93.8671875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.00120749999769032,
+      "write_s": 0.0013484999944921583,
+      "read_peak_mb": 94.4296875,
+      "peak_mb": 94.6328125,
+      "import_mb": 94.1171875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0010628000018186867,
+      "write_s": 0.0011582000006455928,
+      "read_peak_mb": 93.96875,
+      "peak_mb": 94.19140625,
+      "import_mb": 93.5703125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-1k.tm.ply"
+     ],
+     "triangles": 996,
+     "points": 664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "13142fd4e31f10cb"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 996,
+     "points": 664,
+     "positions": "13142fd4e31f10cb"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0011607999913394451,
+    "median_write_s": 0.0011582000006455928,
+    "median_peak_mb": 94.41796875,
+    "median_read_peak_mb": 94.20703125
+   }
+  },
+  "pieces-1k.tm-ascii.ply": {
+   "bytes": 35560,
+   "truth": {
+    "triangles": 996,
+    "points": 664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0036047000030521303,
+      "write_s": 0.0011243000044487417,
+      "read_peak_mb": 95.25,
+      "peak_mb": 95.421875,
+      "import_mb": 94.26953125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0035389999975450337,
+      "write_s": 0.001119100023061037,
+      "read_peak_mb": 94.73828125,
+      "peak_mb": 94.91796875,
+      "import_mb": 93.76171875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.00361810001777485,
+      "write_s": 0.0010999999940395355,
+      "read_peak_mb": 94.90625,
+      "peak_mb": 95.03515625,
+      "import_mb": 93.8359375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-1k.tm-ascii.ply"
+     ],
+     "triangles": 996,
+     "points": 664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "13142fd4e31f10cb"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 996,
+     "points": 664,
+     "positions": "13142fd4e31f10cb"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0036047000030521303,
+    "median_write_s": 0.001119100023061037,
+    "median_peak_mb": 95.03515625,
+    "median_read_peak_mb": 94.90625
+   }
+  },
+  "pieces-1k.tm.off": {
+   "bytes": 39358,
+   "truth": {
+    "triangles": 996,
+    "points": 664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.002364899992244318,
+      "write_s": 0.0019197000074200332,
+      "read_peak_mb": 94.703125,
+      "peak_mb": 94.8984375,
+      "import_mb": 93.63671875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0021573999838437885,
+      "write_s": 0.002052900003036484,
+      "read_peak_mb": 94.93359375,
+      "peak_mb": 95.1640625,
+      "import_mb": 93.8359375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0021440999989863485,
+      "write_s": 0.0021935999975539744,
+      "read_peak_mb": 95.21484375,
+      "peak_mb": 95.4375,
+      "import_mb": 94.25390625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-1k.tm.off"
+     ],
+     "triangles": 996,
+     "points": 664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "13142fd4e31f10cb"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 996,
+     "points": 664,
+     "positions": "13142fd4e31f10cb"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0021573999838437885,
+    "median_write_s": 0.002052900003036484,
+    "median_peak_mb": 95.1640625,
+    "median_read_peak_mb": 94.93359375
+   }
+  },
+  "pieces-1k.tm.3mf": {
+   "bytes": 8890,
+   "truth": {
+    "triangles": 996,
+    "points": 664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.006056600017473102,
+      "write_s": 0.0036377999931573868,
+      "read_peak_mb": 97.35546875,
+      "peak_mb": 97.3671875,
+      "import_mb": 93.99609375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.006787400023313239,
+      "write_s": 0.0035927999997511506,
+      "read_peak_mb": 97.3359375,
+      "peak_mb": 97.34765625,
+      "import_mb": 93.95703125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.005948800011537969,
+      "write_s": 0.003519099991535768,
+      "read_peak_mb": 97.0078125,
+      "peak_mb": 97.01953125,
+      "import_mb": 93.65625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 996,
+     "points": 664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "13142fd4e31f10cb"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 996,
+     "points": 664,
+     "positions": "13142fd4e31f10cb"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.006056600017473102,
+    "median_write_s": 0.0035927999997511506,
+    "median_peak_mb": 97.34765625,
+    "median_read_peak_mb": 97.3359375
+   }
+  },
+  "pieces-1k.tm.dae": {
+   "bytes": 51416,
+   "truth": {
+    "triangles": 996,
+    "points": 664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.031306999997468665,
+      "write_s": 0.004417600022861734,
+      "read_peak_mb": 98.27734375,
+      "peak_mb": 99.078125,
+      "import_mb": 93.94921875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.027886399999260902,
+      "write_s": 0.004863100009970367,
+      "read_peak_mb": 97.9609375,
+      "peak_mb": 98.8984375,
+      "import_mb": 93.7734375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.028272600000491366,
+      "write_s": 0.004356899997219443,
+      "read_peak_mb": 98.296875,
+      "peak_mb": 99.1015625,
+      "import_mb": 93.85546875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "214b28d10a61400a90a10368335de422"
+     ],
+     "triangles": 996,
+     "points": 664,
+     "material_colours": [
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "13142fd4e31f10cb"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 996,
+     "points": 664,
+     "positions": "13142fd4e31f10cb"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.028272600000491366,
+    "median_write_s": 0.004417600022861734,
+    "median_peak_mb": 99.078125,
+    "median_read_peak_mb": 98.27734375
+   }
+  },
+  "sphere-100k.tm.stl": {
+   "bytes": 4961284,
+   "truth": {
+    "triangles": 99224,
+    "points": 49614,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.07838699998683296,
+      "write_s": 0.02255470000091009,
+      "read_peak_mb": 147.2890625,
+      "peak_mb": 147.2890625,
+      "import_mb": 93.4296875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.08025840000482276,
+      "write_s": 0.0232077999971807,
+      "read_peak_mb": 147.45703125,
+      "peak_mb": 147.45703125,
+      "import_mb": 93.63671875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.07626750000054017,
+      "write_s": 0.02214539999840781,
+      "read_peak_mb": 147.75390625,
+      "peak_mb": 147.75390625,
+      "import_mb": 93.88671875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-100k.tm.stl"
+     ],
+     "triangles": 99224,
+     "points": 49614,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "531f3c24a0890b27"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99224,
+     "points": 49614,
+     "positions": "531f3c24a0890b27"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.07838699998683296,
+    "median_write_s": 0.02255470000091009,
+    "median_peak_mb": 147.45703125,
+    "median_read_peak_mb": 147.45703125
+   }
+  },
+  "sphere-100k.tm-ascii.stl": {
+   "bytes": 28830838,
+   "truth": {
+    "triangles": 99224,
+    "points": 49614,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.6528921000135597,
+      "write_s": 0.022973000013735145,
+      "read_peak_mb": 280.63671875,
+      "peak_mb": 280.63671875,
+      "import_mb": 93.8046875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.6509828999987803,
+      "write_s": 0.022385899996152148,
+      "read_peak_mb": 279.99609375,
+      "peak_mb": 279.99609375,
+      "import_mb": 93.734375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.648005800001556,
+      "write_s": 0.022512700001243502,
+      "read_peak_mb": 280.4765625,
+      "peak_mb": 280.4765625,
+      "import_mb": 93.953125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_1"
+     ],
+     "triangles": 99224,
+     "points": 49614,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "566240cdf2deece1"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99224,
+     "points": 49614,
+     "positions": "531f3c24a0890b27"
+    },
+    "round_trip_bit_for_bit": false,
+    "median_read_s": 0.6509828999987803,
+    "median_write_s": 0.022512700001243502,
+    "median_peak_mb": 280.4765625,
+    "median_read_peak_mb": 280.4765625
+   }
+  },
+  "sphere-100k.tm.ply": {
+   "bytes": 1885499,
+   "truth": {
+    "triangles": 99224,
+    "points": 49614,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.022400100016966462,
+      "write_s": 0.018985800008522347,
+      "read_peak_mb": 107.08984375,
+      "peak_mb": 116.1015625,
+      "import_mb": 93.60546875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.02195009999559261,
+      "write_s": 0.0184917000005953,
+      "read_peak_mb": 106.88671875,
+      "peak_mb": 116.0625,
+      "import_mb": 93.52734375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.02354409999679774,
+      "write_s": 0.020597800001269206,
+      "read_peak_mb": 106.875,
+      "peak_mb": 115.95703125,
+      "import_mb": 93.40625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-100k.tm.ply"
+     ],
+     "triangles": 99224,
+     "points": 49614,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "531f3c24a0890b27"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99224,
+     "points": 49614,
+     "positions": "531f3c24a0890b27"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.022400100016966462,
+    "median_write_s": 0.018985800008522347,
+    "median_peak_mb": 116.0625,
+    "median_read_peak_mb": 106.88671875
+   }
+  },
+  "sphere-100k.tm-ascii.ply": {
+   "bytes": 3629526,
+   "truth": {
+    "triangles": 99224,
+    "points": 49614,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.2733330000191927,
+      "write_s": 0.018856700015021488,
+      "read_peak_mb": 156.5625,
+      "peak_mb": 156.5625,
+      "import_mb": 93.98828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.2734588999883272,
+      "write_s": 0.019978699972853065,
+      "read_peak_mb": 156.54296875,
+      "peak_mb": 156.54296875,
+      "import_mb": 93.74609375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.2818240000051446,
+      "write_s": 0.019152399996528402,
+      "read_peak_mb": 157.33984375,
+      "peak_mb": 157.33984375,
+      "import_mb": 93.875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-100k.tm-ascii.ply"
+     ],
+     "triangles": 99224,
+     "points": 49614,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7a17450af25f89d9"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99224,
+     "points": 49614,
+     "positions": "7a17450af25f89d9"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.2734588999883272,
+    "median_write_s": 0.019152399996528402,
+    "median_peak_mb": 156.5625,
+    "median_read_peak_mb": 156.5625
+   }
+  },
+  "sphere-100k.tm.off": {
+   "bytes": 3927024,
+   "truth": {
+    "triangles": 99224,
+    "points": 49614,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.1417483999975957,
+      "write_s": 0.11868499999400228,
+      "read_peak_mb": 158.3125,
+      "peak_mb": 158.3125,
+      "import_mb": 93.8671875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.14303960002143867,
+      "write_s": 0.12096329999621958,
+      "read_peak_mb": 158.484375,
+      "peak_mb": 158.484375,
+      "import_mb": 94.0546875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.147406600008253,
+      "write_s": 0.1272729999909643,
+      "read_peak_mb": 158.84375,
+      "peak_mb": 158.84375,
+      "import_mb": 94.0859375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-100k.tm.off"
+     ],
+     "triangles": 99224,
+     "points": 49614,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "4d7ed78a53759a77"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99224,
+     "points": 49614,
+     "positions": "4d7ed78a53759a77"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.14303960002143867,
+    "median_write_s": 0.12096329999621958,
+    "median_peak_mb": 158.484375,
+    "median_read_peak_mb": 158.484375
+   }
+  },
+  "sphere-100k.tm.3mf": {
+   "bytes": 1175128,
+   "truth": {
+    "triangles": 99224,
+    "points": 49614,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.29994220001390204,
+      "write_s": 0.23094780000974424,
+      "read_peak_mb": 242.41015625,
+      "peak_mb": 242.41015625,
+      "import_mb": 93.8046875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.30366510001476854,
+      "write_s": 0.2280497000028845,
+      "read_peak_mb": 242.6484375,
+      "peak_mb": 242.6484375,
+      "import_mb": 94.05078125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.32110000000102445,
+      "write_s": 0.24011329998029396,
+      "read_peak_mb": 241.57421875,
+      "peak_mb": 241.57421875,
+      "import_mb": 93.3828125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 99224,
+     "points": 49614,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "566240cdf2deece1"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99224,
+     "points": 49614,
+     "positions": "566240cdf2deece1"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.30366510001476854,
+    "median_write_s": 0.23094780000974424,
+    "median_peak_mb": 242.41015625,
+    "median_read_peak_mb": 242.41015625
+   }
+  },
+  "sphere-100k.tm.dae": {
+   "bytes": 6437681,
+   "truth": {
+    "triangles": 99224,
+    "points": 49614,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.24105350000900216,
+      "write_s": 0.29434319998836145,
+      "read_peak_mb": 195.0546875,
+      "peak_mb": 207.73828125,
+      "import_mb": 93.96484375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.23827110001002438,
+      "write_s": 0.2939669000043068,
+      "read_peak_mb": 195.09375,
+      "peak_mb": 207.4375,
+      "import_mb": 94.23046875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.24220040001091547,
+      "write_s": 0.2920612999878358,
+      "read_peak_mb": 194.8515625,
+      "peak_mb": 207.203125,
+      "import_mb": 94.015625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "d70310a73b214a8da7125d77aead4ff3"
+     ],
+     "triangles": 99224,
+     "points": 49614,
+     "material_colours": [
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "54b903add31ef63e"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99224,
+     "points": 49614,
+     "positions": "54b903add31ef63e"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.24105350000900216,
+    "median_write_s": 0.2939669000043068,
+    "median_peak_mb": 207.4375,
+    "median_read_peak_mb": 195.0546875
+   }
+  },
+  "sphere-100k.mp.stl": {
+   "bytes": 4961284,
+   "truth": {
+    "triangles": 99224,
+    "points": 49614,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.08323039999231696,
+      "write_s": 0.02388470000005327,
+      "read_peak_mb": 147.75,
+      "peak_mb": 147.75,
+      "import_mb": 93.88671875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.07539809998706914,
+      "write_s": 0.022192500007804483,
+      "read_peak_mb": 148.125,
+      "peak_mb": 148.125,
+      "import_mb": 94.2890625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.07536019998951815,
+      "write_s": 0.022132499987492338,
+      "read_peak_mb": 147.44921875,
+      "peak_mb": 147.44921875,
+      "import_mb": 93.5859375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-100k.mp.stl"
+     ],
+     "triangles": 99224,
+     "points": 49614,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "531f3c24a0890b27"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99224,
+     "points": 49614,
+     "positions": "531f3c24a0890b27"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.07539809998706914,
+    "median_write_s": 0.022192500007804483,
+    "median_peak_mb": 147.75,
+    "median_read_peak_mb": 147.75
+   }
+  },
+  "knot-100k.tm.stl": {
+   "bytes": 5000084,
+   "truth": {
+    "triangles": 100000,
+    "points": 50000,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.07626840000739321,
+      "write_s": 0.02269230000092648,
+      "read_peak_mb": 148.1640625,
+      "peak_mb": 148.1640625,
+      "import_mb": 93.91015625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.07636060001095757,
+      "write_s": 0.023029599979054183,
+      "read_peak_mb": 148.03515625,
+      "peak_mb": 148.03515625,
+      "import_mb": 93.78125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0808887000021059,
+      "write_s": 0.022768199996789917,
+      "read_peak_mb": 148.27734375,
+      "peak_mb": 148.27734375,
+      "import_mb": 94.01953125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-100k.tm.stl"
+     ],
+     "triangles": 100000,
+     "points": 50000,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "c73e752932e239f2"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 100000,
+     "points": 50000,
+     "positions": "c73e752932e239f2"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.07636060001095757,
+    "median_write_s": 0.022768199996789917,
+    "median_peak_mb": 148.1640625,
+    "median_read_peak_mb": 148.1640625
+   }
+  },
+  "knot-100k.tm-ascii.stl": {
+   "bytes": 29149951,
+   "truth": {
+    "triangles": 100000,
+    "points": 50000,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.6677517000061926,
+      "write_s": 0.022195500001544133,
+      "read_peak_mb": 281.68359375,
+      "peak_mb": 281.68359375,
+      "import_mb": 93.546875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.6598689999955241,
+      "write_s": 0.02198540000244975,
+      "read_peak_mb": 281.29296875,
+      "peak_mb": 281.29296875,
+      "import_mb": 94.078125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.6516070999787189,
+      "write_s": 0.021910699986619875,
+      "read_peak_mb": 282.828125,
+      "peak_mb": 282.828125,
+      "import_mb": 94.0859375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_1"
+     ],
+     "triangles": 100000,
+     "points": 50000,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "08d5f61a350fb712"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 100000,
+     "points": 50000,
+     "positions": "c73e752932e239f2"
+    },
+    "round_trip_bit_for_bit": false,
+    "median_read_s": 0.6598689999955241,
+    "median_write_s": 0.02198540000244975,
+    "median_peak_mb": 281.68359375,
+    "median_read_peak_mb": 281.68359375
+   }
+  },
+  "knot-100k.tm.ply": {
+   "bytes": 1900220,
+   "truth": {
+    "triangles": 100000,
+    "points": 50000,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.02199170002131723,
+      "write_s": 0.018143399996915832,
+      "read_peak_mb": 107.25,
+      "peak_mb": 116.72265625,
+      "import_mb": 93.8515625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.023209699982544407,
+      "write_s": 0.019214499974623322,
+      "read_peak_mb": 107.25390625,
+      "peak_mb": 116.53515625,
+      "import_mb": 93.78125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.024953699990874156,
+      "write_s": 0.02083890000358224,
+      "read_peak_mb": 107.5078125,
+      "peak_mb": 116.79296875,
+      "import_mb": 93.9375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-100k.tm.ply"
+     ],
+     "triangles": 100000,
+     "points": 50000,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "c73e752932e239f2"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 100000,
+     "points": 50000,
+     "positions": "c73e752932e239f2"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.023209699982544407,
+    "median_write_s": 0.019214499974623322,
+    "median_peak_mb": 116.72265625,
+    "median_read_peak_mb": 107.25390625
+   }
+  },
+  "knot-100k.tm-ascii.ply": {
+   "bytes": 3679615,
+   "truth": {
+    "triangles": 100000,
+    "points": 50000,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.27264629999990575,
+      "write_s": 0.01895839997450821,
+      "read_peak_mb": 156.6640625,
+      "peak_mb": 156.6640625,
+      "import_mb": 93.609375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.28707310001482256,
+      "write_s": 0.019298999977763742,
+      "read_peak_mb": 157.16015625,
+      "peak_mb": 157.16015625,
+      "import_mb": 93.9140625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.2926623999956064,
+      "write_s": 0.019686800020281225,
+      "read_peak_mb": 157.4765625,
+      "peak_mb": 157.4765625,
+      "import_mb": 93.61328125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-100k.tm-ascii.ply"
+     ],
+     "triangles": 100000,
+     "points": 50000,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "cee573289af46d6f"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 100000,
+     "points": 50000,
+     "positions": "cee573289af46d6f"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.28707310001482256,
+    "median_write_s": 0.019298999977763742,
+    "median_peak_mb": 157.16015625,
+    "median_read_peak_mb": 157.16015625
+   }
+  },
+  "knot-100k.tm.off": {
+   "bytes": 3979429,
+   "truth": {
+    "triangles": 100000,
+    "points": 50000,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.14618839998729527,
+      "write_s": 0.12712700001429766,
+      "read_peak_mb": 158.87890625,
+      "peak_mb": 158.87890625,
+      "import_mb": 93.6484375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.14084740000544116,
+      "write_s": 0.1244322000129614,
+      "read_peak_mb": 159.2578125,
+      "peak_mb": 159.2578125,
+      "import_mb": 93.6953125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.14660830001230352,
+      "write_s": 0.12360120000084862,
+      "read_peak_mb": 159.203125,
+      "peak_mb": 159.203125,
+      "import_mb": 93.69921875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-100k.tm.off"
+     ],
+     "triangles": 100000,
+     "points": 50000,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "4d91a294ec0eaa31"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 100000,
+     "points": 50000,
+     "positions": "4d91a294ec0eaa31"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.14618839998729527,
+    "median_write_s": 0.1244322000129614,
+    "median_peak_mb": 159.203125,
+    "median_read_peak_mb": 159.203125
+   }
+  },
+  "knot-100k.tm.3mf": {
+   "bytes": 2014670,
+   "truth": {
+    "triangles": 100000,
+    "points": 50000,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.3144445999932941,
+      "write_s": 0.3086312000232283,
+      "read_peak_mb": 243.328125,
+      "peak_mb": 243.328125,
+      "import_mb": 93.62109375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.31425060000037774,
+      "write_s": 0.30684480001218617,
+      "read_peak_mb": 243.6640625,
+      "peak_mb": 243.6640625,
+      "import_mb": 93.83984375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.3153394999972079,
+      "write_s": 0.3108825999952387,
+      "read_peak_mb": 243.68359375,
+      "peak_mb": 243.68359375,
+      "import_mb": 93.84765625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 100000,
+     "points": 50000,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "08d5f61a350fb712"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 100000,
+     "points": 50000,
+     "positions": "08d5f61a350fb712"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.3144445999932941,
+    "median_write_s": 0.3086312000232283,
+    "median_peak_mb": 243.6640625,
+    "median_read_peak_mb": 243.6640625
+   }
+  },
+  "knot-100k.tm.dae": {
+   "bytes": 6471470,
+   "truth": {
+    "triangles": 100000,
+    "points": 50000,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.24271179997595027,
+      "write_s": 0.30298900001798756,
+      "read_peak_mb": 195.26953125,
+      "peak_mb": 206.890625,
+      "import_mb": 93.7578125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.2551036000077147,
+      "write_s": 0.29528960000607185,
+      "read_peak_mb": 195.84765625,
+      "peak_mb": 208.328125,
+      "import_mb": 93.9140625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.233774699998321,
+      "write_s": 0.2937647999788169,
+      "read_peak_mb": 195.23828125,
+      "peak_mb": 206.48046875,
+      "import_mb": 93.87109375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "aeb241b148e14b6c8e1643f493ad7293"
+     ],
+     "triangles": 100000,
+     "points": 50000,
+     "material_colours": [
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "4255ff34fc00fe74"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 100000,
+     "points": 50000,
+     "positions": "4255ff34fc00fe74"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.24271179997595027,
+    "median_write_s": 0.29528960000607185,
+    "median_peak_mb": 206.890625,
+    "median_read_peak_mb": 195.26953125
+   }
+  },
+  "knot-100k.mp.stl": {
+   "bytes": 5000084,
+   "truth": {
+    "triangles": 100000,
+    "points": 50000,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.07883759998367168,
+      "write_s": 0.02239319999353029,
+      "read_peak_mb": 148.078125,
+      "peak_mb": 148.078125,
+      "import_mb": 93.82421875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.07749639998655766,
+      "write_s": 0.021825900010298938,
+      "read_peak_mb": 148.1953125,
+      "peak_mb": 148.1953125,
+      "import_mb": 93.9375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.07678130001295358,
+      "write_s": 0.022038399998564273,
+      "read_peak_mb": 147.8359375,
+      "peak_mb": 147.8359375,
+      "import_mb": 93.58203125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-100k.mp.stl"
+     ],
+     "triangles": 100000,
+     "points": 50000,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "c73e752932e239f2"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 100000,
+     "points": 50000,
+     "positions": "c73e752932e239f2"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.07749639998655766,
+    "median_write_s": 0.022038399998564273,
+    "median_peak_mb": 148.078125,
+    "median_read_peak_mb": 148.078125
+   }
+  },
+  "pieces-100k.tm.stl": {
+   "bytes": 4999884,
+   "truth": {
+    "triangles": 99996,
+    "points": 66664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.088928000011947,
+      "write_s": 0.022974699997575954,
+      "read_peak_mb": 151.6484375,
+      "peak_mb": 151.6484375,
+      "import_mb": 93.71875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.09020609999424778,
+      "write_s": 0.023767500009853393,
+      "read_peak_mb": 151.71875,
+      "peak_mb": 151.71875,
+      "import_mb": 93.78125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.08546760000172071,
+      "write_s": 0.024673699983395636,
+      "read_peak_mb": 151.7265625,
+      "peak_mb": 151.7265625,
+      "import_mb": 93.79296875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-100k.tm.stl"
+     ],
+     "triangles": 99996,
+     "points": 66664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7351897017399b44"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99996,
+     "points": 66664,
+     "positions": "7351897017399b44"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.088928000011947,
+    "median_write_s": 0.023767500009853393,
+    "median_peak_mb": 151.71875,
+    "median_read_peak_mb": 151.71875
+   }
+  },
+  "pieces-100k.tm-ascii.stl": {
+   "bytes": 11751878,
+   "truth": {
+    "triangles": 99996,
+    "points": 66664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.4537922000163235,
+      "write_s": 0.0232018000097014,
+      "read_peak_mb": 186.61328125,
+      "peak_mb": 186.61328125,
+      "import_mb": 93.49609375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.4561066000023857,
+      "write_s": 0.023140199977206066,
+      "read_peak_mb": 188.1875,
+      "peak_mb": 188.1875,
+      "import_mb": 93.98828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.45331150002311915,
+      "write_s": 0.024306699982844293,
+      "read_peak_mb": 187.88671875,
+      "peak_mb": 187.88671875,
+      "import_mb": 93.875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_1"
+     ],
+     "triangles": 99996,
+     "points": 66664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7351897017399b44"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99996,
+     "points": 66664,
+     "positions": "7351897017399b44"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.4537922000163235,
+    "median_write_s": 0.0232018000097014,
+    "median_peak_mb": 187.88671875,
+    "median_read_peak_mb": 187.88671875
+   }
+  },
+  "pieces-100k.tm.ply": {
+   "bytes": 2100135,
+   "truth": {
+    "triangles": 99996,
+    "points": 66664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.025384000007761642,
+      "write_s": 0.021305799979018047,
+      "read_peak_mb": 110.91015625,
+      "peak_mb": 119.36328125,
+      "import_mb": 94.21484375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.024344700010260567,
+      "write_s": 0.02002080000238493,
+      "read_peak_mb": 110.56640625,
+      "peak_mb": 118.8671875,
+      "import_mb": 93.7265625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.024368700018385425,
+      "write_s": 0.020221899991156533,
+      "read_peak_mb": 110.3515625,
+      "peak_mb": 119.03125,
+      "import_mb": 93.76171875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-100k.tm.ply"
+     ],
+     "triangles": 99996,
+     "points": 66664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7351897017399b44"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99996,
+     "points": 66664,
+     "positions": "7351897017399b44"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.024368700018385425,
+    "median_write_s": 0.020221899991156533,
+    "median_peak_mb": 119.03125,
+    "median_read_peak_mb": 110.56640625
+   }
+  },
+  "pieces-100k.tm-ascii.ply": {
+   "bytes": 4300552,
+   "truth": {
+    "triangles": 99996,
+    "points": 66664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.3138591000169981,
+      "write_s": 0.020639599999412894,
+      "read_peak_mb": 162.59765625,
+      "peak_mb": 162.59765625,
+      "import_mb": 93.74609375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.3198753999895416,
+      "write_s": 0.020620099996449426,
+      "read_peak_mb": 161.96484375,
+      "peak_mb": 161.96484375,
+      "import_mb": 93.7578125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.30698839999968186,
+      "write_s": 0.02006370000890456,
+      "read_peak_mb": 161.9296875,
+      "peak_mb": 161.9296875,
+      "import_mb": 93.7265625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-100k.tm-ascii.ply"
+     ],
+     "triangles": 99996,
+     "points": 66664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7351897017399b44"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99996,
+     "points": 66664,
+     "positions": "7351897017399b44"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.3138591000169981,
+    "median_write_s": 0.020620099996449426,
+    "median_peak_mb": 161.96484375,
+    "median_read_peak_mb": 161.96484375
+   }
+  },
+  "pieces-100k.tm.off": {
+   "bytes": 4700350,
+   "truth": {
+    "triangles": 99996,
+    "points": 66664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.16029689999413677,
+      "write_s": 0.13578789998427965,
+      "read_peak_mb": 162.28515625,
+      "peak_mb": 162.28515625,
+      "import_mb": 93.46875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.1596737000218127,
+      "write_s": 0.14341780001996085,
+      "read_peak_mb": 162.75390625,
+      "peak_mb": 162.75390625,
+      "import_mb": 93.765625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.15647719998378307,
+      "write_s": 0.13501140000880696,
+      "read_peak_mb": 162.0859375,
+      "peak_mb": 162.0859375,
+      "import_mb": 93.74609375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-100k.tm.off"
+     ],
+     "triangles": 99996,
+     "points": 66664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7351897017399b44"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99996,
+     "points": 66664,
+     "positions": "7351897017399b44"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.1596737000218127,
+    "median_write_s": 0.13578789998427965,
+    "median_peak_mb": 162.28515625,
+    "median_read_peak_mb": 162.28515625
+   }
+  },
+  "pieces-100k.tm.3mf": {
+   "bytes": 699861,
+   "truth": {
+    "triangles": 99996,
+    "points": 66664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.3125589000119362,
+      "write_s": 0.18535409998730756,
+      "read_peak_mb": 250.12109375,
+      "peak_mb": 250.12109375,
+      "import_mb": 93.828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.30949559999862686,
+      "write_s": 0.18622920001507737,
+      "read_peak_mb": 250.5390625,
+      "peak_mb": 250.5390625,
+      "import_mb": 93.828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.32039400000940077,
+      "write_s": 0.18411179998656735,
+      "read_peak_mb": 250.5,
+      "peak_mb": 250.5,
+      "import_mb": 93.9296875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 99996,
+     "points": 66664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7351897017399b44"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99996,
+     "points": 66664,
+     "positions": "7351897017399b44"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.3125589000119362,
+    "median_write_s": 0.18535409998730756,
+    "median_peak_mb": 250.5,
+    "median_read_peak_mb": 250.5
+   }
+  },
+  "pieces-100k.tm.dae": {
+   "bytes": 6153890,
+   "truth": {
+    "triangles": 99996,
+    "points": 66664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.2311407999950461,
+      "write_s": 0.28275650000432506,
+      "read_peak_mb": 196.546875,
+      "peak_mb": 209.5234375,
+      "import_mb": 93.83984375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.23672489999444224,
+      "write_s": 0.283832600020105,
+      "read_peak_mb": 196.125,
+      "peak_mb": 208.3203125,
+      "import_mb": 94.02734375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.23079470000811853,
+      "write_s": 0.281920799985528,
+      "read_peak_mb": 196.46484375,
+      "peak_mb": 208.359375,
+      "import_mb": 93.953125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "98b925bbbc054d7a8671948989c4113a"
+     ],
+     "triangles": 99996,
+     "points": 66664,
+     "material_colours": [
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7351897017399b44"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99996,
+     "points": 66664,
+     "positions": "7351897017399b44"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.2311407999950461,
+    "median_write_s": 0.28275650000432506,
+    "median_peak_mb": 208.359375,
+    "median_read_peak_mb": 196.46484375
+   }
+  },
+  "pieces-100k.mp.stl": {
+   "bytes": 4999884,
+   "truth": {
+    "triangles": 99996,
+    "points": 66664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.083969299972523,
+      "write_s": 0.022238000005017966,
+      "read_peak_mb": 152.03125,
+      "peak_mb": 152.03125,
+      "import_mb": 94.11328125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.08312160000787117,
+      "write_s": 0.02263459999812767,
+      "read_peak_mb": 151.83203125,
+      "peak_mb": 151.83203125,
+      "import_mb": 93.8984375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.08746700000483543,
+      "write_s": 0.022720599983586,
+      "read_peak_mb": 151.734375,
+      "peak_mb": 151.734375,
+      "import_mb": 93.80078125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-100k.mp.stl"
+     ],
+     "triangles": 99996,
+     "points": 66664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7351897017399b44"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 99996,
+     "points": 66664,
+     "positions": "7351897017399b44"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.083969299972523,
+    "median_write_s": 0.02263459999812767,
+    "median_peak_mb": 151.83203125,
+    "median_read_peak_mb": 151.83203125
+   }
+  },
+  "sphere-1m.tm.stl": {
+   "bytes": 49900084,
+   "truth": {
+    "triangles": 998000,
+    "points": 499002,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 1.0031635999912396,
+      "write_s": 0.23389329999918118,
+      "read_peak_mb": 631.7265625,
+      "peak_mb": 631.7265625,
+      "import_mb": 93.859375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.944829199986998,
+      "write_s": 0.23927260001073591,
+      "read_peak_mb": 632.65625,
+      "peak_mb": 632.65625,
+      "import_mb": 94.16015625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.9478743999789003,
+      "write_s": 0.2364950999908615,
+      "read_peak_mb": 632.35546875,
+      "peak_mb": 632.35546875,
+      "import_mb": 93.91015625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1m.tm.stl"
+     ],
+     "triangles": 998000,
+     "points": 499002,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "91be346c89256858"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 998000,
+     "points": 499002,
+     "positions": "91be346c89256858"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.9478743999789003,
+    "median_write_s": 0.2364950999908615,
+    "median_peak_mb": 632.35546875,
+    "median_read_peak_mb": 632.35546875
+   }
+  },
+  "sphere-1m.tm-ascii.stl": {
+   "bytes": 290153282,
+   "truth": {
+    "triangles": 998000,
+    "points": 499002,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 30.121861299994634,
+      "write_s": 0.3289661000017077,
+      "read_peak_mb": 1954.87109375,
+      "peak_mb": 1954.87109375,
+      "import_mb": 93.75390625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 29.906520000018645,
+      "write_s": 0.40671810001367703,
+      "read_peak_mb": 1955.359375,
+      "peak_mb": 1955.359375,
+      "import_mb": 93.84765625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 33.49513460000162,
+      "write_s": 0.4377752000000328,
+      "read_peak_mb": 1955.00390625,
+      "peak_mb": 1955.00390625,
+      "import_mb": 93.69921875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_1"
+     ],
+     "triangles": 998000,
+     "points": 499002,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "cab95e7371b6bac3"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 998000,
+     "points": 499002,
+     "positions": "91be346c89256858"
+    },
+    "round_trip_bit_for_bit": false,
+    "median_read_s": 30.121861299994634,
+    "median_write_s": 0.40671810001367703,
+    "median_peak_mb": 1955.00390625,
+    "median_read_peak_mb": 1955.00390625
+   }
+  },
+  "sphere-1m.tm.ply": {
+   "bytes": 18962245,
+   "truth": {
+    "triangles": 998000,
+    "points": 499002,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.2354676999966614,
+      "write_s": 0.16760709998197854,
+      "read_peak_mb": 226.16015625,
+      "peak_mb": 318.70703125,
+      "import_mb": 94.10546875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.24003129999618977,
+      "write_s": 0.17318579999846406,
+      "read_peak_mb": 226.15625,
+      "peak_mb": 317.28515625,
+      "import_mb": 93.7265625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.25042120000580326,
+      "write_s": 0.1730710999981966,
+      "read_peak_mb": 226.421875,
+      "peak_mb": 318.97265625,
+      "import_mb": 93.96484375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1m.tm.ply"
+     ],
+     "triangles": 998000,
+     "points": 499002,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "91be346c89256858"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 998000,
+     "points": 499002,
+     "positions": "91be346c89256858"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.24003129999618977,
+    "median_write_s": 0.1730710999981966,
+    "median_peak_mb": 318.70703125,
+    "median_read_peak_mb": 226.16015625
+   }
+  },
+  "sphere-1m.tm-ascii.ply": {
+   "bytes": 39500257,
+   "truth": {
+    "triangles": 998000,
+    "points": 499002,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 4.054032500018366,
+      "write_s": 0.29017410002416,
+      "read_peak_mb": 710.51953125,
+      "peak_mb": 710.51953125,
+      "import_mb": 93.88671875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 4.10596099999384,
+      "write_s": 0.2862050000112504,
+      "read_peak_mb": 710.97265625,
+      "peak_mb": 710.97265625,
+      "import_mb": 94.2734375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 3.858174399996642,
+      "write_s": 0.2956094999972265,
+      "read_peak_mb": 710.6796875,
+      "peak_mb": 710.6796875,
+      "import_mb": 93.7265625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1m.tm-ascii.ply"
+     ],
+     "triangles": 998000,
+     "points": 499002,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "996619d46b61e99d"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 998000,
+     "points": 499002,
+     "positions": "996619d46b61e99d"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 4.054032500018366,
+    "median_write_s": 0.29017410002416,
+    "median_peak_mb": 710.6796875,
+    "median_read_peak_mb": 710.6796875
+   }
+  },
+  "sphere-1m.tm.off": {
+   "bytes": 42494083,
+   "truth": {
+    "triangles": 998000,
+    "points": 499002,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 2.0058576999872457,
+      "write_s": 2.517544699978316,
+      "read_peak_mb": 738.4296875,
+      "peak_mb": 738.4296875,
+      "import_mb": 94.2578125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 2.0083119999908376,
+      "write_s": 2.465229299996281,
+      "read_peak_mb": 737.859375,
+      "peak_mb": 737.859375,
+      "import_mb": 93.90625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 1.9807548000244424,
+      "write_s": 2.2940398000064306,
+      "read_peak_mb": 737.92578125,
+      "peak_mb": 737.92578125,
+      "import_mb": 94.0,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1m.tm.off"
+     ],
+     "triangles": 998000,
+     "points": 499002,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "2968e2d0e775ba4d"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 998000,
+     "points": 499002,
+     "positions": "2968e2d0e775ba4d"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 2.0058576999872457,
+    "median_write_s": 2.465229299996281,
+    "median_peak_mb": 737.92578125,
+    "median_read_peak_mb": 737.92578125
+   }
+  },
+  "sphere-1m.tm.3mf": {
+   "bytes": 12407025,
+   "truth": {
+    "triangles": 998000,
+    "points": 499002,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 6.631439299992053,
+      "write_s": 4.805144399986602,
+      "read_peak_mb": 1566.48828125,
+      "peak_mb": 1566.48828125,
+      "import_mb": 93.53515625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 6.735894399986137,
+      "write_s": 4.7809159999887925,
+      "read_peak_mb": 1566.296875,
+      "peak_mb": 1566.296875,
+      "import_mb": 93.3984375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 6.66673830000218,
+      "write_s": 4.7289430999953765,
+      "read_peak_mb": 1566.09375,
+      "peak_mb": 1566.09375,
+      "import_mb": 93.625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 998000,
+     "points": 499002,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "cab95e7371b6bac3"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 998000,
+     "points": 499002,
+     "positions": "cab95e7371b6bac3"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 6.66673830000218,
+    "median_write_s": 4.7809159999887925,
+    "median_peak_mb": 1566.296875,
+    "median_read_peak_mb": 1566.296875
+   }
+  },
+  "sphere-1m.tm.dae": {
+   "bytes": 70670305,
+   "truth": {
+    "triangles": 998000,
+    "points": 499002,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 7.005406400014181,
+      "write_s": 5.428380400000606,
+      "read_peak_mb": 1077.09765625,
+      "peak_mb": 1152.1796875,
+      "import_mb": 93.9453125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 7.009197599982144,
+      "write_s": 5.444800600002054,
+      "read_peak_mb": 1078.1640625,
+      "peak_mb": 1153.328125,
+      "import_mb": 93.80859375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 6.871696400019573,
+      "write_s": 5.484372300008545,
+      "read_peak_mb": 1076.9765625,
+      "peak_mb": 1152.44140625,
+      "import_mb": 93.953125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "147b9c36109048e981c68850819eb3cf"
+     ],
+     "triangles": 998000,
+     "points": 499002,
+     "material_colours": [
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "5092c09f4e124041"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 998000,
+     "points": 499002,
+     "positions": "5092c09f4e124041"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 7.005406400014181,
+    "median_write_s": 5.444800600002054,
+    "median_peak_mb": 1152.44140625,
+    "median_read_peak_mb": 1077.09765625
+   }
+  },
+  "sphere-1m.mp.stl": {
+   "bytes": 49900084,
+   "truth": {
+    "triangles": 998000,
+    "points": 499002,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.9792795999965165,
+      "write_s": 0.23116270001628436,
+      "read_peak_mb": 632.21484375,
+      "peak_mb": 632.21484375,
+      "import_mb": 94.01953125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.9660192000155803,
+      "write_s": 0.23125769998296164,
+      "read_peak_mb": 632.41015625,
+      "peak_mb": 632.41015625,
+      "import_mb": 93.88671875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.9570817000058014,
+      "write_s": 0.23977179999928921,
+      "read_peak_mb": 632.16796875,
+      "peak_mb": 632.16796875,
+      "import_mb": 93.9765625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "sphere-1m.mp.stl"
+     ],
+     "triangles": 998000,
+     "points": 499002,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "91be346c89256858"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 998000,
+     "points": 499002,
+     "positions": "91be346c89256858"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.9660192000155803,
+    "median_write_s": 0.23125769998296164,
+    "median_peak_mb": 632.21484375,
+    "median_read_peak_mb": 632.21484375
+   }
+  },
+  "knot-1m.tm.stl": {
+   "bytes": 49991284,
+   "truth": {
+    "triangles": 999824,
+    "points": 499912,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 1.0265671000233851,
+      "write_s": 0.2358881000254769,
+      "read_peak_mb": 633.08203125,
+      "peak_mb": 633.08203125,
+      "import_mb": 93.56640625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.9644856999802869,
+      "write_s": 0.22973829999682494,
+      "read_peak_mb": 633.4375,
+      "peak_mb": 633.4375,
+      "import_mb": 93.94921875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.9770391999918502,
+      "write_s": 0.23269880001316778,
+      "read_peak_mb": 633.4765625,
+      "peak_mb": 633.4765625,
+      "import_mb": 93.90625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-1m.tm.stl"
+     ],
+     "triangles": 999824,
+     "points": 499912,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "1baebc0c71958ee7"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 999824,
+     "points": 499912,
+     "positions": "1baebc0c71958ee7"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.9770391999918502,
+    "median_write_s": 0.23269880001316778,
+    "median_peak_mb": 633.4375,
+    "median_read_peak_mb": 633.4375
+   }
+  },
+  "knot-1m.tm.ply": {
+   "bytes": 18996877,
+   "truth": {
+    "triangles": 999824,
+    "points": 499912,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.2535951000172645,
+      "write_s": 0.16744760001893155,
+      "read_peak_mb": 226.65234375,
+      "peak_mb": 319.37109375,
+      "import_mb": 93.9296875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.2517994999943767,
+      "write_s": 0.16998040000908077,
+      "read_peak_mb": 226.3046875,
+      "peak_mb": 319.01953125,
+      "import_mb": 94.03125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.24591159998090006,
+      "write_s": 0.16500490001635626,
+      "read_peak_mb": 226.72265625,
+      "peak_mb": 318.01953125,
+      "import_mb": 93.97265625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "knot-1m.tm.ply"
+     ],
+     "triangles": 999824,
+     "points": 499912,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "1baebc0c71958ee7"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 999824,
+     "points": 499912,
+     "positions": "1baebc0c71958ee7"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.2517994999943767,
+    "median_write_s": 0.16744760001893155,
+    "median_peak_mb": 319.01953125,
+    "median_read_peak_mb": 226.65234375
+   }
+  },
+  "knot-1m.tm.3mf": {
+   "bytes": 20299988,
+   "truth": {
+    "triangles": 999824,
+    "points": 499912,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 6.77704069999163,
+      "write_s": 6.218817699991632,
+      "read_peak_mb": 1569.08203125,
+      "peak_mb": 1569.08203125,
+      "import_mb": 93.7265625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 6.640854800003581,
+      "write_s": 6.120280499977525,
+      "read_peak_mb": 1568.76953125,
+      "peak_mb": 1568.76953125,
+      "import_mb": 93.70703125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 6.94738120000693,
+      "write_s": 6.271558499982348,
+      "read_peak_mb": 1568.734375,
+      "peak_mb": 1568.734375,
+      "import_mb": 93.49609375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 999824,
+     "points": 499912,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "eae515e4e8873668"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 999824,
+     "points": 499912,
+     "positions": "eae515e4e8873668"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 6.77704069999163,
+    "median_write_s": 6.218817699991632,
+    "median_peak_mb": 1568.76953125,
+    "median_read_peak_mb": 1568.76953125
+   }
+  },
+  "pieces-1m.tm.stl": {
+   "bytes": 49999884,
+   "truth": {
+    "triangles": 999996,
+    "points": 666664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.9177663999726065,
+      "write_s": 0.24329459998989478,
+      "read_peak_mb": 661.140625,
+      "peak_mb": 661.140625,
+      "import_mb": 94.2578125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.9185737999796402,
+      "write_s": 0.2513205999857746,
+      "read_peak_mb": 661.87890625,
+      "peak_mb": 661.87890625,
+      "import_mb": 93.6953125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.9217799999751151,
+      "write_s": 0.23964430001797155,
+      "read_peak_mb": 661.90234375,
+      "peak_mb": 661.90234375,
+      "import_mb": 93.73828125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-1m.tm.stl"
+     ],
+     "triangles": 999996,
+     "points": 666664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "daed411136412b78"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 999996,
+     "points": 666664,
+     "positions": "daed411136412b78"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.9185737999796402,
+    "median_write_s": 0.24329459998989478,
+    "median_peak_mb": 661.87890625,
+    "median_read_peak_mb": 661.87890625
+   }
+  },
+  "pieces-1m.tm.ply": {
+   "bytes": 21000137,
+   "truth": {
+    "triangles": 999996,
+    "points": 666664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.24493280000751838,
+      "write_s": 0.19723590000648983,
+      "read_peak_mb": 258.86328125,
+      "peak_mb": 343.96875,
+      "import_mb": 93.921875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.2468628000060562,
+      "write_s": 0.19136789999902248,
+      "read_peak_mb": 258.30859375,
+      "peak_mb": 342.0546875,
+      "import_mb": 93.65625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.2554154999961611,
+      "write_s": 0.19437620000098832,
+      "read_peak_mb": 259.03515625,
+      "peak_mb": 342.86328125,
+      "import_mb": 94.02734375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "pieces-1m.tm.ply"
+     ],
+     "triangles": 999996,
+     "points": 666664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "daed411136412b78"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 999996,
+     "points": 666664,
+     "positions": "daed411136412b78"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.2468628000060562,
+    "median_write_s": 0.19437620000098832,
+    "median_peak_mb": 342.86328125,
+    "median_read_peak_mb": 258.86328125
+   }
+  },
+  "pieces-1m.tm.3mf": {
+   "bytes": 6892896,
+   "truth": {
+    "triangles": 999996,
+    "points": 666664,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 7.101762000005692,
+      "write_s": 3.741210799984401,
+      "read_peak_mb": 1630.62109375,
+      "peak_mb": 1630.62109375,
+      "import_mb": 93.71875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 7.136649299995042,
+      "write_s": 3.8652465000050142,
+      "read_peak_mb": 1629.90234375,
+      "peak_mb": 1629.90234375,
+      "import_mb": 93.44921875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 7.1493569999875035,
+      "write_s": 3.934629399998812,
+      "read_peak_mb": 1630.85546875,
+      "peak_mb": 1630.85546875,
+      "import_mb": 93.921875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 999996,
+     "points": 666664,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "daed411136412b78"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 999996,
+     "points": 666664,
+     "positions": "daed411136412b78"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 7.136649299995042,
+    "median_write_s": 3.8652465000050142,
+    "median_peak_mb": 1630.62109375,
+    "median_read_peak_mb": 1630.62109375
+   }
+  },
+  "parts.tm.3mf": {
+   "bytes": 15736,
+   "truth": {
+    "triangles": 1024,
+    "parts": 4,
+    "names": [
+     "Body",
+     "Lid",
+     "Knob",
+     "Screws"
+    ],
+    "colours": {
+     "Body": [
+      200,
+      30,
+      30,
+      255
+     ],
+     "Lid": [
+      30,
+      200,
+      30,
+      255
+     ],
+     "Knob": [
+      30,
+      30,
+      200,
+      255
+     ],
+     "Screws": [
+      220,
+      200,
+      40,
+      255
+     ]
+    }
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.006799199996748939,
+      "write_s": 0.004063500004122034,
+      "read_peak_mb": 97.09375,
+      "peak_mb": 97.3359375,
+      "import_mb": 94.0,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.007249899994349107,
+      "write_s": 0.004312400007620454,
+      "read_peak_mb": 96.72265625,
+      "peak_mb": 96.96875,
+      "import_mb": 93.6328125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0073275000031571835,
+      "write_s": 0.004296500002965331,
+      "read_peak_mb": 96.8671875,
+      "peak_mb": 97.09765625,
+      "import_mb": 93.8359375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 4,
+     "names": [
+      "Body",
+      "Screws",
+      "Knob",
+      "Lid"
+     ],
+     "triangles": 1024,
+     "points": 542,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "7cff3f38bd003e4f"
+    },
+    "back": {
+     "parts": 4,
+     "triangles": 1024,
+     "points": 542,
+     "positions": "7cff3f38bd003e4f"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.007249899994349107,
+    "median_write_s": 0.004296500002965331,
+    "median_peak_mb": 97.09765625,
+    "median_read_peak_mb": 96.8671875
+   }
+  },
+  "parts.tm.dae": {
+   "bytes": 56722,
+   "truth": {
+    "triangles": 1024,
+    "parts": 4,
+    "names": [
+     "Body",
+     "Lid",
+     "Knob",
+     "Screws"
+    ],
+    "colours": {
+     "Body": [
+      200,
+      30,
+      30,
+      255
+     ],
+     "Lid": [
+      30,
+      200,
+      30,
+      255
+     ],
+     "Knob": [
+      30,
+      30,
+      200,
+      255
+     ],
+     "Screws": [
+      220,
+      200,
+      40,
+      255
+     ]
+    }
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.028576500015333295,
+      "write_s": 0.004604599991580471,
+      "read_peak_mb": 98.15625,
+      "peak_mb": 98.8984375,
+      "import_mb": 93.41796875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.02909120000549592,
+      "write_s": 0.004731399996671826,
+      "read_peak_mb": 98.35546875,
+      "peak_mb": 99.12109375,
+      "import_mb": 93.890625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.028422500006854534,
+      "write_s": 0.004629900009604171,
+      "read_peak_mb": 98.34765625,
+      "peak_mb": 99.09765625,
+      "import_mb": 93.703125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "d99d9cdffbbd419e86f39c5cbb590b73"
+     ],
+     "triangles": 1024,
+     "points": 542,
+     "material_colours": [
+      [
+       30,
+       30,
+       200
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "1c6d232c6b47ac83"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1024,
+     "points": 542,
+     "positions": "1c6d232c6b47ac83"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.028576500015333295,
+    "median_write_s": 0.004629900009604171,
+    "median_peak_mb": 99.09765625,
+    "median_read_peak_mb": 98.34765625
+   }
+  },
+  "parts.tm.ply": {
+   "bytes": 24209,
+   "truth": {
+    "triangles": 1024,
+    "parts": 4,
+    "names": [
+     "Body",
+     "Lid",
+     "Knob",
+     "Screws"
+    ],
+    "colours": {
+     "Body": [
+      200,
+      30,
+      30,
+      255
+     ],
+     "Lid": [
+      30,
+      200,
+      30,
+      255
+     ],
+     "Knob": [
+      30,
+      30,
+      200,
+      255
+     ],
+     "Screws": [
+      220,
+      200,
+      40,
+      255
+     ]
+    }
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0011762000212911516,
+      "write_s": 0.0021711000008508563,
+      "read_peak_mb": 94.11328125,
+      "peak_mb": 94.42578125,
+      "import_mb": 93.75390625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0012647999974433333,
+      "write_s": 0.0023879999935161322,
+      "read_peak_mb": 94.15625,
+      "peak_mb": 94.48828125,
+      "import_mb": 93.765625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0012787999876309186,
+      "write_s": 0.0021850000193808228,
+      "read_peak_mb": 93.93359375,
+      "peak_mb": 94.27734375,
+      "import_mb": 93.5625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "parts.tm.ply"
+     ],
+     "triangles": 1024,
+     "points": 542,
+     "material_colours": [],
+     "corner_colours": true,
+     "uvs": false,
+     "normals": false,
+     "positions": "e55378ff454b85ee"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1024,
+     "points": 542,
+     "positions": "e55378ff454b85ee"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0012647999974433333,
+    "median_write_s": 0.0021850000193808228,
+    "median_peak_mb": 94.42578125,
+    "median_read_peak_mb": 94.11328125
+   }
+  },
+  "parts.tm.stl": {
+   "bytes": 51284,
+   "truth": {
+    "triangles": 1024,
+    "parts": 4,
+    "names": [
+     "Body",
+     "Lid",
+     "Knob",
+     "Screws"
+    ],
+    "colours": {
+     "Body": [
+      200,
+      30,
+      30,
+      255
+     ],
+     "Lid": [
+      30,
+      200,
+      30,
+      255
+     ],
+     "Knob": [
+      30,
+      30,
+      200,
+      255
+     ],
+     "Screws": [
+      220,
+      200,
+      40,
+      255
+     ]
+    }
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0017183000163640827,
+      "write_s": 0.0008667999936733395,
+      "read_peak_mb": 94.58203125,
+      "peak_mb": 94.6953125,
+      "import_mb": 93.67578125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0016987999842967838,
+      "write_s": 0.0013946000253781676,
+      "read_peak_mb": 94.78515625,
+      "peak_mb": 94.8984375,
+      "import_mb": 93.8984375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0017136000096797943,
+      "write_s": 0.0010812999971676618,
+      "read_peak_mb": 94.70703125,
+      "peak_mb": 94.8203125,
+      "import_mb": 93.7421875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "parts.tm.stl"
+     ],
+     "triangles": 1024,
+     "points": 542,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "e55378ff454b85ee"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1024,
+     "points": 542,
+     "positions": "e55378ff454b85ee"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0017136000096797943,
+    "median_write_s": 0.0010812999971676618,
+    "median_peak_mb": 94.8203125,
+    "median_read_peak_mb": 94.70703125
+   }
+  },
+  "mirrored-1k.tm.3mf": {
+   "bytes": 41773,
+   "truth": {
+    "triangles": 2000,
+    "parts": 2,
+    "names": [
+     "right",
+     "left"
+    ],
+    "mirrored": "left"
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.00910739999380894,
+      "write_s": 0.007211999996798113,
+      "read_peak_mb": 97.68359375,
+      "peak_mb": 97.6953125,
+      "import_mb": 93.4375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.009001400001579896,
+      "write_s": 0.009879699995508417,
+      "read_peak_mb": 97.73828125,
+      "peak_mb": 97.75,
+      "import_mb": 93.53125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.009344000020064414,
+      "write_s": 0.007570199988549575,
+      "read_peak_mb": 98.21875,
+      "peak_mb": 98.23046875,
+      "import_mb": 93.984375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 2,
+     "names": [
+      "right",
+      "left"
+     ],
+     "triangles": 2000,
+     "points": 1000,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "91634618bb6c4c4b"
+    },
+    "back": {
+     "parts": 2,
+     "triangles": 2000,
+     "points": 1000,
+     "positions": "91634618bb6c4c4b"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.00910739999380894,
+    "median_write_s": 0.007570199988549575,
+    "median_peak_mb": 97.75,
+    "median_read_peak_mb": 97.73828125
+   }
+  },
+  "mirrored-100k.tm.3mf": {
+   "bytes": 4029477,
+   "truth": {
+    "triangles": 200000,
+    "parts": 2,
+    "names": [
+     "right",
+     "left"
+    ],
+    "mirrored": "left"
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.6409509000077378,
+      "write_s": 0.6234416000079364,
+      "read_peak_mb": 381.1796875,
+      "peak_mb": 381.1796875,
+      "import_mb": 93.734375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.6320243000227492,
+      "write_s": 0.6117629999935161,
+      "read_peak_mb": 380.21484375,
+      "peak_mb": 380.21484375,
+      "import_mb": 93.77734375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.6282813999860082,
+      "write_s": 0.618046299990965,
+      "read_peak_mb": 381.43359375,
+      "peak_mb": 381.43359375,
+      "import_mb": 94.12890625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 2,
+     "names": [
+      "right",
+      "left"
+     ],
+     "triangles": 200000,
+     "points": 100000,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "60766754d7e5f175"
+    },
+    "back": {
+     "parts": 2,
+     "triangles": 200000,
+     "points": 100000,
+     "positions": "60766754d7e5f175"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.6320243000227492,
+    "median_write_s": 0.618046299990965,
+    "median_peak_mb": 381.1796875,
+    "median_read_peak_mb": 381.1796875
+   }
+  },
+  "vertex-colours.tm.ply": {
+   "bytes": 20488,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1,
+    "vertex_colours": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0010896000021602958,
+      "write_s": 0.00141050000092946,
+      "read_peak_mb": 94.1875,
+      "peak_mb": 94.390625,
+      "import_mb": 93.78515625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0011206000053789467,
+      "write_s": 0.0014584999880753458,
+      "read_peak_mb": 94.05078125,
+      "peak_mb": 94.26953125,
+      "import_mb": 93.70703125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0011055000068154186,
+      "write_s": 0.001413200021488592,
+      "read_peak_mb": 94.3359375,
+      "peak_mb": 94.54296875,
+      "import_mb": 94.01171875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "vertex-colours.tm.ply"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": true,
+     "uvs": false,
+     "normals": false,
+     "positions": "9bf36db149c7afef"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "9bf36db149c7afef"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0011055000068154186,
+    "median_write_s": 0.001413200021488592,
+    "median_peak_mb": 94.390625,
+    "median_read_peak_mb": 94.1875
+   }
+  },
+  "vertex-colours.tm.off": {
+   "bytes": 32277,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1,
+    "vertex_colours": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0018438000115565956,
+      "write_s": 0.0019096999894827604,
+      "read_peak_mb": 94.9296875,
+      "peak_mb": 95.16015625,
+      "import_mb": 94.09765625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0019073000003118068,
+      "write_s": 0.001905899989651516,
+      "read_peak_mb": 94.8046875,
+      "peak_mb": 95.02734375,
+      "import_mb": 93.98046875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.001894199987873435,
+      "write_s": 0.001883999997517094,
+      "read_peak_mb": 94.77734375,
+      "peak_mb": 95.0078125,
+      "import_mb": 93.890625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "vertex-colours.tm.off"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "5fbff23766081d76"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "5fbff23766081d76"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.001894199987873435,
+    "median_write_s": 0.001905899989651516,
+    "median_peak_mb": 95.02734375,
+    "median_read_peak_mb": 94.8046875
+   }
+  },
+  "vertex-colours.tm.3mf": {
+   "bytes": 12108,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1,
+    "vertex_colours": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.00584490000619553,
+      "write_s": 0.0037364000163506716,
+      "read_peak_mb": 96.80859375,
+      "peak_mb": 97.10546875,
+      "import_mb": 94.06640625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.005973699997412041,
+      "write_s": 0.0038930000155232847,
+      "read_peak_mb": 96.5546875,
+      "peak_mb": 96.859375,
+      "import_mb": 93.80859375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.005708900018362328,
+      "write_s": 0.0035706000053323805,
+      "read_peak_mb": 96.5703125,
+      "peak_mb": 96.8671875,
+      "import_mb": 93.8984375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "geometry_0"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "ba60e97e4064a614"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "ba60e97e4064a614"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.00584490000619553,
+    "median_write_s": 0.0037364000163506716,
+    "median_peak_mb": 96.8671875,
+    "median_read_peak_mb": 96.5703125
+   }
+  },
+  "vertex-colours.tm.dae": {
+   "bytes": 79756,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1,
+    "vertex_colours": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.029190200002631173,
+      "write_s": 0.004509299993515015,
+      "read_peak_mb": 98.44921875,
+      "peak_mb": 99.18359375,
+      "import_mb": 93.93359375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.02858159999595955,
+      "write_s": 0.0045313000155147165,
+      "read_peak_mb": 98.33984375,
+      "peak_mb": 99.078125,
+      "import_mb": 93.74609375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.02782300001126714,
+      "write_s": 0.0047602000122424215,
+      "read_peak_mb": 98.3203125,
+      "peak_mb": 99.05859375,
+      "import_mb": 93.86328125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "ae828c4e1907475588cf395e3c92c997"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [
+      [
+       127,
+       127,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "b2578d7579f86fc0"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "b2578d7579f86fc0"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.02858159999595955,
+    "median_write_s": 0.0045313000155147165,
+    "median_peak_mb": 99.078125,
+    "median_read_peak_mb": 98.33984375
+   }
+  },
+  "uv.tm.ply": {
+   "bytes": 26227,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1,
+    "uvs": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0016740999999456108,
+      "write_s": 0.0021576999861281365,
+      "read_peak_mb": 94.47265625,
+      "peak_mb": 94.6640625,
+      "import_mb": 93.85546875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0017424000252503902,
+      "write_s": 0.0022350000217556953,
+      "read_peak_mb": 94.3671875,
+      "peak_mb": 94.5625,
+      "import_mb": 93.80078125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0015107000072021037,
+      "write_s": 0.0021456999820657074,
+      "read_peak_mb": 94.2109375,
+      "peak_mb": 94.41015625,
+      "import_mb": 93.5859375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "uv.tm.ply"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [
+      [
+       102,
+       102,
+       102
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": true,
+     "normals": false,
+     "positions": "9bf36db149c7afef"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "9bf36db149c7afef"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0016740999999456108,
+    "median_write_s": 0.0021576999861281365,
+    "median_peak_mb": 94.5625,
+    "median_read_peak_mb": 94.3671875
+   }
+  },
+  "uv.tm.dae": {
+   "bytes": 71799,
+   "truth": {
+    "triangles": 960,
+    "points": 482,
+    "parts": 1,
+    "uvs": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.028317200019955635,
+      "write_s": 0.004996700008632615,
+      "read_peak_mb": 98.40625,
+      "peak_mb": 99.31640625,
+      "import_mb": 93.67578125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.029070899996440858,
+      "write_s": 0.005045099998824298,
+      "read_peak_mb": 98.390625,
+      "peak_mb": 99.2578125,
+      "import_mb": 93.890625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.029160500009311363,
+      "write_s": 0.005307399987941608,
+      "read_peak_mb": 98.484375,
+      "peak_mb": 99.375,
+      "import_mb": 93.78515625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "17b05aaeb0534e04a0a7524096c7a77d"
+     ],
+     "triangles": 960,
+     "points": 482,
+     "material_colours": [
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": true,
+     "normals": false,
+     "positions": "b2578d7579f86fc0"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 960,
+     "points": 482,
+     "positions": "b2578d7579f86fc0"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.029070899996440858,
+    "median_write_s": 0.005045099998824298,
+    "median_peak_mb": 99.31640625,
+    "median_read_peak_mb": 98.40625
+   }
+  },
+  "cloud.tm.ply": {
+   "bytes": 80241,
+   "truth": {
+    "triangles": 0,
+    "points": 5000,
+    "parts": 1,
+    "point_colours": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0005547000037040561,
+      "write_s": 0.0008903999987524003,
+      "read_peak_mb": 94.30078125,
+      "peak_mb": 94.48828125,
+      "import_mb": 94.03125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0005672000115737319,
+      "write_s": 0.0008517999958712608,
+      "read_peak_mb": 94.125,
+      "peak_mb": 94.3125,
+      "import_mb": 93.8359375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0005589999782387167,
+      "write_s": 0.000818000000435859,
+      "read_peak_mb": 94.19140625,
+      "peak_mb": 94.3828125,
+      "import_mb": 93.8984375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "cloud.tm.ply"
+     ],
+     "triangles": 0,
+     "points": 5000,
+     "material_colours": [],
+     "corner_colours": true,
+     "uvs": false,
+     "normals": false,
+     "positions": "e51a95ed4b5baa62"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 0,
+     "points": 5000,
+     "positions": "e51a95ed4b5baa62"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0005589999782387167,
+    "median_write_s": 0.0008517999958712608,
+    "median_peak_mb": 94.3828125,
+    "median_read_peak_mb": 94.19140625
+   }
+  },
+  "cloud.tm-ascii.ply": {
+   "bytes": 246142,
+   "truth": {
+    "triangles": 0,
+    "points": 5000,
+    "parts": 1,
+    "point_colours": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.010674199991626665,
+      "write_s": 0.0011405000113882124,
+      "read_peak_mb": 97.08984375,
+      "peak_mb": 97.12890625,
+      "import_mb": 93.734375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.010812900000018999,
+      "write_s": 0.0009353999921586365,
+      "read_peak_mb": 97.015625,
+      "peak_mb": 97.0546875,
+      "import_mb": 93.81640625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.010658300016075373,
+      "write_s": 0.0009438999986741692,
+      "read_peak_mb": 96.625,
+      "peak_mb": 96.6640625,
+      "import_mb": 93.3984375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "cloud.tm-ascii.ply"
+     ],
+     "triangles": 0,
+     "points": 5000,
+     "material_colours": [],
+     "corner_colours": true,
+     "uvs": false,
+     "normals": false,
+     "positions": "9532a9388afd534b"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 0,
+     "points": 5000,
+     "positions": "9532a9388afd534b"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.010674199991626665,
+    "median_write_s": 0.0009438999986741692,
+    "median_peak_mb": 97.0546875,
+    "median_read_peak_mb": 97.015625
+   }
+  },
+  "edge/stl-ascii-two-solids.stl": {
+   "bytes": 5216,
+   "truth": {
+    "triangles": 24,
+    "points": 16,
+    "parts": 2,
+    "names": [
+     "first",
+     "second"
+    ]
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0009463000169489533,
+      "write_s": 0.0007471000135410577,
+      "read_peak_mb": 94.0703125,
+      "peak_mb": 94.234375,
+      "import_mb": 93.77734375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.000995899987174198,
+      "write_s": 0.000741700001526624,
+      "read_peak_mb": 94.453125,
+      "peak_mb": 94.6171875,
+      "import_mb": 94.15234375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0010722000151872635,
+      "write_s": 0.0008145000028889626,
+      "read_peak_mb": 94.31640625,
+      "peak_mb": 94.48046875,
+      "import_mb": 94.01953125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 2,
+     "names": [
+      "first",
+      "second"
+     ],
+     "triangles": 24,
+     "points": 16,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "f523fe3932f836c6"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 24,
+     "points": 16,
+     "positions": "f523fe3932f836c6"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.000995899987174198,
+    "median_write_s": 0.0007471000135410577,
+    "median_peak_mb": 94.48046875,
+    "median_read_peak_mb": 94.31640625
+   }
+  },
+  "edge/stl-binary.stl": {
+   "bytes": 1284,
+   "truth": {
+    "triangles": 24,
+    "points": 16,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0007587000145576894,
+      "write_s": 0.0006873000238556415,
+      "read_peak_mb": 94.26171875,
+      "peak_mb": 94.42578125,
+      "import_mb": 93.94921875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0008389000140596181,
+      "write_s": 0.000741399999242276,
+      "read_peak_mb": 94.0625,
+      "peak_mb": 94.2265625,
+      "import_mb": 93.75,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0007890000124461949,
+      "write_s": 0.0007411999977193773,
+      "read_peak_mb": 94.4375,
+      "peak_mb": 94.60546875,
+      "import_mb": 94.0859375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "stl-binary.stl"
+     ],
+     "triangles": 24,
+     "points": 16,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "23779877e9c63fbc"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 24,
+     "points": 16,
+     "positions": "23779877e9c63fbc"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0007890000124461949,
+    "median_write_s": 0.0007411999977193773,
+    "median_peak_mb": 94.42578125,
+    "median_read_peak_mb": 94.26171875
+   }
+  },
+  "edge/stl-solid-header-binary.stl": {
+   "bytes": 1284,
+   "truth": {
+    "triangles": 24,
+    "points": 16,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0008641000022180378,
+      "write_s": 0.0008124999876599759,
+      "read_peak_mb": 93.671875,
+      "peak_mb": 93.8359375,
+      "import_mb": 93.359375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.000758699985453859,
+      "write_s": 0.0006830999918747693,
+      "read_peak_mb": 93.9765625,
+      "peak_mb": 94.140625,
+      "import_mb": 93.66015625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0007526999979745597,
+      "write_s": 0.0007721000001765788,
+      "read_peak_mb": 94.0078125,
+      "peak_mb": 94.171875,
+      "import_mb": 93.6953125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "stl-solid-header-binary.stl"
+     ],
+     "triangles": 24,
+     "points": 16,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "23779877e9c63fbc"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 24,
+     "points": 16,
+     "positions": "23779877e9c63fbc"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.000758699985453859,
+    "median_write_s": 0.0007721000001765788,
+    "median_peak_mb": 94.140625,
+    "median_read_peak_mb": 93.9765625
+   }
+  },
+  "edge/stl-trailing-bytes.stl": {
+   "bytes": 1291,
+   "truth": {
+    "triangles": 24,
+    "points": 16,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 3,
+      "read_s": null,
+      "write_s": null,
+      "read_peak_mb": null,
+      "peak_mb": null,
+      "import_mb": 93.63671875,
+      "reason": "ModuleNotFoundError: No module named 'charset_normalizer'"
+     },
+     {
+      "exit_code": 3,
+      "read_s": null,
+      "write_s": null,
+      "read_peak_mb": null,
+      "peak_mb": null,
+      "import_mb": 93.7265625,
+      "reason": "ModuleNotFoundError: No module named 'charset_normalizer'"
+     },
+     {
+      "exit_code": 3,
+      "read_s": null,
+      "write_s": null,
+      "read_peak_mb": null,
+      "peak_mb": null,
+      "import_mb": 94.046875,
+      "reason": "ModuleNotFoundError: No module named 'charset_normalizer'"
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 3,
+    "reason": "ModuleNotFoundError: No module named 'charset_normalizer'",
+    "facts": null,
+    "back": null,
+    "round_trip_bit_for_bit": null,
+    "median_read_s": null,
+    "median_write_s": null,
+    "median_peak_mb": null,
+    "median_read_peak_mb": null
+   }
+  },
+  "edge/stl-colour-viscam.stl": {
+   "bytes": 1284,
+   "truth": {
+    "triangles": 24,
+    "points": 16,
+    "parts": 1,
+    "face_colours": {
+     "red": 12,
+     "blue": 12
+    }
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0007257999968715012,
+      "write_s": 0.0006640000210609287,
+      "read_peak_mb": 94.05859375,
+      "peak_mb": 94.22265625,
+      "import_mb": 93.74609375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0008583999879192561,
+      "write_s": 0.0007497999758925289,
+      "read_peak_mb": 94.3125,
+      "peak_mb": 94.4765625,
+      "import_mb": 93.9765625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0007735999824944884,
+      "write_s": 0.0007040000054985285,
+      "read_peak_mb": 94.33203125,
+      "peak_mb": 94.49609375,
+      "import_mb": 94.01953125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "stl-colour-viscam.stl"
+     ],
+     "triangles": 24,
+     "points": 16,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "23779877e9c63fbc"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 24,
+     "points": 16,
+     "positions": "23779877e9c63fbc"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0007735999824944884,
+    "median_write_s": 0.0007040000054985285,
+    "median_peak_mb": 94.4765625,
+    "median_read_peak_mb": 94.3125
+   }
+  },
+  "edge/stl-colour-magics.stl": {
+   "bytes": 1284,
+   "truth": {
+    "triangles": 24,
+    "points": 16,
+    "parts": 1,
+    "face_colours": {
+     "red": 12,
+     "grey": 12
+    }
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0013587999856099486,
+      "write_s": 0.0008642000029794872,
+      "read_peak_mb": 93.82421875,
+      "peak_mb": 93.98828125,
+      "import_mb": 93.51171875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0011697000009007752,
+      "write_s": 0.0006532999977935106,
+      "read_peak_mb": 94.32421875,
+      "peak_mb": 94.48828125,
+      "import_mb": 93.98828125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.001215199998114258,
+      "write_s": 0.0007253999938257039,
+      "read_peak_mb": 94.01171875,
+      "peak_mb": 94.17578125,
+      "import_mb": 93.69921875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "stl-colour-magics.stl"
+     ],
+     "triangles": 24,
+     "points": 16,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "23779877e9c63fbc"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 24,
+     "points": 16,
+     "positions": "23779877e9c63fbc"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.001215199998114258,
+    "median_write_s": 0.0007253999938257039,
+    "median_peak_mb": 94.17578125,
+    "median_read_peak_mb": 94.01171875
+   }
+  },
+  "edge/stl-ascii-crlf-tabs.stl": {
+   "bytes": 2511,
+   "truth": {
+    "triangles": 12,
+    "points": 8,
+    "parts": 1,
+    "names": [
+     "crlf"
+    ]
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0008167999912984669,
+      "write_s": 0.000679899996612221,
+      "read_peak_mb": 93.93359375,
+      "peak_mb": 94.1015625,
+      "import_mb": 93.640625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0007876000017859042,
+      "write_s": 0.000690999993821606,
+      "read_peak_mb": 94.21875,
+      "peak_mb": 94.38671875,
+      "import_mb": 93.9375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0007602000259794295,
+      "write_s": 0.0006592999852728099,
+      "read_peak_mb": 94.23828125,
+      "peak_mb": 94.40625,
+      "import_mb": 93.953125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "crlf"
+     ],
+     "triangles": 12,
+     "points": 8,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "4640408b11e8aa7b"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 12,
+     "points": 8,
+     "positions": "4640408b11e8aa7b"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0007876000017859042,
+    "median_write_s": 0.000679899996612221,
+    "median_peak_mb": 94.38671875,
+    "median_read_peak_mb": 94.21875
+   }
+  },
+  "edge/ply-ascii-extra.ply": {
+   "bytes": 536,
+   "truth": {
+    "triangles": 3,
+    "points": 5,
+    "parts": 1,
+    "faces": [
+     4,
+     3
+    ],
+    "vertex_colours": true,
+    "uvs": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0014964000147301704,
+      "write_s": 0.0037748000177089125,
+      "read_peak_mb": 94.51171875,
+      "peak_mb": 94.73046875,
+      "import_mb": 93.7890625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0016857000009622425,
+      "write_s": 0.0023018000065349042,
+      "read_peak_mb": 94.5703125,
+      "peak_mb": 94.8125,
+      "import_mb": 93.84765625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.001527199987322092,
+      "write_s": 0.0019264000002294779,
+      "read_peak_mb": 94.5,
+      "peak_mb": 94.74609375,
+      "import_mb": 93.7734375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "ply-ascii-extra.ply"
+     ],
+     "triangles": 3,
+     "points": 5,
+     "material_colours": [
+      [
+       102,
+       102,
+       102
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": true,
+     "normals": false,
+     "positions": "a3e6b05a5d3f5b41"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 3,
+     "points": 5,
+     "positions": "a3e6b05a5d3f5b41"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.001527199987322092,
+    "median_write_s": 0.0023018000065349042,
+    "median_peak_mb": 94.74609375,
+    "median_read_peak_mb": 94.51171875
+   }
+  },
+  "edge/ply-binary_little_endian.ply": {
+   "bytes": 720,
+   "truth": {
+    "triangles": 3,
+    "points": 5,
+    "parts": 1,
+    "faces": [
+     4,
+     3
+    ],
+    "vertex_colours": true,
+    "uvs": true,
+    "normals": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 3,
+      "read_s": null,
+      "write_s": null,
+      "read_peak_mb": null,
+      "peak_mb": null,
+      "import_mb": 93.828125,
+      "reason": "ValueError: PLY is unexpected length!"
+     },
+     {
+      "exit_code": 3,
+      "read_s": null,
+      "write_s": null,
+      "read_peak_mb": null,
+      "peak_mb": null,
+      "import_mb": 94.20703125,
+      "reason": "ValueError: PLY is unexpected length!"
+     },
+     {
+      "exit_code": 3,
+      "read_s": null,
+      "write_s": null,
+      "read_peak_mb": null,
+      "peak_mb": null,
+      "import_mb": 93.78125,
+      "reason": "ValueError: PLY is unexpected length!"
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 3,
+    "reason": "ValueError: PLY is unexpected length!",
+    "facts": null,
+    "back": null,
+    "round_trip_bit_for_bit": null,
+    "median_read_s": null,
+    "median_write_s": null,
+    "median_peak_mb": null,
+    "median_read_peak_mb": null
+   }
+  },
+  "edge/ply-binary_big_endian.ply": {
+   "bytes": 717,
+   "truth": {
+    "triangles": 3,
+    "points": 5,
+    "parts": 1,
+    "faces": [
+     4,
+     3
+    ],
+    "vertex_colours": true,
+    "uvs": true,
+    "normals": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 3,
+      "read_s": null,
+      "write_s": null,
+      "read_peak_mb": null,
+      "peak_mb": null,
+      "import_mb": 93.79296875,
+      "reason": "ValueError: PLY is unexpected length!"
+     },
+     {
+      "exit_code": 3,
+      "read_s": null,
+      "write_s": null,
+      "read_peak_mb": null,
+      "peak_mb": null,
+      "import_mb": 93.91796875,
+      "reason": "ValueError: PLY is unexpected length!"
+     },
+     {
+      "exit_code": 3,
+      "read_s": null,
+      "write_s": null,
+      "read_peak_mb": null,
+      "peak_mb": null,
+      "import_mb": 93.71875,
+      "reason": "ValueError: PLY is unexpected length!"
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 3,
+    "reason": "ValueError: PLY is unexpected length!",
+    "facts": null,
+    "back": null,
+    "round_trip_bit_for_bit": null,
+    "median_read_s": null,
+    "median_write_s": null,
+    "median_peak_mb": null,
+    "median_read_peak_mb": null
+   }
+  },
+  "edge/ply-point-cloud.ply": {
+   "bytes": 220,
+   "truth": {
+    "triangles": 0,
+    "points": 4,
+    "parts": 1,
+    "point_colours": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.00046710000606253743,
+      "write_s": 0.0005628000071737915,
+      "read_peak_mb": 94.0546875,
+      "peak_mb": 94.08984375,
+      "import_mb": 94.0078125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0005011000030208379,
+      "write_s": 0.0005492999916896224,
+      "read_peak_mb": 94.203125,
+      "peak_mb": 94.23828125,
+      "import_mb": 94.15234375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.00046129999100230634,
+      "write_s": 0.0005397000059019774,
+      "read_peak_mb": 93.484375,
+      "peak_mb": 93.51953125,
+      "import_mb": 93.4375,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "ply-point-cloud.ply"
+     ],
+     "triangles": 0,
+     "points": 4,
+     "material_colours": [],
+     "corner_colours": true,
+     "uvs": false,
+     "normals": false,
+     "positions": "a6d25823c9b6e64b"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 0,
+     "points": 4,
+     "positions": "a6d25823c9b6e64b"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.00046710000606253743,
+    "median_write_s": 0.0005492999916896224,
+    "median_peak_mb": 94.08984375,
+    "median_read_peak_mb": 94.0546875
+   }
+  },
+  "edge/off-face-colours.off": {
+   "bytes": 141,
+   "truth": {
+    "triangles": 3,
+    "points": 5,
+    "parts": 1,
+    "faces": [
+     4,
+     3
+    ],
+    "face_colours": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0008187000057660043,
+      "write_s": 0.0007900999917183071,
+      "read_peak_mb": 94.078125,
+      "peak_mb": 94.1875,
+      "import_mb": 93.80859375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0008169999928213656,
+      "write_s": 0.000731200008885935,
+      "read_peak_mb": 93.60546875,
+      "peak_mb": 93.7109375,
+      "import_mb": 93.30078125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0007795999990776181,
+      "write_s": 0.0007422000053338706,
+      "read_peak_mb": 93.5859375,
+      "peak_mb": 93.6953125,
+      "import_mb": 93.31640625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "off-face-colours.off"
+     ],
+     "triangles": 3,
+     "points": 5,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "a3e6b05a5d3f5b41"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 3,
+     "points": 5,
+     "positions": "a3e6b05a5d3f5b41"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0008169999928213656,
+    "median_write_s": 0.0007422000053338706,
+    "median_peak_mb": 93.7109375,
+    "median_read_peak_mb": 93.60546875
+   }
+  },
+  "edge/off-coff.off": {
+   "bytes": 119,
+   "truth": {
+    "triangles": 3,
+    "points": 5,
+    "parts": 1,
+    "vertex_colours": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0008184000034816563,
+      "write_s": 0.0007688000041525811,
+      "read_peak_mb": 94.1953125,
+      "peak_mb": 94.30078125,
+      "import_mb": 93.92578125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0008239000162575394,
+      "write_s": 0.0007347000064328313,
+      "read_peak_mb": 93.87109375,
+      "peak_mb": 93.9765625,
+      "import_mb": 93.6015625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0008422000100836158,
+      "write_s": 0.0007249999907799065,
+      "read_peak_mb": 94.16015625,
+      "peak_mb": 94.26953125,
+      "import_mb": 93.890625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "off-coff.off"
+     ],
+     "triangles": 3,
+     "points": 5,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "a3e6b05a5d3f5b41"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 3,
+     "points": 5,
+     "positions": "a3e6b05a5d3f5b41"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0008239000162575394,
+    "median_write_s": 0.0007347000064328313,
+    "median_peak_mb": 94.26953125,
+    "median_read_peak_mb": 94.16015625
+   }
+  },
+  "edge/off-noff.off": {
+   "bytes": 55,
+   "truth": {
+    "triangles": 1,
+    "points": 3,
+    "parts": 1,
+    "normals": true
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0007974000182002783,
+      "write_s": 0.0007214999932330102,
+      "read_peak_mb": 94.0703125,
+      "peak_mb": 94.1796875,
+      "import_mb": 93.8203125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0007474999874830246,
+      "write_s": 0.000672800000756979,
+      "read_peak_mb": 94.03125,
+      "peak_mb": 94.140625,
+      "import_mb": 93.78125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0007866000232752413,
+      "write_s": 0.0007704000163357705,
+      "read_peak_mb": 94.2265625,
+      "peak_mb": 94.3359375,
+      "import_mb": 93.9765625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "off-noff.off"
+     ],
+     "triangles": 1,
+     "points": 3,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "ca6a515e219ef47a"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1,
+     "points": 3,
+     "positions": "ca6a515e219ef47a"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0007866000232752413,
+    "median_write_s": 0.0007214999932330102,
+    "median_peak_mb": 94.1796875,
+    "median_read_peak_mb": 94.0703125
+   }
+  },
+  "edge/off-header-on-one-line.off": {
+   "bytes": 36,
+   "truth": {
+    "triangles": 1,
+    "points": 3,
+    "parts": 1
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0008565000025555491,
+      "write_s": 0.0007645000005140901,
+      "read_peak_mb": 94.09375,
+      "peak_mb": 94.19921875,
+      "import_mb": 93.84375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0007861000194679946,
+      "write_s": 0.0007780000159982592,
+      "read_peak_mb": 94.140625,
+      "peak_mb": 94.25,
+      "import_mb": 93.890625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.000753400003304705,
+      "write_s": 0.0008128000190481544,
+      "read_peak_mb": 93.7265625,
+      "peak_mb": 93.8359375,
+      "import_mb": 93.4765625,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "off-header-on-one-line.off"
+     ],
+     "triangles": 1,
+     "points": 3,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "ca6a515e219ef47a"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 1,
+     "points": 3,
+     "positions": "ca6a515e219ef47a"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0007861000194679946,
+    "median_write_s": 0.0007780000159982592,
+    "median_peak_mb": 94.19921875,
+    "median_read_peak_mb": 94.09375
+   }
+  },
+  "edge/3mf-everything.3mf": {
+   "bytes": 1325,
+   "truth": {
+    "triangles": 48,
+    "parts": 4,
+    "names": [
+     "red box",
+     "assembly",
+     "plain box"
+    ],
+    "unit": "inch",
+    "colours": true,
+    "components": true,
+    "mirrored": "plain box"
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.0034690000175032765,
+      "write_s": 0.001865800004452467,
+      "read_peak_mb": 94.7734375,
+      "peak_mb": 95.05859375,
+      "import_mb": 93.87890625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0035053000028710812,
+      "write_s": 0.00181200000224635,
+      "read_peak_mb": 94.359375,
+      "peak_mb": 94.67578125,
+      "import_mb": 93.44140625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.003202299994882196,
+      "write_s": 0.0017530999903101474,
+      "read_peak_mb": 94.73828125,
+      "peak_mb": 94.94921875,
+      "import_mb": 93.6875,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 4,
+     "names": [
+      "red box",
+      "plain box",
+      "red box_1",
+      "lid"
+     ],
+     "triangles": 48,
+     "points": 32,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "35c4a91e1c320fa6"
+    },
+    "back": {
+     "parts": 4,
+     "triangles": 48,
+     "points": 32,
+     "positions": "35c4a91e1c320fa6"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.0034690000175032765,
+    "median_write_s": 0.00181200000224635,
+    "median_peak_mb": 94.94921875,
+    "median_read_peak_mb": 94.73828125
+   }
+  },
+  "edge/3mf-production-path.3mf": {
+   "bytes": 1710,
+   "truth": {
+    "triangles": 12,
+    "parts": 1,
+    "names": [
+     "outer"
+    ]
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.002790600003208965,
+      "write_s": 0.0015928999928291887,
+      "read_peak_mb": 94.66796875,
+      "peak_mb": 94.94921875,
+      "import_mb": 93.84765625,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0027246999961789697,
+      "write_s": 0.0013673000212293118,
+      "read_peak_mb": 94.88671875,
+      "peak_mb": 95.16796875,
+      "import_mb": 94.0234375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.0030989999941084534,
+      "write_s": 0.001632300001801923,
+      "read_peak_mb": 94.77734375,
+      "peak_mb": 95.05859375,
+      "import_mb": 93.92578125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 1,
+     "names": [
+      "outer_1"
+     ],
+     "triangles": 12,
+     "points": 8,
+     "material_colours": [],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "47e471e9995bd8af"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 12,
+     "points": 8,
+     "positions": "47e471e9995bd8af"
+    },
+    "round_trip_bit_for_bit": true,
+    "median_read_s": 0.002790600003208965,
+    "median_write_s": 0.0015928999928291887,
+    "median_peak_mb": 95.05859375,
+    "median_read_peak_mb": 94.77734375
+   }
+  },
+  "edge/dae-z_up.dae": {
+   "bytes": 2494,
+   "truth": {
+    "triangles": 6,
+    "parts": 3,
+    "names": [
+     "QuadA",
+     "QuadB",
+     "TriC"
+    ],
+    "instanced": true,
+    "colours": true,
+    "up": "Z_UP"
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.026835899974685162,
+      "write_s": 0.004992100002709776,
+      "read_peak_mb": 97.87109375,
+      "peak_mb": 98.5859375,
+      "import_mb": 93.9296875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.030113200016785413,
+      "write_s": 0.005395300016971305,
+      "read_peak_mb": 98.30078125,
+      "peak_mb": 99.00390625,
+      "import_mb": 94.08984375,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.027650299976812676,
+      "write_s": 0.004734000016469508,
+      "read_peak_mb": 97.546875,
+      "peak_mb": 98.25,
+      "import_mb": 93.5703125,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 4,
+     "names": [
+      "quad",
+      "quad_1",
+      "tri",
+      "tri_1"
+     ],
+     "triangles": 6,
+     "points": 14,
+     "material_colours": [
+      [
+       255,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "adcd593cafbdabe1"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 6,
+     "points": 13,
+     "positions": "2da1e12231d46ea6"
+    },
+    "round_trip_bit_for_bit": false,
+    "median_read_s": 0.027650299976812676,
+    "median_write_s": 0.004992100002709776,
+    "median_peak_mb": 98.5859375,
+    "median_read_peak_mb": 97.87109375
+   }
+  },
+  "edge/dae-y_up.dae": {
+   "bytes": 2494,
+   "truth": {
+    "triangles": 6,
+    "parts": 3,
+    "names": [
+     "QuadA",
+     "QuadB",
+     "TriC"
+    ],
+    "instanced": true,
+    "colours": true,
+    "up": "Y_UP"
+   },
+   "runs": {
+    "trimesh": [
+     {
+      "exit_code": 0,
+      "read_s": 0.031375300022773445,
+      "write_s": 0.005640999996103346,
+      "read_peak_mb": 97.62890625,
+      "peak_mb": 98.33203125,
+      "import_mb": 93.78125,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.031383099994855,
+      "write_s": 0.005400099995313212,
+      "read_peak_mb": 97.8828125,
+      "peak_mb": 98.5859375,
+      "import_mb": 93.7421875,
+      "reason": null
+     },
+     {
+      "exit_code": 0,
+      "read_s": 0.026639499992597848,
+      "write_s": 0.004805400007171556,
+      "read_peak_mb": 98.1484375,
+      "peak_mb": 98.85546875,
+      "import_mb": 94.0,
+      "reason": null
+     }
+    ]
+   },
+   "trimesh": {
+    "exit_code": 0,
+    "reason": null,
+    "facts": {
+     "parts": 4,
+     "names": [
+      "quad",
+      "quad_1",
+      "tri",
+      "tri_1"
+     ],
+     "triangles": 6,
+     "points": 14,
+     "material_colours": [
+      [
+       255,
+       0,
+       0
+      ]
+     ],
+     "corner_colours": false,
+     "uvs": false,
+     "normals": false,
+     "positions": "adcd593cafbdabe1"
+    },
+    "back": {
+     "parts": 1,
+     "triangles": 6,
+     "points": 13,
+     "positions": "2da1e12231d46ea6"
+    },
+    "round_trip_bit_for_bit": false,
+    "median_read_s": 0.031375300022773445,
+    "median_write_s": 0.005400099995313212,
+    "median_peak_mb": 98.5859375,
+    "median_read_peak_mb": 97.8828125
+   }
+  }
+ }
+}

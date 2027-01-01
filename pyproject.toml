@@ -5,14 +5,14 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "meshport"
 dynamic = ["version"]
-description = "Read and write FBX, glTF, 3DS, USD, Alembic and OBJ, and read .blend files, in pure Python. No SDK, no 3D app."
+description = "Read and write FBX, glTF, 3DS, USD, Alembic, OBJ, STL, 3MF, PLY, OFF and COLLADA, and read .blend, STEP, BREP and IGES files, in pure Python. No SDK, no 3D app."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Pure Tech" }]
+authors = [{ name = "Crisp Tech" }]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24"]
-keywords = ["fbx", "gltf", "glb", "3ds", "usd", "usdz", "alembic", "obj", "blend", "3d", "mesh", "converter"]
+keywords = ["fbx", "gltf", "glb", "3ds", "usd", "usdz", "alembic", "obj", "blend", "step", "brep", "iges", "stl", "3mf", "ply", "off", "collada", "dae", "cad", "3d", "mesh", "converter"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Multimedia :: Graphics :: 3D Modeling",
@@ -22,14 +22,17 @@ classifiers = [
 images = ["Pillow>=10"]  # re-encode TGA/TIFF/PSD/... textures to PNG for glTF and USDZ
 usd = ["lz4>=4"]  # real LZ4 in binary USD files: faster to read, and smaller when written
 blend = ["backports.zstd>=1.0; python_version < '3.14'", "fonttools>=4.40"]  # compressed .blend files (Python 3.14 has zstd) and text objects
-dev = ["pytest>=8", "Pillow>=10", "trimesh>=4", "scipy>=1.10", "backports.zstd>=1.0; python_version < '3.14'",
+dev = ["pytest>=8", "Pillow>=10", "trimesh>=4", "networkx>=3", "lxml>=5", "scipy>=1.10", "backports.zstd>=1.0; python_version < '3.14'",
        "fonttools>=4.40", "lz4>=4", "ruff>=0.16,<0.17"]
 
 [project.scripts]
 meshport = "meshport.__main__:main"
 
 [project.urls]
-Source = "https://github.com/puretechteam/meshport"
+Homepage = "https://github.com/crisptech/meshport"
+Source = "https://github.com/crisptech/meshport"
+Issues = "https://github.com/crisptech/meshport/issues"
+Changelog = "https://github.com/crisptech/meshport/blob/main/CHANGELOG.md"
 
 [tool.setuptools.dynamic]
 version = { attr = "meshport.__version__" }
