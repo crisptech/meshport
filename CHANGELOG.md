@@ -6,7 +6,7 @@ Newest first. Each entry is dated by when it landed.
 
 ### Added
 
-- `meshport --info` shows each animation's length, the lights and the skinned nodes. Contributed by [@Ankitkumar1141](https://github.com/Ankitkumar1141) in [#30](https://github.com/crisptech/meshport/pull/30).
+- The command line's summary of a file shows each animation's length, the lights and the skinned nodes. Contributed by [@Ankitkumar1141](https://github.com/Ankitkumar1141) in [#30](https://github.com/crisptech/meshport/pull/30).
 
 ## 2026-12-26: meshport 0.6.0, STL, 3MF, PLY, OFF and COLLADA, and CAD parts in less memory
 
