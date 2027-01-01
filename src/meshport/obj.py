@@ -96,6 +96,9 @@ class _Reader:
             if not statement:
                 continue
             word = statement[0]
+            if word in ("v", "vt", "vn", "f") and "#" in line:
+                line = line.partition("#")[0]
+                statement = line.split(None, 1)
             if word == "f":
                 parts = statement[1].split() if len(statement) == 2 else []
                 if len(parts) < 3:

@@ -336,3 +336,29 @@ def test_obj_accepts_whitespace_around_keywords(vertices, face):
     control = meshport.read(b"v 0 0 0\nv 1 0 0\nv 0 1 0\nf 1 2 3\n", "obj")
     varied = meshport.read((vertices + face).encode(), "obj")
     np.testing.assert_array_equal(world_triangles(varied), world_triangles(control))
+
+
+@pytest.mark.parametrize("keyword", ["v", "vt", "vn", "f", "all"])
+def test_obj_inline_geometry_comments(keyword):
+    lines = ["v 0 0 0", "v 1 0 0", "v 0 1 0", "vt 0 0", "vt 1 0", "vt 0 1",
+             "vn 0 0 1", "f 1/1/1 2/2/1 3/3/1"]
+    clean = _read("\n".join(lines)).meshes[0]
+    text = "\n".join(line + "\t# comment 4/5/6" if keyword in (line.split()[0], "all") else line
+                     for line in lines)
+    mesh = _read(text).meshes[0]
+    np.testing.assert_array_equal(mesh.face_sizes, [3])
+    np.testing.assert_array_equal(mesh.positions, clean.positions)
+    np.testing.assert_array_equal(mesh.corners, clean.corners)
+    np.testing.assert_array_equal(mesh.normals, clean.normals)
+    np.testing.assert_array_equal(mesh.uvs[0], clean.uvs[0])
+
+
+def test_obj_hash_in_names(tmp_path):
+    (tmp_path / "paint#1.mtl").write_text("newmtl red#1\nKd 0.2 0.3 0.4\n")
+    path = tmp_path / "mesh.obj"
+    path.write_text("mtllib paint#1.mtl\no triangle#1\nusemtl red#1\n"
+                    "v 0 0 0\nv 1 0 0\nv 0 1 0\nf 1 2 3\n")
+    node = meshport.load(path).roots[0]
+    assert node.name == "triangle#1"
+    assert node.materials[0].name == "red#1"
+    assert node.materials[0].base_color == pytest.approx((0.2, 0.3, 0.4, 1.0))
