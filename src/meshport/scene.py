@@ -135,6 +135,7 @@ class Material:
     normal_sampler: TextureSampler | None = field(default=None, kw_only=True)
     double_sided: bool = False
     alpha_mode: str = "OPAQUE"  # OPAQUE, MASK or BLEND, as in glTF
+    alpha_cutoff: float = 0.5  # Only used in MASK mode.
 
 
 @dataclass(eq=False)

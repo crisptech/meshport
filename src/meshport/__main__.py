@@ -33,11 +33,19 @@ def main(argv: list[str] | None = None) -> int:
         start = time.perf_counter()
         scene = load(args.src, detail=args.detail)
         if args.dst is None:
+            lights = skins = 0
             for node, _ in scene.walk():
+                lights += node.light is not None
+                skins += node.skin is not None
                 if node.mesh is not None:
                     m = node.mesh
                     print(f"{node.name}: {len(m.positions)} vertices, {len(m.face_sizes)} faces, "
                           f"{len(m.uvs)} UV sets, {len(node.materials)} materials")
+            for animation in scene.animations:
+                duration = animation.end - animation.start
+                print(f"animation {animation.name}: {duration:.3g} s, channels: {len(animation.channels)}")
+            if lights or skins:
+                print(f"lights: {lights}, skinned nodes: {skins}")
             b = scene.bounds()
             if b is not None:
                 print("size (m):", " x ".join(f"{v:.3g}" for v in b[1] - b[0]))
