@@ -154,6 +154,28 @@ def test_colours_in_the_attribute_bytes():
     assert stl.read(binary(corners, b"x", [17] * 24)).roots[0].mesh.colors is None  # control: no flag, no colour
 
 
+def test_write_facet_colours(tmp_path, monkeypatch):
+    monkeypatch.setattr(stl, "_STEP", 2)
+    attrs = [0x8000 | (31 << 10), 0x8000 | (12 << 5) | 7, 0x8000]
+    scene = stl.read(binary(box()[:3], attributes=attrs))
+    path = tmp_path / "part.stl"
+    meshport.save(scene, path)
+    data = meshport.write(scene, "stl")
+    assert path.read_bytes() == data
+    assert np.frombuffer(data, RECORD, offset=84)["a"].tolist() == attrs
+    np.testing.assert_allclose(meshport.load(path).meshes[0].colors, scene.meshes[0].colors)
+
+
+def test_write_coloured_polygon_and_plain_triangle():
+    mesh = Mesh("square", np.array([[0., 0, 0], [1., 0, 0], [1., 1, 0], [0., 1, 0]]),
+                np.array([4]), np.arange(4), colors=np.tile([0., 0, 1, 1], (4, 1)))
+    plain = stl.read(binary(box()[:1]))
+    scene = Scene([Node("square", mesh=mesh), *plain.roots])
+    data = stl.write(scene)
+    assert np.frombuffer(data, RECORD, offset=84)["a"].tolist() == [0x801F, 0x801F, 0]
+    assert data[-50:] == stl.write(plain)[-50:]
+
+
 def test_files_that_are_not_stl_or_are_damaged_are_refused():
     tri = box()[:1]
     for data, words in [(b"", "isn't an STL"), (b"solid x\nendsolid x\n", "no triangles"),

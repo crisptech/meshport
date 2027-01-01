@@ -16,7 +16,7 @@ alone.
 
 Writing: the triangles of every mesh where the scene places them, as binary STL, skins and blend
 shapes applied as they stand. Triangles keep their winding: the normal of each is worked out from
-its corners.
+its corners. When a mesh has corner colours, write their mean per triangle as VisCAM RGB.
 """
 
 from __future__ import annotations
@@ -265,36 +265,55 @@ def _weld(corners: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
 
 
 def _parts(scene: Scene) -> tuple[list, int]:
-    """(each mesh as (its points where the scene places them, in millimetres with Z up; its triangles),
-    how many triangles in all). Skins and blend shapes are applied where they stand: STL holds neither."""
+    """(each mesh as (its points where the scene places them, in millimetres with Z up; triangles; colours;
+    triangle corner indices for polygons), how many triangles in all). Skins and blend shapes
+    are applied where they stand: STL holds neither."""
     scene = scene.deformed()
     parts = []
     for node, world in scene.walk():
         mesh = node.mesh
         if mesh is None or not len(mesh.face_sizes):
             continue
+        indices = None
         if (mesh.face_sizes == 3).all():
             tri = mesh.corners.reshape(-1, 3)
         else:
-            tri = mesh.corners[mesh.triangles()]
+            indices = mesh.triangles()
+            tri = mesh.corners[indices]
         if np.linalg.det(world[:3, :3]) < 0:  # mirrored: keep the outside outside
             tri = tri[:, ::-1]
         points = mesh.positions @ world[:3, :3].T + world[:3, 3]
         points = np.stack([points[:, 0], -points[:, 2], points[:, 1]], axis=-1) * 1000.0  # Y up, meters -> Z up, millimetres
-        parts.append((points, tri))
+        parts.append((points, tri, mesh.colors, indices if mesh.colors is not None else None))
     if not parts:
         raise MeshportError("There is no mesh in this scene to write as STL")
-    count = sum(len(tri) for _, tri in parts)
+    count = sum(len(tri) for _, tri, _, _ in parts)
     if count > 0xFFFFFFFF:
         raise MeshportError("Too many triangles for an STL file")
     return parts, count
 
 
-def _fill(rows: np.ndarray, corners: np.ndarray) -> None:
+def _blocks(parts):
+    for points, tri, colors, indices in parts:
+        for lo in range(0, len(tri), _STEP):
+            block = slice(lo, lo + _STEP)
+            rgb = None
+            if colors is not None:
+                # Colours belong to corners, so two faces that share a point can still differ.
+                corners = colors.reshape(-1, 3, 4)[block] if indices is None else colors[indices[block]]
+                rgb = corners[:, :, :3].mean(axis=1).clip(0, 1)
+            yield points[tri[block]], rgb
+
+
+def _fill(rows: np.ndarray, corners: np.ndarray, rgb: np.ndarray | None) -> None:
     rows["corners"] = corners
     normal = np.cross(corners[:, 1] - corners[:, 0], corners[:, 2] - corners[:, 0])
     length = np.linalg.norm(normal, axis=1, keepdims=True)
     rows["normal"] = np.divide(normal, length, out=np.zeros_like(normal), where=length > 0)
+    if rgb is not None:  # VisCAM: flag, then five bits per sRGB channel
+        srgb = np.where(rgb <= 0.0031308, 12.92 * rgb, 1.055 * rgb ** (1 / 2.4) - 0.055)
+        r, g, b = np.rint(31 * srgb).astype(np.uint16).T
+        rows["extra"] = 0x8000 | (r << 10) | (g << 5) | b
 
 
 def write(scene: Scene) -> bytes:
@@ -304,11 +323,9 @@ def write(scene: Scene) -> bytes:
     data[80:84] = count.to_bytes(4, "little")
     out = np.frombuffer(data, _RECORD, offset=84)
     at = 0
-    for points, tri in parts:
-        for lo in range(0, len(tri), _STEP):  # (a part at a time: the file is all the room this needs)
-            corners = points[tri[lo:lo + _STEP]]
-            _fill(out[at:at + len(corners)], corners)
-            at += len(corners)
+    for corners, rgb in _blocks(parts):
+        _fill(out[at:at + len(corners)], corners, rgb)
+        at += len(corners)
     return bytes(data)
 
 
@@ -318,10 +335,8 @@ def write_file(scene: Scene, path: str | os.PathLike) -> list[Path]:
     parts, count = _parts(scene)
     with open(path, "wb") as f:
         f.write(b"meshport".ljust(80, b" ") + count.to_bytes(4, "little"))
-        for points, tri in parts:
-            for lo in range(0, len(tri), _STEP):
-                corners = points[tri[lo:lo + _STEP]]
-                rows = np.zeros(len(corners), _RECORD)
-                _fill(rows, corners)
-                f.write(rows.tobytes())
+        for corners, rgb in _blocks(parts):
+            rows = np.zeros(len(corners), _RECORD)
+            _fill(rows, corners, rgb)
+            f.write(rows.tobytes())
     return [path]
