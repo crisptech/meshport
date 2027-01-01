@@ -4,7 +4,7 @@ import pytest
 from conftest import nodes_by_name, png
 from test_gltf import _glb
 
-from meshport import Image, MeshportError, gltf
+from meshport import Image, TextureSampler, gltf
 
 
 def _red(doc):
@@ -63,15 +63,15 @@ def test_distinct_images_share_the_existing_export_default(scene):
 
 
 @pytest.mark.parametrize("index", [-1, 1, 0.5, False])
-def test_invalid_sampler_index(scene, index):
+def test_an_invalid_sampler_index_gives_the_default(scene, index):
     doc, blob = gltf._split_glb(gltf.write(scene))
     doc["textures"][0]["sampler"] = index
-    with pytest.raises(MeshportError, match="sampler"):
-        gltf.read(_glb(doc, blob))
+    red = nodes_by_name(gltf.read(_glb(doc, blob)))["box"][0].materials[0]
+    assert red.base_color_texture is not None and red.base_color_sampler == TextureSampler()
 
 
-def test_mipmap_filter_is_only_valid_for_minification(scene):
+def test_a_setting_gltf_does_not_know_stays_at_its_default(scene):
     doc, blob = gltf._split_glb(gltf.write(scene))
-    doc["samplers"][0]["magFilter"] = 9984
-    with pytest.raises(MeshportError, match="sampler"):
-        gltf.read(_glb(doc, blob))
+    doc["samplers"][0] = {"wrapS": 10496, "wrapT": 33071, "magFilter": 9984, "minFilter": [1]}  # 9984 is for minFilter only
+    red = nodes_by_name(gltf.read(_glb(doc, blob)))["box"][0].materials[0]
+    assert red.base_color_sampler == TextureSampler(wrap_t=33071)

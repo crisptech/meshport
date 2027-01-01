@@ -477,22 +477,24 @@ class _Reader:
         return (np.hstack(joints), np.hstack(weights)) if joints else None
 
     def _sampler(self, index: object) -> TextureSampler:
+        """The sampler at ``index``. A setting glTF doesn't know is left at its default: how a texture
+        repeats is no reason to refuse the model."""
         if index is None:
             return _AUTO_SAMPLER
         samplers = self._list("samplers")
         if isinstance(index, float) and index.is_integer():  # glTF allows 0.0 for an integer
             index = int(index)
         if type(index) is not int or not 0 <= index < len(samplers):
-            raise MeshportError("This glTF texture has an invalid sampler index")
+            return _AUTO_SAMPLER
         data = samplers[index]
-        sampler = TextureSampler(data.get("wrapS", 10497), data.get("wrapT", 10497),
-                                 data.get("magFilter"), data.get("minFilter"))
-        wraps = (33071, 33648, 10497)
-        if (sampler.wrap_s not in wraps or sampler.wrap_t not in wraps
-                or sampler.mag_filter not in (None, 9728, 9729)
-                or sampler.min_filter not in (None, 9728, 9729, 9984, 9985, 9986, 9987)):
-            raise MeshportError("This glTF sampler has an invalid wrapping mode or filter")
-        return sampler
+
+        def known(key: str, values: tuple, default: int | None) -> int | None:
+            value = data.get(key, default)
+            return int(value) if value in values else default
+
+        wraps, smooth = (33071, 33648, 10497), (9728, 9729)
+        return TextureSampler(known("wrapS", wraps, 10497), known("wrapT", wraps, 10497),
+                              known("magFilter", smooth, None), known("minFilter", (*smooth, 9984, 9985, 9986, 9987), None))
 
     def _texture(self, tex_info: dict | None) -> tuple[Image | None, TextureSampler | None]:
         if not tex_info or "index" not in tex_info:
