@@ -1,0 +1,4518 @@
+{
+ "detail": "normal",
+ "runs": 3,
+ "quick": false,
+ "marks": {
+  "volume_percent": 0.1,
+  "distance_percent_of_diagonal": 0.1,
+  "samples": 10000,
+  "seconds_allowed": 300,
+  "reference_levels": [
+   [
+    200,
+    100,
+    20000
+   ],
+   [
+    120,
+    72,
+    10000
+   ],
+   [
+    80,
+    48,
+    5000
+   ]
+  ]
+ },
+ "controls": [
+  {
+   "control": "part scaled by 1%",
+   "check": "volume_check",
+   "untouched": "pass",
+   "spoiled": "fail",
+   "spoiled_value": 3.030100000000013,
+   "caught": true
+  },
+  {
+   "control": "one triangle removed",
+   "check": "watertight",
+   "untouched": "pass",
+   "spoiled": "fail",
+   "spoiled_value": 3,
+   "caught": true
+  },
+  {
+   "control": "part moved by 1% of its diagonal",
+   "check": "distance_check",
+   "untouched": "pass",
+   "spoiled": "fail",
+   "spoiled_value": 0.9919870518479427,
+   "caught": true
+  }
+ ],
+ "totals": {
+  "ours": {
+   "parts": 49,
+   "opened": 48,
+   "watertight: pass": 42,
+   "watertight: fail": 4,
+   "watertight: not tested": 3,
+   "volume_check: pass": 46,
+   "volume_check: fail": 0,
+   "volume_check: not tested": 3,
+   "exact_check: pass": 18,
+   "exact_check: fail": 0,
+   "exact_check: not tested": 31,
+   "distance_check: pass": 41,
+   "distance_check: fail": 5,
+   "distance_check: not tested": 3
+  },
+  "gmsh": {
+   "parts": 49,
+   "opened": 28,
+   "watertight: pass": 27,
+   "watertight: fail": 0,
+   "watertight: not tested": 22,
+   "volume_check: pass": 18,
+   "volume_check: fail": 9,
+   "volume_check: not tested": 22,
+   "exact_check: pass": 8,
+   "exact_check: fail": 6,
+   "exact_check: not tested": 35,
+   "distance_check: pass": 26,
+   "distance_check: fail": 1,
+   "distance_check: not tested": 22
+  },
+  "versus": {
+   "volume_off_reference": {
+    "win": 18,
+    "tie": 7,
+    "loss": 2,
+    "not tested": 22
+   },
+   "area_off_reference": {
+    "win": 18,
+    "tie": 6,
+    "loss": 3,
+    "not tested": 22
+   },
+   "distance_p95": {
+    "win": 16,
+    "tie": 10,
+    "loss": 1,
+    "not tested": 22
+   },
+   "distance_worst": {
+    "win": 20,
+    "tie": 3,
+    "loss": 4,
+    "not tested": 22
+   },
+   "triangles": {
+    "win": 22,
+    "tie": 1,
+    "loss": 4,
+    "not tested": 22
+   },
+   "seconds": {
+    "win": 35,
+    "tie": 1,
+    "loss": 13,
+    "not tested": 0
+   },
+   "peak_mb": {
+    "win": 44,
+    "tie": 2,
+    "loss": 2,
+    "not tested": 1
+   }
+  }
+ },
+ "sizes": {
+  "new_code_bytes": 103138,
+  "gmsh_bytes": 147943433,
+  "gmsh_version": "4.15.2"
+ },
+ "parts": [
+  {
+   "part": "block_fillet",
+   "file": "generated/block_fillet.step",
+   "bytes": 63521,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 5804.696111127531,
+    "area_mm2": 1989.451271946677,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 294428,
+    "volume": 5804.354191609619,
+    "area": 1989.3378135313037,
+    "diagonal": 37.416573867739416,
+    "open_edges": 0,
+    "kernel_volume": 5804.696111127517,
+    "kernel_area": 1989.451271946699,
+    "solids": 1,
+    "faces": 26,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.40061089998926036,
+    "peak_mb": 39.9609375,
+    "triangles": 4444,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 5803.12170400951,
+    "area": 1989.0000960984794,
+    "volume_off_reference": 0.02123384547915736,
+    "area_off_reference": 0.016976374275258593,
+    "volume_check": "pass",
+    "volume_off_exact": 0.027122989522284122,
+    "area_off_exact": 0.022678406581738513,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 1.9616429790801664e-16,
+     "p95": 0.008112113060747512,
+     "worst": 0.009737381487546413
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.008094585184964113,
+     "worst": 0.00971714245180733
+    },
+    "distance_worst": 0.009737381487546413,
+    "distance_p95": 0.008112113060747512,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 0.4082946000271477,
+    "peak_mb": 58.5703125,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "tie",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "box",
+   "file": "generated/box.step",
+   "bytes": 15416,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 6000.0,
+    "area_mm2": 2200.0,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 146740,
+    "volume": 5999.999999999999,
+    "area": 2200.0,
+    "diagonal": 37.416573867739416,
+    "open_edges": 0,
+    "kernel_volume": 6000.0,
+    "kernel_area": 2200.0,
+    "solids": 1,
+    "faces": 6,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.2421518999908585,
+    "peak_mb": 37.37890625,
+    "triangles": 12,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 6000.0,
+    "area": 2200.0,
+    "volume_off_reference": 1.5158245029548807e-14,
+    "area_off_reference": 0.0,
+    "volume_check": "pass",
+    "volume_off_exact": 0.0,
+    "area_off_exact": 0.0,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 4.747513349777399e-15,
+     "worst": 1.8990053399109597e-14
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 9.495026699554798e-15,
+     "worst": 1.8990053399109597e-14
+    },
+    "distance_worst": 1.8990053399109597e-14,
+    "distance_p95": 9.495026699554798e-15,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.48181120000663213,
+    "peak_mb": 57.40234375,
+    "triangles": 9624,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 6000.0,
+    "area": 2200.0,
+    "volume_off_reference": 1.5158245029548807e-14,
+    "area_off_reference": 0.0,
+    "volume_check": "pass",
+    "volume_off_exact": 0.0,
+    "area_off_exact": 0.0,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 4.747513349777399e-15,
+     "worst": 1.8990632920705137e-14
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 4.747513349777399e-15,
+     "worst": 1.8990053399109597e-14
+    },
+    "distance_worst": 1.8990632920705137e-14,
+    "distance_p95": 4.747513349777399e-15,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "tie",
+    "area_off_reference": "tie",
+    "distance_p95": "tie",
+    "distance_worst": "tie",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "box_metre",
+   "file": "generated/box_metre.step",
+   "bytes": 15945,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 6000.0,
+    "area_mm2": 2200.0,
+    "unit": "metre"
+   },
+   "reference": {
+    "triangles": 146740,
+    "volume": 5999.999999999999,
+    "area": 2200.0,
+    "diagonal": 37.416573867739416,
+    "open_edges": 0,
+    "kernel_volume": 6000.0,
+    "kernel_area": 2200.0,
+    "solids": 1,
+    "faces": 6,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.22704120000707917,
+    "peak_mb": 37.25390625,
+    "triangles": 12,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 6000.0,
+    "area": 2200.0,
+    "volume_off_reference": 1.5158245029548807e-14,
+    "area_off_reference": 0.0,
+    "volume_check": "pass",
+    "volume_off_exact": 0.0,
+    "area_off_exact": 0.0,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 4.747513349777399e-15,
+     "worst": 1.8990053399109597e-14
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 9.495026699554798e-15,
+     "worst": 1.8990053399109597e-14
+    },
+    "distance_worst": 1.8990053399109597e-14,
+    "distance_p95": 9.495026699554798e-15,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5185151000041515,
+    "peak_mb": 57.296875,
+    "triangles": 9624,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 6000.0,
+    "area": 2200.0,
+    "volume_off_reference": 1.5158245029548807e-14,
+    "area_off_reference": 0.0,
+    "volume_check": "pass",
+    "volume_off_exact": 0.0,
+    "area_off_exact": 0.0,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 4.747513349777399e-15,
+     "worst": 1.8990632920705137e-14
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 4.747513349777399e-15,
+     "worst": 1.8990053399109597e-14
+    },
+    "distance_worst": 1.8990632920705137e-14,
+    "distance_p95": 4.747513349777399e-15,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "tie",
+    "area_off_reference": "tie",
+    "distance_p95": "tie",
+    "distance_worst": "tie",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "branch_pipe",
+   "file": "generated/branch_pipe.step",
+   "bytes": 34281,
+   "exact": {
+    "truth": "kernel",
+    "volume_mm3": 1367.5029648474458,
+    "area_mm2": 834.9238046393045,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 90432,
+    "volume": 1367.234804617706,
+    "area": 834.8598363097271,
+    "diagonal": 29.93325909419153,
+    "open_edges": 0,
+    "kernel_volume": 1367.502964847438,
+    "kernel_area": 834.9238046392963,
+    "solids": 1,
+    "faces": 5,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5566959000134375,
+    "peak_mb": 42.765625,
+    "triangles": 5768,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 1367.1211262857912,
+    "area": 834.7455766043064,
+    "volume_off_reference": 0.00831447031123405,
+    "area_off_reference": 0.013686094413860433,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.000668185796859012,
+     "p95": 0.004430983713327982,
+     "worst": 0.009260404569624646
+    },
+    "distance_from_reference": {
+     "median": 0.0006755163264709287,
+     "p95": 0.004572251630499516,
+     "worst": 0.014408771861729508
+    },
+    "distance_worst": 0.014408771861729508,
+    "distance_p95": 0.004572251630499516,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5030498999985866,
+    "peak_mb": 57.890625,
+    "triangles": 5798,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 1363.3040151466278,
+    "area": 833.9477131039885,
+    "volume_off_reference": 0.2874992252832047,
+    "area_off_reference": 0.10925465162756845,
+    "volume_check": "fail",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.01647877359433446,
+     "p95": 0.034066550843609884,
+     "worst": 0.06185374399153555
+    },
+    "distance_from_reference": {
+     "median": 0.01638634954180481,
+     "p95": 0.0333384077308848,
+     "worst": 0.06273690815641976
+    },
+    "distance_worst": 0.06273690815641976,
+    "distance_p95": 0.034066550843609884,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "tie",
+    "seconds": "loss",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "capsule",
+   "file": "generated/capsule.step",
+   "bytes": 6844,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 737.2270760424047,
+    "area_mm2": 452.3893421169302,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 110676,
+    "volume": 737.1528485274251,
+    "area": 452.3665698849138,
+    "diagonal": 19.59590606753818,
+    "open_edges": 0,
+    "kernel_volume": 737.2270760424592,
+    "kernel_area": 452.38934211698506,
+    "solids": 1,
+    "faces": 3,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5299446000135504,
+    "peak_mb": 44.09375,
+    "triangles": 8154,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 736.7256743730107,
+    "area": 452.2635936744055,
+    "volume_off_reference": 0.057949196732771664,
+    "area_off_reference": 0.022763886052521606,
+    "volume_check": "pass",
+    "volume_off_exact": 0.06801183593061076,
+    "area_off_exact": 0.027796508630433925,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.00505592442728764,
+     "p95": 0.009161895372489,
+     "worst": 0.011266090037427236
+    },
+    "distance_from_reference": {
+     "median": 0.005187614359808635,
+     "p95": 0.009163964150567357,
+     "worst": 0.01170300742535004
+    },
+    "distance_worst": 0.01170300742535004,
+    "distance_p95": 0.009163964150567357,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 0.42318430001614615,
+    "peak_mb": 59.859375,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "loss",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "cone_apex",
+   "file": "generated/cone_apex.step",
+   "bytes": 4451,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 376.9911184307752,
+    "area_mm2": 332.91904316461034,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 170246,
+    "volume": 376.9700663728425,
+    "area": 332.9084514629477,
+    "diagonal": 19.697531141049424,
+    "open_edges": 0,
+    "kernel_volume": 376.99111843041965,
+    "kernel_area": 332.91904316447244,
+    "solids": 1,
+    "faces": 2,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.37061199999880046,
+    "peak_mb": 39.19921875,
+    "triangles": 1550,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 376.8971229600088,
+    "area": 332.8329442862614,
+    "volume_off_reference": 0.019349921741942777,
+    "area_off_reference": 0.02268106332371228,
+    "volume_check": "pass",
+    "volume_off_exact": 0.024933073001204228,
+    "area_off_exact": 0.025861806381067692,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0003445262078041613,
+     "p95": 0.005378228329368504,
+     "worst": 0.008345238097371525
+    },
+    "distance_from_reference": {
+     "median": 0.00035698715956538273,
+     "p95": 0.0053893177319954,
+     "worst": 0.0083100749950187
+    },
+    "distance_worst": 0.008345238097371525,
+    "distance_p95": 0.0053893177319954,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 0.4228489999950398,
+    "peak_mb": 57.14453125,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "cone_frustum",
+   "file": "generated/cone_frustum.step",
+   "bytes": 5722,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 544.5427266222308,
+    "area_mm2": 396.35161328701656,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 95302,
+    "volume": 544.5049041408616,
+    "area": 396.3366709034143,
+    "diagonal": 19.697531141049424,
+    "open_edges": 0,
+    "kernel_volume": 544.54272662261,
+    "kernel_area": 396.3516132871579,
+    "solids": 1,
+    "faces": 3,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.2517931000038516,
+    "peak_mb": 37.51171875,
+    "triangles": 410,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 544.286922769295,
+    "area": 396.23754789797374,
+    "volume_off_reference": 0.04003294918171914,
+    "area_off_reference": 0.02500979917266258,
+    "volume_check": "pass",
+    "volume_off_exact": 0.04697590114233882,
+    "area_off_exact": 0.028778838086933968,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0023914492694542475,
+     "p95": 0.007542804369828396,
+     "worst": 0.009097792241070697
+    },
+    "distance_from_reference": {
+     "median": 0.002387095067578898,
+     "p95": 0.007481822787288479,
+     "worst": 0.009074000847119675
+    },
+    "distance_worst": 0.009097792241070697,
+    "distance_p95": 0.007542804369828396,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.4991063000052236,
+    "peak_mb": 57.66796875,
+    "triangles": 6118,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 543.943939922627,
+    "area": 396.1144210835673,
+    "volume_off_reference": 0.10302280364577047,
+    "area_off_reference": 0.05607601722555235,
+    "volume_check": "fail",
+    "volume_off_exact": 0.10996138049957037,
+    "area_off_exact": 0.059843884949063675,
+    "exact_check": "fail",
+    "distance_to_reference": {
+     "median": 0.006302110632169677,
+     "p95": 0.01992062206450954,
+     "worst": 0.051447125908679676
+    },
+    "distance_from_reference": {
+     "median": 0.006258988114532731,
+     "p95": 0.02018542068517679,
+     "worst": 0.048015943974887926
+    },
+    "distance_worst": 0.051447125908679676,
+    "distance_p95": 0.02018542068517679,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "cross_pipes",
+   "file": "generated/cross_pipes.step",
+   "bytes": 27746,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 2071.4098246236276,
+    "area_mm2": 1151.4335088082273,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 89282,
+    "volume": 2070.9625984669833,
+    "area": 1151.3464850981106,
+    "diagonal": 34.87119154832539,
+    "open_edges": 0,
+    "kernel_volume": 2071.409824617845,
+    "kernel_area": 1151.433508804105,
+    "solids": 1,
+    "faces": 8,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.44422730000223964,
+    "peak_mb": 39.10546875,
+    "triangles": 2920,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 2070.398671727357,
+    "area": 1151.1584177244222,
+    "volume_off_reference": 0.0272301749941699,
+    "area_off_reference": 0.01633455924194954,
+    "volume_check": "pass",
+    "volume_off_exact": 0.04881471953307995,
+    "area_off_exact": 0.02389118274748365,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0010271333003750217,
+     "p95": 0.00597281319047025,
+     "worst": 0.009545877928361401
+    },
+    "distance_from_reference": {
+     "median": 0.0010615956610773112,
+     "p95": 0.006038719576054145,
+     "worst": 0.011756254305814595
+    },
+    "distance_worst": 0.011756254305814595,
+    "distance_p95": 0.006038719576054145,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5318625000072643,
+    "peak_mb": 57.0078125,
+    "triangles": 5932,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 2064.441004162528,
+    "area": 1150.1124943502032,
+    "volume_off_reference": 0.314906426088188,
+    "area_off_reference": 0.10717805316462162,
+    "volume_check": "fail",
+    "volume_off_exact": 0.33642886010574913,
+    "area_off_exact": 0.11472781084783891,
+    "exact_check": "fail",
+    "distance_to_reference": {
+     "median": 0.01667973762451139,
+     "p95": 0.03500340512164878,
+     "worst": 0.05871680500039889
+    },
+    "distance_from_reference": {
+     "median": 0.016653409042288538,
+     "p95": 0.03515916455557657,
+     "worst": 0.06001634132123722
+    },
+    "distance_worst": 0.06001634132123722,
+    "distance_p95": 0.03515916455557657,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "cylinder",
+   "file": "generated/cylinder.step",
+   "bytes": 5656,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 1570.7963267948967,
+    "area_mm2": 785.3981633974482,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 121850,
+    "volume": 1570.6792090735082,
+    "area": 785.3708013121031,
+    "diagonal": 24.494891003793487,
+    "open_edges": 0,
+    "kernel_volume": 1570.7963267948967,
+    "kernel_area": 785.3981633974897,
+    "solids": 1,
+    "faces": 3,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.2239869000040926,
+    "peak_mb": 37.359375,
+    "triangles": 400,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 1569.783334165283,
+    "area": 785.1955490703413,
+    "volume_off_reference": 0.05703742069354636,
+    "area_off_reference": 0.022314585857927446,
+    "volume_check": "pass",
+    "volume_off_exact": 0.06448911372747693,
+    "area_off_exact": 0.025797657360250158,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.005216177299937172,
+     "p95": 0.009194212993663157,
+     "worst": 0.009798809165903243
+    },
+    "distance_from_reference": {
+     "median": 0.00532050615050142,
+     "p95": 0.00918886198184459,
+     "worst": 0.009845626256908784
+    },
+    "distance_worst": 0.009845626256908784,
+    "distance_p95": 0.009194212993663157,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.49152690000482835,
+    "peak_mb": 59.2578125,
+    "triangles": 7854,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 1568.958741339033,
+    "area": 784.9705798752475,
+    "volume_off_reference": 0.10953654473405332,
+    "area_off_reference": 0.05095955135930738,
+    "volume_check": "fail",
+    "volume_off_exact": 0.1169843234617956,
+    "area_off_exact": 0.05444162491431206,
+    "exact_check": "fail",
+    "distance_to_reference": {
+     "median": 0.00986105613850115,
+     "p95": 0.01732582008848479,
+     "worst": 0.026036603341549065
+    },
+    "distance_from_reference": {
+     "median": 0.00996277401423631,
+     "p95": 0.01734227648894368,
+     "worst": 0.029510697961370083
+    },
+    "distance_worst": 0.029510697961370083,
+    "distance_p95": 0.01734227648894368,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "elbow",
+   "file": "generated/elbow.step",
+   "bytes": 5824,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 444.1321980490211,
+    "area_mm2": 352.636799797297,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 77328,
+    "volume": 444.0665520553632,
+    "area": 352.61419819419945,
+    "diagonal": 19.339079605813716,
+    "open_edges": 0,
+    "kernel_volume": 444.13219804904406,
+    "kernel_area": 352.63679979731654,
+    "solids": 1,
+    "faces": 3,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.9029398999991827,
+    "peak_mb": 49.75390625,
+    "triangles": 13348,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 443.93564960968115,
+    "area": 352.57533460886407,
+    "volume_off_reference": 0.029478114277282464,
+    "area_off_reference": 0.011021559975294524,
+    "volume_check": "pass",
+    "volume_off_exact": 0.04425449003772863,
+    "area_off_exact": 0.01743016850999403,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0026769662091221847,
+     "p95": 0.007664454465671462,
+     "worst": 0.1119358979890319
+    },
+    "distance_from_reference": {
+     "median": 0.0026137496995095617,
+     "p95": 0.007864332665799272,
+     "worst": 0.06076880664222423
+    },
+    "distance_worst": 0.1119358979890319,
+    "distance_p95": 0.007864332665799272,
+    "distance_check": "fail"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.4347688999841921,
+    "peak_mb": 57.50390625,
+    "triangles": 5046,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 443.1145779163368,
+    "area": 352.2862450748022,
+    "volume_off_reference": 0.214376456551428,
+    "area_off_reference": 0.09300621502955836,
+    "volume_check": "fail",
+    "volume_off_exact": 0.2291255029818738,
+    "area_off_exact": 0.099409568909512,
+    "exact_check": "fail",
+    "distance_to_reference": {
+     "median": 0.014635594599442353,
+     "p95": 0.03002576394128078,
+     "worst": 0.055689562106184545
+    },
+    "distance_from_reference": {
+     "median": 0.014579968810691214,
+     "p95": 0.029994021736052114,
+     "worst": 0.052882542389333535
+    },
+    "distance_worst": 0.055689562106184545,
+    "distance_p95": 0.03002576394128078,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "loss",
+    "triangles": "loss",
+    "seconds": "loss",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "l_block",
+   "file": "generated/l_block.step",
+   "bytes": 22431,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 3600.0,
+    "area_mm2": 1780.0,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 106558,
+    "volume": 3600.000000000002,
+    "area": 1780.0,
+    "diagonal": 39.8622628559895,
+    "open_edges": 0,
+    "kernel_volume": 3600.0,
+    "kernel_area": 1780.0,
+    "solids": 1,
+    "faces": 8,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.22860199998831376,
+    "peak_mb": 37.37890625,
+    "triangles": 20,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 3600.0,
+    "area": 1780.0,
+    "volume_off_reference": 5.052748343182932e-14,
+    "area_off_reference": 0.0,
+    "volume_check": "pass",
+    "volume_off_exact": 0.0,
+    "area_off_exact": 0.0,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 1.1140592079642466e-15,
+     "worst": 1.7824947327427945e-14
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 4.456236831856986e-15,
+     "worst": 1.8373535150514158e-14
+    },
+    "distance_worst": 1.8373535150514158e-14,
+    "distance_p95": 4.456236831856986e-15,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.4771527999837417,
+    "peak_mb": 56.55078125,
+    "triangles": 7022,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 3600.0,
+    "area": 1780.0,
+    "volume_off_reference": 5.052748343182932e-14,
+    "area_off_reference": 0.0,
+    "volume_check": "pass",
+    "volume_off_exact": 0.0,
+    "area_off_exact": 0.0,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 1.1140592079642466e-15,
+     "worst": 1.7824947327427945e-14
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 5.570296039821233e-16,
+     "worst": 1.796366496294618e-14
+    },
+    "distance_worst": 1.796366496294618e-14,
+    "distance_p95": 1.1140592079642466e-15,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "tie",
+    "area_off_reference": "tie",
+    "distance_p95": "tie",
+    "distance_worst": "tie",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "many_faces",
+   "file": "generated/many_faces.step",
+   "bytes": 344223,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 28564.50459150638,
+    "area_mm2": 11842.796326794896,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 521050,
+    "volume": 28565.465106002666,
+    "area": 11842.606397085709,
+    "diagonal": 85.56284240252891,
+    "open_edges": 0,
+    "kernel_volume": 28564.504591506276,
+    "kernel_area": 11842.796326795004,
+    "solids": 1,
+    "faces": 136,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.513296299992362,
+    "peak_mb": 45.75390625,
+    "triangles": 4068,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 28573.43931613705,
+    "area": 11841.007533586013,
+    "volume_off_reference": 0.027915562042460613,
+    "area_off_reference": 0.013500942664860585,
+    "volume_check": "pass",
+    "volume_off_exact": 0.03127911636643012,
+    "area_off_exact": 0.015104483430455793,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.007904446765961614,
+     "worst": 0.00989124428307272
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.007588559154034146,
+     "worst": 0.009881419542907643
+    },
+    "distance_worst": 0.00989124428307272,
+    "distance_p95": 0.007904446765961614,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.3788410999986809,
+    "peak_mb": 66.20703125,
+    "triangles": 32870,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 28581.040811009185,
+    "area": 11839.483982170575,
+    "volume_off_reference": 0.05452634833257279,
+    "area_off_reference": 0.026365943529976895,
+    "volume_check": "pass",
+    "volume_off_exact": 0.0578907974750016,
+    "area_off_exact": 0.027969277972183133,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.013375986337356045,
+     "worst": 0.02968516704436269
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.013264723365660272,
+     "worst": 0.025728196697080312
+    },
+    "distance_worst": 0.02968516704436269,
+    "distance_p95": 0.013375986337356045,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "plate_holes",
+   "file": "generated/plate_holes.step",
+   "bytes": 26236,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 11041.814240655112,
+    "area_mm2": 5825.132741228718,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 139566,
+    "volume": 11042.260568746036,
+    "area": 5825.3228975446245,
+    "diagonal": 72.2841614740048,
+    "open_edges": 0,
+    "kernel_volume": 11041.81424065511,
+    "kernel_area": 5825.1327412287455,
+    "solids": 1,
+    "faces": 9,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.273009499971522,
+    "peak_mb": 38.60546875,
+    "triangles": 676,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 11043.749664108247,
+    "area": 5825.684398697901,
+    "volume_off_reference": 0.013485421331438669,
+    "area_off_reference": 0.006205684382387148,
+    "volume_check": "pass",
+    "volume_off_exact": 0.01752812908234443,
+    "area_off_exact": 0.009470298681407644,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.0033268129143506193,
+     "worst": 0.009707630362121683
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.0034711499935841652,
+     "worst": 0.009659925534801191
+    },
+    "distance_worst": 0.009707630362121683,
+    "distance_p95": 0.0034711499935841652,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5092293999914546,
+    "peak_mb": 57.97265625,
+    "triangles": 9012,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 11048.73961692494,
+    "area": 5828.206147841431,
+    "volume_off_reference": 0.058675016212191095,
+    "area_off_reference": 0.049495115507184544,
+    "volume_check": "pass",
+    "volume_off_exact": 0.06271955060002202,
+    "area_off_exact": 0.05276114295146817,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.013720998241205517,
+     "worst": 0.055081373612424614
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.014544144610143986,
+     "worst": 0.05404265070603838
+    },
+    "distance_worst": 0.055081373612424614,
+    "distance_p95": 0.014544144610143986,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "plate_inch",
+   "file": "generated/plate_inch.step",
+   "bytes": 27219,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 22617.864579715846,
+    "area_mm2": 9395.356598327802,
+    "unit": "inch"
+   },
+   "reference": {
+    "triangles": 139470,
+    "volume": 22618.778320063208,
+    "area": 9395.662722131001,
+    "diagonal": 91.80088211006637,
+    "open_edges": 0,
+    "kernel_volume": 22617.864579715828,
+    "kernel_area": 9395.356598327842,
+    "solids": 1,
+    "faces": 9,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.261352600005921,
+    "peak_mb": 38.546875,
+    "triangles": 676,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 22621.82737747226,
+    "area": 9396.245855450845,
+    "volume_off_reference": 0.01348020377540158,
+    "area_off_reference": 0.006206409671032243,
+    "volume_check": "pass",
+    "volume_off_exact": 0.017520653828506184,
+    "area_off_exact": 0.009464857599986113,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.0033742292229032274,
+     "worst": 0.009706071771051872
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.0037713677301361983,
+     "worst": 0.009844721192040383
+    },
+    "distance_worst": 0.009844721192040383,
+    "distance_p95": 0.0037713677301361983,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5304179000086151,
+    "peak_mb": 58.12109375,
+    "triangles": 9042,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 22631.992617416472,
+    "area": 9400.326906471575,
+    "volume_off_reference": 0.05842179964929082,
+    "area_off_reference": 0.04964188773600708,
+    "volume_check": "pass",
+    "volume_off_exact": 0.06246406530038347,
+    "area_off_exact": 0.05290175089956113,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.012979288254034625,
+     "worst": 0.05302033572233074
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.013531957878267702,
+     "worst": 0.0550868964212582
+    },
+    "distance_worst": 0.0550868964212582,
+    "distance_p95": 0.013531957878267702,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "revolved",
+   "file": "generated/revolved.step",
+   "bytes": 13985,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 4389.852134616137,
+    "area_mm2": 2064.4570386055166,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 136834,
+    "volume": 4389.850521067565,
+    "area": 2064.4190130238344,
+    "diagonal": 37.52332607858744,
+    "open_edges": 0,
+    "kernel_volume": 4389.852134616728,
+    "kernel_area": 2064.457038605502,
+    "solids": 1,
+    "faces": 6,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.2765195000101812,
+    "peak_mb": 38.11328125,
+    "triangles": 1208,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 4388.45171259059,
+    "area": 2063.984780209711,
+    "volume_off_reference": 0.0318646038233264,
+    "area_off_reference": 0.02103414139202759,
+    "volume_check": "pass",
+    "volume_off_exact": 0.03190134844186413,
+    "area_off_exact": 0.022875670792573556,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.003539948343388585,
+     "p95": 0.00914111564675797,
+     "worst": 0.009879355107454161
+    },
+    "distance_from_reference": {
+     "median": 0.0035486876388405733,
+     "p95": 0.009155126140580245,
+     "worst": 0.009901208233739061
+    },
+    "distance_worst": 0.009901208233739061,
+    "distance_p95": 0.009155126140580245,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.57260679997853,
+    "peak_mb": 57.41796875,
+    "triangles": 8962,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 4389.670453154576,
+    "area": 2063.861690511322,
+    "volume_off_reference": 0.004101914453010245,
+    "area_off_reference": 0.026996579134187924,
+    "volume_check": "pass",
+    "volume_off_exact": 0.00413866927609392,
+    "area_off_exact": 0.028837998711589524,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.006228590441518049,
+     "p95": 0.02981616159090909,
+     "worst": 0.0552375765279342
+    },
+    "distance_from_reference": {
+     "median": 0.006128560428585977,
+     "p95": 0.029358364388867592,
+     "worst": 0.054590595433493275
+    },
+    "distance_worst": 0.0552375765279342,
+    "distance_p95": 0.02981616159090909,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "loss",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "sphere",
+   "file": "generated/sphere.step",
+   "bytes": 2121,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 1436.7550402417319,
+    "area_mm2": 615.7521601035994,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 100112,
+    "volume": 1436.5968848308196,
+    "area": 615.7146012813944,
+    "diagonal": 24.248466013707212,
+    "open_edges": 0,
+    "kernel_volume": 1436.755040241732,
+    "kernel_area": 615.7521601035995,
+    "solids": 1,
+    "faces": 1,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.2194479999889154,
+    "peak_mb": 59.82421875,
+    "triangles": 22278,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 1435.9092304011692,
+    "area": 615.5633412528475,
+    "volume_off_reference": 0.047866902463132285,
+    "area_off_reference": 0.024566581372613732,
+    "volume_check": "pass",
+    "volume_off_exact": 0.05886945351660958,
+    "area_off_exact": 0.030664748414381153,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0046253825363128005,
+     "p95": 0.00817476088124228,
+     "worst": 0.011747375695515974
+    },
+    "distance_from_reference": {
+     "median": 0.004585019524983559,
+     "p95": 0.008172177539143384,
+     "worst": 0.011470065507614926
+    },
+    "distance_worst": 0.011747375695515974,
+    "distance_p95": 0.00817476088124228,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "Impossible to mesh periodic surface 1",
+    "refused": true,
+    "seconds": 2.480051199992886,
+    "peak_mb": 62.72265625,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "tie"
+   }
+  },
+  {
+   "part": "sphere_flat",
+   "file": "generated/sphere_flat.step",
+   "bytes": 4531,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 1267.109036947883,
+    "area_mm2": 587.4778262212913,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 108728,
+    "volume": 1267.0002307239427,
+    "area": 587.4491151334219,
+    "diagonal": 22.649145787913064,
+    "open_edges": 0,
+    "kernel_volume": 1267.1090369478754,
+    "kernel_area": 587.4778262212892,
+    "solids": 1,
+    "faces": 2,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.1186170000000857,
+    "peak_mb": 58.4140625,
+    "triangles": 20926,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 1266.5623557763986,
+    "area": 587.3329547937012,
+    "volume_off_reference": 0.034559973781051766,
+    "area_off_reference": 0.019773685367498413,
+    "volume_check": "pass",
+    "volume_off_exact": 0.04314397226628232,
+    "area_off_exact": 0.024659897126987514,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.003425914102866461,
+     "p95": 0.006983256107690771,
+     "worst": 0.009435292492992117
+    },
+    "distance_from_reference": {
+     "median": 0.0034287196411281564,
+     "p95": 0.0069112206498701196,
+     "worst": 0.009728053142617227
+    },
+    "distance_worst": 0.009728053142617227,
+    "distance_p95": 0.006983256107690771,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5162961999885738,
+    "peak_mb": 58.65625,
+    "triangles": 6974,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 1265.399856385441,
+    "area": 587.0269463140378,
+    "volume_off_reference": 0.12631207948457313,
+    "area_off_reference": 0.07186474683652998,
+    "volume_check": "fail",
+    "volume_off_exact": 0.13488819924755557,
+    "area_off_exact": 0.07674841281305282,
+    "exact_check": "fail",
+    "distance_to_reference": {
+     "median": 0.01424071940781561,
+     "p95": 0.020018390244224752,
+     "worst": 0.028774724666978863
+    },
+    "distance_from_reference": {
+     "median": 0.014282163788631622,
+     "p95": 0.020079061137154974,
+     "worst": 0.02908276452781333
+    },
+    "distance_worst": 0.02908276452781333,
+    "distance_p95": 0.020079061137154974,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "loss",
+    "seconds": "loss",
+    "peak_mb": "tie"
+   }
+  },
+  {
+   "part": "spline_patch",
+   "file": "generated/spline_patch.step",
+   "bytes": 48190,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 19093.59375,
+    "area_mm2": 4471.476531514845,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 90216,
+    "volume": 19093.367673390447,
+    "area": 4471.466513926793,
+    "diagonal": 52.95960886651648,
+    "open_edges": 0,
+    "kernel_volume": 19093.59392781242,
+    "kernel_area": 4471.476560565315,
+    "solids": 1,
+    "faces": 6,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.9494769000157248,
+    "peak_mb": 44.390625,
+    "triangles": 2340,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 19090.903790065073,
+    "area": 4471.6126301948425,
+    "volume_off_reference": 0.012904393648731234,
+    "area_off_reference": 0.003267748234158002,
+    "volume_check": "pass",
+    "volume_off_exact": 0.01408828516070828,
+    "area_off_exact": 0.0030437078007249643,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.00667175034706193,
+     "worst": 0.02179622919095841
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.006471487561226311,
+     "worst": 0.024850632621777027
+    },
+    "distance_worst": 0.024850632621777027,
+    "distance_p95": 0.00667175034706193,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.4974002999952063,
+    "peak_mb": 57.25390625,
+    "triangles": 5966,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 19090.20647198277,
+    "area": 4471.325142329573,
+    "volume_off_reference": 0.01655654184088114,
+    "area_off_reference": 0.0031616382853162216,
+    "volume_check": "pass",
+    "volume_off_exact": 0.017740390109805482,
+    "area_off_exact": 0.0033856643147945186,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.007434409809638222,
+     "worst": 0.015045726489986713
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.007485536977389239,
+     "worst": 0.014295816336687596
+    },
+    "distance_worst": 0.015045726489986713,
+    "distance_p95": 0.007485536977389239,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "tie",
+    "area_off_reference": "tie",
+    "distance_p95": "tie",
+    "distance_worst": "loss",
+    "triangles": "win",
+    "seconds": "loss",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "spline_prism",
+   "file": "generated/spline_prism.step",
+   "bytes": 12150,
+   "exact": {
+    "truth": "kernel",
+    "volume_mm3": 3412.7227066391997,
+    "area_mm2": 1387.4136366842001,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 116154,
+    "volume": 3410.427019090495,
+    "area": 1387.2290348283705,
+    "diagonal": 32.63431344189766,
+    "open_edges": 0,
+    "kernel_volume": 3412.7227066391997,
+    "kernel_area": 1387.4136366842,
+    "solids": 1,
+    "faces": 3,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.2971310000284575,
+    "peak_mb": 40.76171875,
+    "triangles": 624,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 3409.6982960801265,
+    "area": 1387.0371210986855,
+    "volume_off_reference": 0.021367500500355255,
+    "area_off_reference": 0.013834321865150968,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.006436780892826058,
+     "worst": 0.009275231869387222
+    },
+    "distance_from_reference": {
+     "median": 7.121349947908232e-16,
+     "p95": 0.006458577496086052,
+     "worst": 0.008874372213323444
+    },
+    "distance_worst": 0.009275231869387222,
+    "distance_p95": 0.006458577496086052,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.6754427000123542,
+    "peak_mb": 58.0859375,
+    "triangles": 7460,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 3408.9499842359673,
+    "area": 1386.7153090793522,
+    "volume_off_reference": 0.04330938167741454,
+    "area_off_reference": 0.03703251129557045,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.013254738637146976,
+     "worst": 0.05392895394047627
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.013394365536572243,
+     "worst": 0.047923784930309965
+    },
+    "distance_worst": 0.05392895394047627,
+    "distance_p95": 0.013394365536572243,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "spline_vase",
+   "file": "generated/spline_vase.step",
+   "bytes": 9522,
+   "exact": {
+    "truth": "kernel",
+    "volume_mm3": 4284.115825518025,
+    "area_mm2": 1407.678129571206,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 117210,
+    "volume": 4283.781641788398,
+    "area": 1407.581328799953,
+    "diagonal": 33.320508744813466,
+    "open_edges": 0,
+    "kernel_volume": 4284.115825517962,
+    "kernel_area": 1407.6781295711312,
+    "solids": 1,
+    "faces": 3,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 77.16980909998529,
+    "peak_mb": 193.34765625,
+    "triangles": 101370,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 4282.66845758776,
+    "area": 1447.5049976619048,
+    "volume_off_reference": 0.025986016415469184,
+    "area_off_reference": 2.836331233236021,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0024943314901634565,
+     "p95": 0.0070648177166722365,
+     "worst": 0.016907272691567096
+    },
+    "distance_from_reference": {
+     "median": 0.0024878936318210396,
+     "p95": 0.006915734743267379,
+     "worst": 0.010960058709131302
+    },
+    "distance_worst": 0.016907272691567096,
+    "distance_p95": 0.0070648177166722365,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5463020000024699,
+    "peak_mb": 59.5234375,
+    "triangles": 7532,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 4278.656614927328,
+    "area": 1406.6053766646053,
+    "volume_off_reference": 0.11963791083736425,
+    "area_off_reference": 0.06933539933922554,
+    "volume_check": "fail",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.012337661643050632,
+     "p95": 0.025130354133269143,
+     "worst": 0.04020720967127073
+    },
+    "distance_from_reference": {
+     "median": 0.012496157823572315,
+     "p95": 0.025219375880118612,
+     "worst": 0.04416984923588058
+    },
+    "distance_worst": 0.04416984923588058,
+    "distance_p95": 0.025219375880118612,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "loss",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "loss",
+    "seconds": "loss",
+    "peak_mb": "loss"
+   }
+  },
+  {
+   "part": "torus",
+   "file": "generated/torus.step",
+   "bytes": 4143,
+   "exact": {
+    "truth": "formula",
+    "volume_mm3": 1776.5287921960846,
+    "area_mm2": 1184.352528130723,
+    "unit": "mm"
+   },
+   "reference": {
+    "triangles": 79106,
+    "volume": 1775.6663862141886,
+    "area": 1184.203601273457,
+    "diagonal": 37.25539682305957,
+    "open_edges": 0,
+    "kernel_volume": 0,
+    "kernel_area": 1184.3525281308011,
+    "solids": 0,
+    "faces": 1,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 3.564209500007564,
+    "peak_mb": 68.28125,
+    "triangles": 29406,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 1774.9750483791915,
+    "area": 1190.5405911353223,
+    "volume_off_reference": 0.03893399347785282,
+    "area_off_reference": 0.5351267176565472,
+    "volume_check": "pass",
+    "volume_off_exact": 0.0874595347803167,
+    "area_off_exact": 0.5224848900661412,
+    "exact_check": "pass",
+    "distance_to_reference": {
+     "median": 0.002295638998170133,
+     "p95": 0.007148143828422966,
+     "worst": 0.2862723055873308
+    },
+    "distance_from_reference": {
+     "median": 0.0022647380369522356,
+     "p95": 0.006838972140887559,
+     "worst": 0.07058080236938699
+    },
+    "distance_worst": 0.2862723055873308,
+    "distance_p95": 0.007148143828422966,
+    "distance_check": "fail"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.45475260002422146,
+    "peak_mb": 57.80078125,
+    "triangles": 4578,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 1761.5490040560435,
+    "area": 1181.7922651777135,
+    "volume_off_reference": 0.7950469901186844,
+    "area_off_reference": 0.20362512773567462,
+    "volume_check": "fail",
+    "volume_off_exact": 0.843205480589123,
+    "area_off_exact": 0.21617406069545306,
+    "exact_check": "fail",
+    "distance_to_reference": {
+     "median": 0.03344661848185211,
+     "p95": 0.05966405238571333,
+     "worst": 0.10904187379888479
+    },
+    "distance_from_reference": {
+     "median": 0.03294284857000722,
+     "p95": 0.05937530086072095,
+     "worst": 0.10490856519525564
+    },
+    "distance_worst": 0.10904187379888479,
+    "distance_p95": 0.05966405238571333,
+    "distance_check": "fail"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "loss",
+    "distance_p95": "win",
+    "distance_worst": "loss",
+    "triangles": "loss",
+    "seconds": "loss",
+    "peak_mb": "loss"
+   }
+  },
+  {
+   "part": "nist_ctc_01_asme1_ap242-e1",
+   "file": "nist/files/nist_ctc_01_asme1_ap242-e1.stp",
+   "bytes": 396445,
+   "exact": null,
+   "reference": {
+    "triangles": 1045238,
+    "volume": 14644523.773153966,
+    "area": 807056.5737239858,
+    "diagonal": 930.0537618869137,
+    "open_edges": 0,
+    "kernel_volume": 14644823.305612631,
+    "kernel_area": 807080.8219457449,
+    "solids": 1,
+    "faces": 117,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5486041000112891,
+    "peak_mb": 43.73046875,
+    "triangles": 3108,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 14646727.06153126,
+    "area": 806936.3976304178,
+    "volume_off_reference": 0.015045135037667384,
+    "area_off_reference": 0.014890665348706771,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.007874339311745013,
+     "worst": 0.009687771685896029
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.007742826347564166,
+     "worst": 0.009675006271393385
+    },
+    "distance_worst": 0.009687771685896029,
+    "distance_p95": 0.007874339311745013,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 1.0861023000034038,
+    "peak_mb": 73.78515625,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ctc_01_asme1_rd",
+   "file": "nist/files/nist_ctc_01_asme1_rd.stp",
+   "bytes": 235171,
+   "exact": null,
+   "reference": {
+    "triangles": 1075098,
+    "volume": 14642520.51125458,
+    "area": 807944.2634576862,
+    "diagonal": 930.0537618869137,
+    "open_edges": 0,
+    "kernel_volume": 14642823.557384424,
+    "kernel_area": 807968.5577546863,
+    "solids": 1,
+    "faces": 139,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.6045745000010356,
+    "peak_mb": 44.69921875,
+    "triangles": 3820,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 14645056.249299055,
+    "area": 807815.1677516961,
+    "volume_off_reference": 0.017317633548986643,
+    "area_off_reference": 0.015978293531984277,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.008071868971612042,
+     "worst": 0.009790697812808707
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.007955010102134735,
+     "worst": 0.009697652036062364
+    },
+    "distance_worst": 0.009790697812808707,
+    "distance_p95": 0.008071868971612042,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 2.2619436999957543,
+    "peak_mb": 77.04296875,
+    "triangles": 77784,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 14638485.810464844,
+    "area": 807559.6724660858,
+    "volume_off_reference": 0.027554687641621667,
+    "area_off_reference": 0.04760117857072433,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.01346841179232233,
+     "worst": 0.04608748867903566
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.013954294382958478,
+     "worst": 0.05290699545993828
+    },
+    "distance_worst": 0.05290699545993828,
+    "distance_p95": 0.013954294382958478,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ctc_02_asme1_ap242-e2",
+   "file": "nist/files/nist_ctc_02_asme1_ap242-e2.stp",
+   "bytes": 1981342,
+   "exact": null,
+   "reference": {
+    "triangles": 5847754,
+    "volume": 47107465.10202249,
+    "area": 2480505.66244203,
+    "diagonal": 1167.0475568716126,
+    "open_edges": 0,
+    "kernel_volume": 47106787.80020497,
+    "kernel_area": 2480624.1927849897,
+    "solids": 1,
+    "faces": 635,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 21.944349400000647,
+    "peak_mb": 100.65234375,
+    "triangles": 58806,
+    "open_edges": 82,
+    "watertight": "fail",
+    "volume": 47112035.52622775,
+    "area": 2536021.465167182,
+    "volume_off_reference": 0.009702122997618617,
+    "area_off_reference": 2.23808409574431,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 1.8232846417907428e-07,
+     "p95": 0.007242990228761571,
+     "worst": 0.019944165416565497
+    },
+    "distance_from_reference": {
+     "median": 1.801621857494167e-07,
+     "p95": 0.006879158865292632,
+     "worst": 0.009823441796995352
+    },
+    "distance_worst": 0.019944165416565497,
+    "distance_p95": 0.007242990228761571,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 11.147464699984994,
+    "peak_mb": 188.5859375,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "loss",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ctc_02_asme1_rc",
+   "file": "nist/files/nist_ctc_02_asme1_rc.stp",
+   "bytes": 1154600,
+   "exact": null,
+   "reference": {
+    "triangles": 5969964,
+    "volume": 47102259.9192211,
+    "area": 2481721.4976717336,
+    "diagonal": 1167.0475568716126,
+    "open_edges": 0,
+    "kernel_volume": 47100535.492811106,
+    "kernel_area": 2481842.1420828262,
+    "solids": 1,
+    "faces": 663,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 10.763016599987168,
+    "peak_mb": 85.83984375,
+    "triangles": 34678,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 47108144.78005314,
+    "area": 2482018.5000727964,
+    "volume_off_reference": 0.012493797202359064,
+    "area_off_reference": 0.01196759593457165,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 5.355153993380891e-07,
+     "p95": 0.006710871894706458,
+     "worst": 0.21111153019735218
+    },
+    "distance_from_reference": {
+     "median": 5.767000374759286e-07,
+     "p95": 0.006789469638091398,
+     "worst": 0.009815621538552881
+    },
+    "distance_worst": 0.21111153019735218,
+    "distance_p95": 0.006789469638091398,
+    "distance_check": "fail"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 17.985006999981124,
+    "peak_mb": 159.05078125,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ctc_03_asme1_ap242-e2",
+   "file": "nist/files/nist_ctc_03_asme1_ap242-e2.stp",
+   "bytes": 673846,
+   "exact": null,
+   "reference": {
+    "triangles": 2044218,
+    "volume": 332109.0899245199,
+    "area": 354789.15396910766,
+    "diagonal": 594.9027078686698,
+    "open_edges": 0,
+    "kernel_volume": 332122.907626605,
+    "kernel_area": 354787.6501753441,
+    "solids": 1,
+    "faces": 120,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.45037499998579733,
+    "peak_mb": 41.9765625,
+    "triangles": 2836,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 332034.3885128936,
+    "area": 354746.3639667139,
+    "volume_off_reference": 0.022493034334976944,
+    "area_off_reference": 0.01206068503365098,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.006925478306402581,
+     "worst": 0.009523292169249537
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.0068738335052650115,
+     "worst": 0.009347654821637148
+    },
+    "distance_worst": 0.009523292169249537,
+    "distance_p95": 0.006925478306402581,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 3.0320834000012837,
+    "peak_mb": 87.13671875,
+    "triangles": 133722,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 331904.7527175268,
+    "area": 354816.8148535624,
+    "volume_off_reference": 0.0615271346651542,
+    "area_off_reference": 0.007796428990368309,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.005581635621077191,
+     "worst": 0.03383598915352774
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.005733952763415981,
+     "worst": 0.03465454583281791
+    },
+    "distance_worst": 0.03465454583281791,
+    "distance_p95": 0.005733952763415981,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "tie",
+    "distance_p95": "tie",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ctc_03_asme1_rc",
+   "file": "nist/files/nist_ctc_03_asme1_rc.stp",
+   "bytes": 252128,
+   "exact": null,
+   "reference": {
+    "triangles": 2050410,
+    "volume": 331924.383378916,
+    "area": 354980.09773943096,
+    "diagonal": 594.9018860223066,
+    "open_edges": 0,
+    "kernel_volume": 331938.27211818186,
+    "kernel_area": 354978.60540151835,
+    "solids": 1,
+    "faces": 139,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.4923187000094913,
+    "peak_mb": 42.9296875,
+    "triangles": 3328,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 331810.8873480495,
+    "area": 354939.99707642,
+    "volume_off_reference": 0.03419333937180314,
+    "area_off_reference": 0.011296594729205843,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.006329594936479295,
+     "worst": 0.00924337210440402
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.006483164414005472,
+     "worst": 0.00943655396845694
+    },
+    "distance_worst": 0.00943655396845694,
+    "distance_p95": 0.006483164414005472,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 3.046585200005211,
+    "peak_mb": 83.609375,
+    "triangles": 134488,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 331720.2214237766,
+    "area": 355007.7357157562,
+    "volume_off_reference": 0.06150857404963807,
+    "area_off_reference": 0.007785781935730043,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.005753082291957478,
+     "worst": 0.03591704275841009
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.005585426932505622,
+     "worst": 0.03467561149781656
+    },
+    "distance_worst": 0.03591704275841009,
+    "distance_p95": 0.005753082291957478,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "tie",
+    "distance_p95": "tie",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ctc_04_asme1_ap242-e1",
+   "file": "nist/files/nist_ctc_04_asme1_ap242-e1.stp",
+   "bytes": 1287291,
+   "exact": null,
+   "reference": {
+    "triangles": 11664198,
+    "volume": 17519906.212236274,
+    "area": 1022481.179963158,
+    "diagonal": 935.6580821719098,
+    "open_edges": 0,
+    "kernel_volume": 17519780.21875622,
+    "kernel_area": 1022497.0955850111,
+    "solids": 1,
+    "faces": 483,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 3.7680169000232127,
+    "peak_mb": 78.20703125,
+    "triangles": 28898,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 17522779.988113355,
+    "area": 1022325.1830797946,
+    "volume_off_reference": 0.016402918156455382,
+    "area_off_reference": 0.01525669972419125,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.003977037885132475,
+     "worst": 0.009807638324297489
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.004086123299565025,
+     "worst": 0.009700905755517786
+    },
+    "distance_worst": 0.009807638324297489,
+    "distance_p95": 0.004086123299565025,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 3.046505899983458,
+    "peak_mb": 110.8984375,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "loss",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ctc_04_asme1_rd",
+   "file": "nist/files/nist_ctc_04_asme1_rd.stp",
+   "bytes": 793048,
+   "exact": null,
+   "reference": {
+    "triangles": 11667354,
+    "volume": 17519213.843302097,
+    "area": 1023033.7320700735,
+    "diagonal": 935.6580821719098,
+    "open_edges": 0,
+    "kernel_volume": 17519087.703822747,
+    "kernel_area": 1023049.7236617949,
+    "solids": 1,
+    "faces": 517,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 2.095656199991936,
+    "peak_mb": 68.19921875,
+    "triangles": 18702,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 17522582.083837334,
+    "area": 1022775.4991775948,
+    "volume_off_reference": 0.019225979917612754,
+    "area_off_reference": 0.025241874669779892,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.004379366677459057,
+     "worst": 0.00981771601615187
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.0043918070236287805,
+     "worst": 0.00979788300811562
+    },
+    "distance_worst": 0.00981771601615187,
+    "distance_p95": 0.0043918070236287805,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 2.732047199999215,
+    "peak_mb": 109.625,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ctc_05_asme1_ap242-e1",
+   "file": "nist/files/nist_ctc_05_asme1_ap242-e1.stp",
+   "bytes": 878030,
+   "exact": null,
+   "reference": {
+    "triangles": 1498006,
+    "volume": 12694969.338905895,
+    "area": 861201.8689093066,
+    "diagonal": 907.1614420163061,
+    "open_edges": 0,
+    "kernel_volume": 12694917.715394719,
+    "kernel_area": 861243.3507495961,
+    "solids": 1,
+    "faces": 156,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.4288167999766301,
+    "peak_mb": 53.61328125,
+    "triangles": 14486,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 12694070.67451761,
+    "area": 861343.9351876113,
+    "volume_off_reference": 0.007078901604999075,
+    "area_off_reference": 0.016496280771498527,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 3.671528483918523e-17,
+     "p95": 0.007884121900383147,
+     "worst": 0.0816470497182507
+    },
+    "distance_from_reference": {
+     "median": 3.9162970495130916e-16,
+     "p95": 0.007810461190374858,
+     "worst": 0.03722668580888833
+    },
+    "distance_worst": 0.0816470497182507,
+    "distance_p95": 0.007884121900383147,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 3.248577299993485,
+    "peak_mb": 77.40234375,
+    "triangles": 99002,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 12697425.789006507,
+    "area": 860573.173222572,
+    "volume_off_reference": 0.019349791520044762,
+    "area_off_reference": 0.07300212754192698,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 4.8953713118913645e-17,
+     "p95": 0.017681145512283933,
+     "worst": 0.047531350957512576
+    },
+    "distance_from_reference": {
+     "median": 9.790742623782729e-17,
+     "p95": 0.01775935384472595,
+     "worst": 0.044262874415208216
+    },
+    "distance_worst": 0.047531350957512576,
+    "distance_p95": 0.01775935384472595,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "loss",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ctc_05_asme1_rd",
+   "file": "nist/files/nist_ctc_05_asme1_rd.stp",
+   "bytes": 326817,
+   "exact": null,
+   "reference": {
+    "triangles": 1474854,
+    "volume": 12694920.91418542,
+    "area": 861198.9348907729,
+    "diagonal": 907.1614420163061,
+    "open_edges": 0,
+    "kernel_volume": 12694921.730095677,
+    "kernel_area": 861242.9455790274,
+    "solids": 1,
+    "faces": 208,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.5839305000263266,
+    "peak_mb": 52.5703125,
+    "triangles": 11816,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 12693705.71627275,
+    "area": 861048.9201204176,
+    "volume_off_reference": 0.00957231573857964,
+    "area_off_reference": 0.017419293531097436,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 9.790742623782729e-17,
+     "p95": 0.0075710345284476606,
+     "worst": 0.02011516427637235
+    },
+    "distance_from_reference": {
+     "median": 3.9162970495130916e-16,
+     "p95": 0.007600446478796971,
+     "worst": 0.01856182724546294
+    },
+    "distance_worst": 0.02011516427637235,
+    "distance_p95": 0.007600446478796971,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 2.7581594999937806,
+    "peak_mb": 85.7265625,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_06_asme1_ap242-e2",
+   "file": "nist/files/nist_ftc_06_asme1_ap242-e2.stp",
+   "bytes": 1971192,
+   "exact": null,
+   "reference": {
+    "triangles": 1767924,
+    "volume": 3323412.6363672963,
+    "area": 283392.6764034785,
+    "diagonal": 404.7177242407126,
+    "open_edges": 0,
+    "kernel_volume": 3323557.2239354295,
+    "kernel_area": 283413.05735120724,
+    "solids": 1,
+    "faces": 187,
+    "level": {
+     "largest_triangle_share": 120,
+     "steps_per_circle": 72,
+     "smallest_triangle_share": 10000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.052547900006175,
+    "peak_mb": 56.98828125,
+    "triangles": 16732,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 3323415.8325714394,
+    "area": 283351.87803097616,
+    "volume_off_reference": 9.617235332547568e-05,
+    "area_off_reference": 0.014396410316629317,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 8.778250780752724e-16,
+     "p95": 0.005568868533101642,
+     "worst": 0.009645099813768765
+    },
+    "distance_from_reference": {
+     "median": 8.778250780752724e-16,
+     "p95": 0.005677024030529472,
+     "worst": 0.009870329529008971
+    },
+    "distance_worst": 0.009870329529008971,
+    "distance_p95": 0.005677024030529472,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 1.2604317000077572,
+    "peak_mb": 77.64453125,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_06_asme1_rd",
+   "file": "nist/files/nist_ftc_06_asme1_rd.stp",
+   "bytes": 222799,
+   "exact": null,
+   "reference": {
+    "triangles": 3503770,
+    "volume": 3323476.7186721894,
+    "area": 283405.16772887076,
+    "diagonal": 404.7177242407126,
+    "open_edges": 0,
+    "kernel_volume": 3323546.070780539,
+    "kernel_area": 283415.42287144676,
+    "solids": 1,
+    "faces": 144,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.9823499000049196,
+    "peak_mb": 49.69921875,
+    "triangles": 18684,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 3323395.1432268973,
+    "area": 283422.66048893426,
+    "volume_off_reference": 0.0024545213400695427,
+    "area_off_reference": 0.006172350421017491,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 1.2345281249549834e-16,
+     "p95": 0.006396511738927556,
+     "worst": 0.009975235623415157
+    },
+    "distance_from_reference": {
+     "median": 1.488989718578809e-16,
+     "p95": 0.0064445670129144594,
+     "worst": 0.010144119484429419
+    },
+    "distance_worst": 0.010144119484429419,
+    "distance_p95": 0.0064445670129144594,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 0.6356077999807894,
+    "peak_mb": 65.09375,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "loss",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_07_asme1_ap242-e2",
+   "file": "nist/files/nist_ftc_07_asme1_ap242-e2.stp",
+   "bytes": 1478375,
+   "exact": null,
+   "reference": {
+    "triangles": 7955706,
+    "volume": 1726284.982781558,
+    "area": 391372.248001973,
+    "diagonal": 406.401582134244,
+    "open_edges": 0,
+    "kernel_volume": 1726244.13359889,
+    "kernel_area": 391371.23808786756,
+    "solids": 1,
+    "faces": 304,
+    "level": {
+     "largest_triangle_share": 80,
+     "steps_per_circle": 48,
+     "smallest_triangle_share": 5000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 4.618610699981218,
+    "peak_mb": 71.09375,
+    "triangles": 23842,
+    "open_edges": 7,
+    "watertight": "fail",
+    "volume": 1726234.7318889208,
+    "area": 391387.88410218776,
+    "volume_off_reference": 0.002910926824858801,
+    "area_off_reference": 0.003995199019490157,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 2.5782132775308816e-07,
+     "p95": 0.00028037565937451644,
+     "worst": 0.008117698201301374
+    },
+    "distance_from_reference": {
+     "median": 2.654219837464085e-07,
+     "p95": 0.0003362806986970893,
+     "worst": 0.009309424954328446
+    },
+    "distance_worst": 0.009309424954328446,
+    "distance_p95": 0.0003362806986970893,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 5.728756600001361,
+    "peak_mb": 126.29296875,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_07_asme1_rd",
+   "file": "nist/files/nist_ftc_07_asme1_rd.stp",
+   "bytes": 402531,
+   "exact": null,
+   "reference": {
+    "failed": "Identical points in triangulation: increase element size or Mesh.RandomFactor"
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.6485105000028852,
+    "peak_mb": 52.20703125,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 104.88801609998336,
+    "peak_mb": 719.515625,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_08_asme1_ap242-e1-tg",
+   "file": "nist/files/nist_ftc_08_asme1_ap242-e1-tg.stp",
+   "bytes": 2120356,
+   "exact": null,
+   "reference": {
+    "failed": "exception: access violation reading 0x0000000000000000"
+   },
+   "ours": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "This STEP file uses TESSELLATED_SHELL, which meshport can't read yet",
+    "refused": true,
+    "seconds": 0.22993339999811724,
+    "peak_mb": 42.4296875,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "No surfaces found in this CAD file",
+    "refused": true,
+    "seconds": 0.4069718999962788,
+    "peak_mb": 71.79296875,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_08_asme1_ap242-e2",
+   "file": "nist/files/nist_ftc_08_asme1_ap242-e2.stp",
+   "bytes": 4722264,
+   "exact": null,
+   "reference": {
+    "triangles": 5245428,
+    "volume": 503631.73305098497,
+    "area": 191703.39698933973,
+    "diagonal": 386.03960444759883,
+    "open_edges": 0,
+    "kernel_volume": 503633.0205733964,
+    "kernel_area": 191705.9406198343,
+    "solids": 1,
+    "faces": 247,
+    "level": {
+     "largest_triangle_share": 120,
+     "steps_per_circle": 72,
+     "smallest_triangle_share": 10000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.8730580999981612,
+    "peak_mb": 58.60546875,
+    "triangles": 6826,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 503603.1561956976,
+    "area": 191661.46661032274,
+    "volume_off_reference": 0.005674157010370576,
+    "area_off_reference": 0.021872527913173043,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.00472179319970964,
+     "worst": 0.009098538033582607
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.004666283785523993,
+     "worst": 0.008872578745436479
+    },
+    "distance_worst": 0.009098538033582607,
+    "distance_p95": 0.00472179319970964,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 14.02664840000216,
+    "peak_mb": 164.81640625,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_08_asme1_rc",
+   "file": "nist/files/nist_ftc_08_asme1_rc.stp",
+   "bytes": 450741,
+   "exact": null,
+   "reference": {
+    "triangles": 5251644,
+    "volume": 503591.03173197067,
+    "area": 191685.31525701054,
+    "diagonal": 386.0220329821232,
+    "open_edges": 0,
+    "kernel_volume": 503592.1753531928,
+    "kernel_area": 191687.8729441294,
+    "solids": 1,
+    "faces": 270,
+    "level": {
+     "largest_triangle_share": 120,
+     "steps_per_circle": 72,
+     "smallest_triangle_share": 10000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.9663384000014048,
+    "peak_mb": 51.8359375,
+    "triangles": 7406,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 503559.97631359525,
+    "area": 191645.80787162005,
+    "volume_off_reference": 0.006166793373703819,
+    "area_off_reference": 0.020610543555472288,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.004647236194964133,
+     "worst": 0.009390854017917777
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.0044413131825142066,
+     "worst": 0.009966735913477314
+    },
+    "distance_worst": 0.009966735913477314,
+    "distance_p95": 0.004647236194964133,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 3.597980999998981,
+    "peak_mb": 118.28515625,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_09_asme1_ap242-e1",
+   "file": "nist/files/nist_ftc_09_asme1_ap242-e1.stp",
+   "bytes": 6109836,
+   "exact": null,
+   "reference": {
+    "triangles": 1842132,
+    "volume": 136447.65776178986,
+    "area": 96616.15278023794,
+    "diagonal": 338.17722433740255,
+    "open_edges": 0,
+    "kernel_volume": 136445.10523000322,
+    "kernel_area": 96614.2340516385,
+    "solids": 1,
+    "faces": 158,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.7957970999996178,
+    "peak_mb": 61.23046875,
+    "triangles": 4756,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 136491.37441395043,
+    "area": 96637.73012198425,
+    "volume_off_reference": 0.03203913711504605,
+    "area_off_reference": 0.022333058319332622,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 1.3131848566093578e-16,
+     "worst": 0.009432252593778846
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 2.6263697132187156e-15,
+     "worst": 0.009465556330234649
+    },
+    "distance_worst": 0.009465556330234649,
+    "distance_p95": 2.6263697132187156e-15,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 3.5803157000045758,
+    "peak_mb": 112.015625,
+    "triangles": 125686,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 136487.5726815793,
+    "area": 96647.77189988847,
+    "volume_off_reference": 0.02925291679182018,
+    "area_off_reference": 0.03272653561609386,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 1.3131848566093578e-16,
+     "worst": 0.020995335755298022
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 2.6263697132187156e-16,
+     "worst": 0.01925568107087987
+    },
+    "distance_worst": 0.020995335755298022,
+    "distance_p95": 2.6263697132187156e-16,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "tie",
+    "area_off_reference": "win",
+    "distance_p95": "tie",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_09_asme1_rd",
+   "file": "nist/files/nist_ftc_09_asme1_rd.stp",
+   "bytes": 263916,
+   "exact": null,
+   "reference": {
+    "triangles": 1838884,
+    "volume": 136447.65784142102,
+    "area": 96616.15265259384,
+    "diagonal": 338.17722433740255,
+    "open_edges": 0,
+    "kernel_volume": 136445.10482466174,
+    "kernel_area": 96614.23380062745,
+    "solids": 1,
+    "faces": 158,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.7432607000228018,
+    "peak_mb": 47.453125,
+    "triangles": 4756,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 136491.37431719995,
+    "area": 96637.73013137824,
+    "volume_off_reference": 0.03203900782946077,
+    "area_off_reference": 0.022333200186500205,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 1.3131848566093578e-16,
+     "worst": 0.009164437152802624
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 2.1010957705749724e-15,
+     "worst": 0.008809969773354107
+    },
+    "distance_worst": 0.009164437152802624,
+    "distance_p95": 2.1010957705749724e-15,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 3.14846349999425,
+    "peak_mb": 104.65625,
+    "triangles": 126874,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 136487.53363440718,
+    "area": 96647.77962542817,
+    "volume_off_reference": 0.029224241454187422,
+    "area_off_reference": 0.03273466389005833,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 1.3131848566093578e-16,
+     "worst": 0.015689138614072517
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 1.857123834119922e-16,
+     "worst": 0.01849078780340462
+    },
+    "distance_worst": 0.01849078780340462,
+    "distance_p95": 1.857123834119922e-16,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "tie",
+    "area_off_reference": "win",
+    "distance_p95": "tie",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_10_asme1_ap242-e2",
+   "file": "nist/files/nist_ftc_10_asme1_ap242-e2.stp",
+   "bytes": 1879881,
+   "exact": null,
+   "reference": {
+    "triangles": 6510282,
+    "volume": 188325.55386815112,
+    "area": 48529.30877554482,
+    "diagonal": 177.6231966833161,
+    "open_edges": 0,
+    "kernel_volume": 188318.0702712063,
+    "kernel_area": 48531.22834452371,
+    "solids": 1,
+    "faces": 264,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 6.140164000011282,
+    "peak_mb": 90.96875,
+    "triangles": 48728,
+    "open_edges": 16,
+    "watertight": "fail",
+    "volume": 188399.5295156024,
+    "area": 48974.870650777826,
+    "volume_off_reference": 0.039280727406255204,
+    "area_off_reference": 0.9181294489352688,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 2.5001757548696074e-16,
+     "p95": 0.007272029740156145,
+     "worst": 0.3207567691095445
+    },
+    "distance_from_reference": {
+     "median": 2.000140603895686e-15,
+     "p95": 0.0070923401659306945,
+     "worst": 0.07040910285379842
+    },
+    "distance_worst": 0.3207567691095445,
+    "distance_p95": 0.007272029740156145,
+    "distance_check": "fail"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 3.533391400007531,
+    "peak_mb": 99.828125,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "loss",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_10_asme1_rb",
+   "file": "nist/files/nist_ftc_10_asme1_rb.stp",
+   "bytes": 323601,
+   "exact": null,
+   "reference": {
+    "triangles": 6621086,
+    "volume": 188324.74913569575,
+    "area": 48529.44627134317,
+    "diagonal": 177.6231966833161,
+    "open_edges": 0,
+    "kernel_volume": 188318.0666989932,
+    "kernel_area": 48531.23308221567,
+    "solids": 1,
+    "faces": 214,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 2.0375235000101384,
+    "peak_mb": 62.609375,
+    "triangles": 26220,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 188379.48713988706,
+    "area": 48525.536960542464,
+    "volume_off_reference": 0.029065751815695744,
+    "area_off_reference": 0.008055543800869164,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 3.966936656380904e-16,
+     "p95": 0.008052154968845836,
+     "worst": 0.009519578103015656
+    },
+    "distance_from_reference": {
+     "median": 2.000140603895686e-15,
+     "p95": 0.008006088561798186,
+     "worst": 0.009438608900371818
+    },
+    "distance_worst": 0.009519578103015656,
+    "distance_p95": 0.008052154968845836,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 15.346518999984255,
+    "peak_mb": 120.6953125,
+    "triangles": 406350,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 188433.13170978322,
+    "area": 48502.15495672713,
+    "volume_off_reference": 0.057550892585753764,
+    "area_off_reference": 0.056236608312916776,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 5.000351509739215e-16,
+     "p95": 0.01476394964925794,
+     "worst": 0.04150357190898997
+    },
+    "distance_from_reference": {
+     "median": 5.000351509739215e-16,
+     "p95": 0.014996136439013959,
+     "worst": 0.046098390994951374
+    },
+    "distance_worst": 0.046098390994951374,
+    "distance_p95": 0.014996136439013959,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "win",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_11_asme1_ap242-e2",
+   "file": "nist/files/nist_ftc_11_asme1_ap242-e2.stp",
+   "bytes": 1946454,
+   "exact": null,
+   "reference": {
+    "triangles": 8229228,
+    "volume": 5134.269890617136,
+    "area": 5473.343347650512,
+    "diagonal": 89.14594774862175,
+    "open_edges": 0,
+    "kernel_volume": 5135.058392239693,
+    "kernel_area": 5473.599136993475,
+    "solids": 1,
+    "faces": 42,
+    "level": {
+     "largest_triangle_share": 80,
+     "steps_per_circle": 48,
+     "smallest_triangle_share": 5000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.7640650999965146,
+    "peak_mb": 52.05078125,
+    "triangles": 12438,
+    "open_edges": 12,
+    "watertight": "fail",
+    "volume": 5130.330519589197,
+    "area": 5472.161454738178,
+    "volume_off_reference": 0.07672699550014597,
+    "area_off_reference": 0.02159361905994807,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.007478171493577802,
+     "worst": 0.0189728232767222
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.0074177924243780625,
+     "worst": 0.017626561476202507
+    },
+    "distance_worst": 0.0189728232767222,
+    "distance_p95": 0.007478171493577802,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 255.34925110000768,
+    "peak_mb": 3012.20703125,
+    "triangles": 4434320,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 5132.153335053649,
+    "area": 5472.56502616154,
+    "volume_off_reference": 0.041224080708243516,
+    "area_off_reference": 0.014220220430834589,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.004396723376827825,
+     "worst": 0.02583512922562151
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.004177744378755952,
+     "worst": 0.02592557039884529
+    },
+    "distance_worst": 0.02592557039884529,
+    "distance_p95": 0.004396723376827825,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "loss",
+    "area_off_reference": "loss",
+    "distance_p95": "loss",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_ftc_11_asme1_rb",
+   "file": "nist/files/nist_ftc_11_asme1_rb.stp",
+   "bytes": 7634,
+   "exact": null,
+   "reference": {
+    "triangles": 767198,
+    "volume": 5128.918936291778,
+    "area": 5474.321007575796,
+    "diagonal": 89.14594774862175,
+    "open_edges": 0,
+    "kernel_volume": 5129.38613642268,
+    "kernel_area": 5474.478682976481,
+    "solids": 1,
+    "faces": 6,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.5606031999923289,
+    "peak_mb": 44.9296875,
+    "triangles": 10552,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 5124.640877871435,
+    "area": 5472.84512888159,
+    "volume_off_reference": 0.08341052907020416,
+    "area_off_reference": 0.02696003197772361,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.007949133113508847,
+     "worst": 0.010768533598486073
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.008036468091554366,
+     "worst": 0.011515069348405972
+    },
+    "distance_worst": 0.011515069348405972,
+    "distance_p95": 0.008036468091554366,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.388221400004113,
+    "peak_mb": 72.8671875,
+    "triangles": 45696,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 5121.3359529130685,
+    "area": 5471.767948372833,
+    "volume_off_reference": 0.1478475965968728,
+    "area_off_reference": 0.04663700209449833,
+    "volume_check": "fail",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.010030338964700987,
+     "worst": 0.029174307986745317
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.01002057605326517,
+     "worst": 0.028582541507699837
+    },
+    "distance_worst": 0.029174307986745317,
+    "distance_p95": 0.010030338964700987,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "win",
+    "area_off_reference": "win",
+    "distance_p95": "tie",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_stc_06_asme1_ap242-e3",
+   "file": "nist/files/nist_stc_06_asme1_ap242-e3.stp",
+   "bytes": 1006401,
+   "exact": null,
+   "reference": {
+    "triangles": 3508050,
+    "volume": 3323470.504536358,
+    "area": 283404.14696925436,
+    "diagonal": 404.7177242407126,
+    "open_edges": 0,
+    "kernel_volume": 3323540.5202939305,
+    "kernel_area": 283414.4516587075,
+    "solids": 1,
+    "faces": 144,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.1289780999941286,
+    "peak_mb": 55.75390625,
+    "triangles": 18862,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 3323416.700967761,
+    "area": 283352.35658804537,
+    "volume_off_reference": 0.0016188971294769337,
+    "area_off_reference": 0.018274390746516517,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.006233121967652732,
+     "worst": 0.010039292529116119
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.006328906804070726,
+     "worst": 0.011581239162234297
+    },
+    "distance_worst": 0.011581239162234297,
+    "distance_p95": 0.006328906804070726,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 0.7201661000144668,
+    "peak_mb": 73.75,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "loss",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_stc_07_asme1_ap242-e3",
+   "file": "nist/files/nist_stc_07_asme1_ap242-e3.stp",
+   "bytes": 1945387,
+   "exact": null,
+   "reference": {
+    "failed": "no reference"
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 2.893180000013672,
+    "peak_mb": 63.0,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "",
+    "refused": true,
+    "seconds": 0.5745760000136215,
+    "peak_mb": null,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "loss",
+    "peak_mb": "not tested"
+   }
+  },
+  {
+   "part": "nist_stc_08_asme1_ap242-e3",
+   "file": "nist/files/nist_stc_08_asme1_ap242-e3.stp",
+   "bytes": 2251152,
+   "exact": null,
+   "reference": {
+    "triangles": 5246740,
+    "volume": 503591.04543475993,
+    "area": 191685.31491769262,
+    "diagonal": 386.0220329821232,
+    "open_edges": 0,
+    "kernel_volume": 503592.1779584316,
+    "kernel_area": 191687.87243287027,
+    "solids": 1,
+    "faces": 270,
+    "level": {
+     "largest_triangle_share": 120,
+     "steps_per_circle": 72,
+     "smallest_triangle_share": 10000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.9456094000197481,
+    "peak_mb": 55.6484375,
+    "triangles": 6862,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 503561.93447434023,
+    "area": 191643.0514612837,
+    "volume_off_reference": 0.0057806747525792805,
+    "area_off_reference": 0.022048353796466556,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 0.0046861246689257575,
+     "worst": 0.009272945642050287
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 0.004772412995333233,
+     "worst": 0.008774176163302484
+    },
+    "distance_worst": 0.009272945642050287,
+    "distance_p95": 0.004772412995333233,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 3.894063800020376,
+    "peak_mb": 122.4375,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_stc_09_asme1_ap242-e3",
+   "file": "nist/files/nist_stc_09_asme1_ap242-e3.stp",
+   "bytes": 5287678,
+   "exact": null,
+   "reference": {
+    "triangles": 1834070,
+    "volume": 136447.67437585685,
+    "area": 96616.1504435087,
+    "diagonal": 338.17722433740255,
+    "open_edges": 0,
+    "kernel_volume": 136445.1047920751,
+    "kernel_area": 96614.23384183894,
+    "solids": 1,
+    "faces": 125,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 0.7563818999915384,
+    "peak_mb": 58.08203125,
+    "triangles": 4752,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 136490.9811939982,
+    "area": 96637.79863802147,
+    "volume_off_reference": 0.03173877337186978,
+    "area_off_reference": 0.0224063931479365,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 1.3131848566093578e-16,
+     "worst": 0.009497494501110376
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 4.202191541149945e-15,
+     "worst": 0.00935153433581659
+    },
+    "distance_worst": 0.009497494501110376,
+    "distance_p95": 4.202191541149945e-15,
+    "distance_check": "pass"
+   },
+   "gmsh": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 3.489426599990111,
+    "peak_mb": 113.53125,
+    "triangles": 127238,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 136488.22552905077,
+    "area": 96647.69527202183,
+    "volume_off_reference": 0.02971919703242783,
+    "area_off_reference": 0.03264964332394104,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 0.0,
+     "p95": 1.3131848566093578e-16,
+     "worst": 0.022530918617960943
+    },
+    "distance_from_reference": {
+     "median": 0.0,
+     "p95": 5.252739426437431e-16,
+     "worst": 0.02163293115649346
+    },
+    "distance_worst": 0.022530918617960943,
+    "distance_p95": 5.252739426437431e-16,
+    "distance_check": "pass"
+   },
+   "versus": {
+    "volume_off_reference": "tie",
+    "area_off_reference": "win",
+    "distance_p95": "tie",
+    "distance_worst": "win",
+    "triangles": "win",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  },
+  {
+   "part": "nist_stc_10_asme1_ap242-e2",
+   "file": "nist/files/nist_stc_10_asme1_ap242-e2.stp",
+   "bytes": 4875056,
+   "exact": null,
+   "reference": {
+    "triangles": 11397398,
+    "volume": 188319.32532670393,
+    "area": 48484.92534136176,
+    "diagonal": 177.62319762258056,
+    "open_edges": 0,
+    "kernel_volume": 188312.81311697516,
+    "kernel_area": 48486.46282635302,
+    "solids": 1,
+    "faces": 256,
+    "level": {
+     "largest_triangle_share": 200,
+     "steps_per_circle": 100,
+     "smallest_triangle_share": 20000
+    }
+   },
+   "ours": {
+    "opened": true,
+    "exit_codes": [
+     0,
+     0,
+     0
+    ],
+    "seconds": 1.824992799985921,
+    "peak_mb": 71.94921875,
+    "triangles": 25344,
+    "open_edges": 0,
+    "watertight": "pass",
+    "volume": 188376.65898602686,
+    "area": 48476.38890036841,
+    "volume_off_reference": 0.03044491542409024,
+    "area_off_reference": 0.01760638163976154,
+    "volume_check": "pass",
+    "exact_check": "not tested",
+    "distance_to_reference": {
+     "median": 9.670569803025977e-15,
+     "p95": 0.008035127477242296,
+     "worst": 0.12585798476141905
+    },
+    "distance_from_reference": {
+     "median": 1.2326207580638008e-14,
+     "p95": 0.008002267556141161,
+     "worst": 0.01742371322800164
+    },
+    "distance_worst": 0.12585798476141905,
+    "distance_p95": 0.008035127477242296,
+    "distance_check": "fail"
+   },
+   "gmsh": {
+    "opened": false,
+    "exit_codes": [
+     3,
+     3,
+     3
+    ],
+    "reason": "The 1D mesh seems not to be forming a closed loop",
+    "refused": true,
+    "seconds": 1.9689547000161838,
+    "peak_mb": 95.28125,
+    "watertight": "not tested",
+    "volume_check": "not tested",
+    "exact_check": "not tested",
+    "distance_check": "not tested"
+   },
+   "versus": {
+    "volume_off_reference": "not tested",
+    "area_off_reference": "not tested",
+    "distance_p95": "not tested",
+    "distance_worst": "not tested",
+    "triangles": "not tested",
+    "seconds": "win",
+    "peak_mb": "win"
+   }
+  }
+ ]
+}

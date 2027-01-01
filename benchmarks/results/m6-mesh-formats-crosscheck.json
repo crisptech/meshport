@@ -1,0 +1,4694 @@
+{
+ "sphere-1k.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1k.tm-ascii.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 2.272544991077652e-08
+   }
+  }
+ },
+ "sphere-1k.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1k.tm-ascii.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1k.tm.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1k.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.7755575615628914e-17,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.7755575615628914e-17,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1k.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.1258544868896223e-08,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.1258544868896223e-08,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1k.mp.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-1k.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1000,
+     1000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-1k.tm-ascii.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1000,
+     1000
+    ],
+    "same_triangles": true,
+    "largest_difference": 2.4892155892075607e-08
+   }
+  }
+ },
+ "knot-1k.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1000,
+     1000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-1k.tm-ascii.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1000,
+     1000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-1k.tm.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1000,
+     1000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-1k.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1000,
+     1000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-1k.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.48921511181166e-08,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1000,
+    1000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.48921511181166e-08,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1000,
+     1000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1k.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     996,
+     996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1k.tm-ascii.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     996,
+     996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1k.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     996,
+     996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1k.tm-ascii.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     996,
+     996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1k.tm.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     996,
+     996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1k.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     996,
+     996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1k.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    996,
+    996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     996,
+     996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-100k.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99224,
+     99224
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-100k.tm-ascii.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99224,
+     99224
+    ],
+    "same_triangles": true,
+    "largest_difference": 2.3827172124235574e-08
+   }
+  }
+ },
+ "sphere-100k.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99224,
+     99224
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-100k.tm-ascii.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99224,
+     99224
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-100k.tm.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99224,
+     99224
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-100k.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99224,
+     99224
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-100k.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "matched_by_nearest": true,
+   "largest_difference": 2.3806762727840436e-08,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "matched_by_nearest": true,
+   "largest_difference": 2.3806762727840436e-08,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99224,
+     99224
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-100k.mp.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99224,
+    99224
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99224,
+     99224
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-100k.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     100000,
+     100000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-100k.tm-ascii.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     100000,
+     100000
+    ],
+    "same_triangles": true,
+    "largest_difference": 3.0976492371159736e-08
+   }
+  }
+ },
+ "knot-100k.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     100000,
+     100000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-100k.tm-ascii.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     100000,
+     100000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-100k.tm.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     100000,
+     100000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-100k.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     100000,
+     100000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-100k.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "matched_by_nearest": true,
+   "largest_difference": 3.1032781788731256e-08,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "matched_by_nearest": true,
+   "largest_difference": 3.1032781788731256e-08,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     100000,
+     100000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-100k.mp.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    100000,
+    100000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     100000,
+     100000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-100k.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99996,
+     99996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-100k.tm-ascii.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99996,
+     99996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-100k.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99996,
+     99996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-100k.tm-ascii.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99996,
+     99996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-100k.tm.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99996,
+     99996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-100k.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99996,
+     99996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-100k.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99996,
+     99996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-100k.mp.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    99996,
+    99996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     99996,
+     99996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1m.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     998000,
+     998000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1m.tm-ascii.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     998000,
+     998000
+    ],
+    "same_triangles": true,
+    "largest_difference": 2.3835102225255866e-08
+   }
+  }
+ },
+ "sphere-1m.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     998000,
+     998000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1m.tm-ascii.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     998000,
+     998000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1m.tm.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     998000,
+     998000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1m.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 5.551115123125783e-17,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     998000,
+     998000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1m.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "matched_by_nearest": true,
+   "largest_difference": 2.382812497314646e-08,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "matched_by_nearest": true,
+   "largest_difference": 2.382812497314646e-08,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     998000,
+     998000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "sphere-1m.mp.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    998000,
+    998000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     998000,
+     998000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-1m.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999824,
+    999824
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999824,
+    999824
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     999824,
+     999824
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-1m.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999824,
+    999824
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999824,
+    999824
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     999824,
+     999824
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "knot-1m.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999824,
+    999824
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999824,
+    999824
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     999824,
+     999824
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1m.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999996,
+    999996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999996,
+    999996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     999996,
+     999996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1m.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999996,
+    999996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999996,
+    999996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     999996,
+     999996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "pieces-1m.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999996,
+    999996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    999996,
+    999996
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     999996,
+     999996
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "parts.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    4,
+    4
+   ],
+   "triangles": [
+    1024,
+    1024
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    4,
+    4
+   ],
+   "triangles": [
+    1024,
+    1024
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 6.938893903907228e-18,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     4,
+     4
+    ],
+    "triangles": [
+     1024,
+     1024
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "parts.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1024,
+    1024
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 4.1718535404022816e-08,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1024,
+    1024
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 4.1718535404022816e-08,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1024,
+     1024
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "parts.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1024,
+    1024
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1024,
+    1024
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1024,
+     1024
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "parts.tm.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1024,
+    1024
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1024,
+    1024
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.220446049250313e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1024,
+     1024
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "mirrored-1k.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    2,
+    2
+   ],
+   "triangles": [
+    2000,
+    2000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    2,
+    2
+   ],
+   "triangles": [
+    2000,
+    2000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     2,
+     2
+    ],
+    "triangles": [
+     2000,
+     2000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "mirrored-100k.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    2,
+    2
+   ],
+   "triangles": [
+    200000,
+    200000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    2,
+    2
+   ],
+   "triangles": [
+    200000,
+    200000
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.1102230246251565e-16,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     2,
+     2
+    ],
+    "triangles": [
+     200000,
+     200000
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "vertex-colours.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "vertex-colours.tm.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "vertex-colours.tm.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.7755575615628914e-17,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.7755575615628914e-17,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "vertex-colours.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.1258544868896223e-08,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.1258544868896223e-08,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "uv.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "uv.tm.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.1258544868896223e-08,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    960,
+    960
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 2.1258544868896223e-08,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     960,
+     960
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "cloud.tm.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    0,
+    0
+   ],
+   "points": [
+    5000,
+    5000
+   ],
+   "same_triangles": true,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    0,
+    0
+   ],
+   "points": [
+    5000,
+    5000
+   ],
+   "same_triangles": true,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     0,
+     0
+    ],
+    "same_triangles": true,
+    "largest_difference": null
+   }
+  }
+ },
+ "cloud.tm-ascii.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    0,
+    0
+   ],
+   "points": [
+    5000,
+    5000
+   ],
+   "same_triangles": true,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    0,
+    0
+   ],
+   "points": [
+    5000,
+    5000
+   ],
+   "same_triangles": true,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     0,
+     0
+    ],
+    "same_triangles": true,
+    "largest_difference": null
+   }
+  }
+ },
+ "edge/stl-ascii-two-solids.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    2,
+    2
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     2,
+     1
+    ],
+    "triangles": [
+     24,
+     24
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/stl-binary.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     24,
+     24
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/stl-solid-header-binary.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     24,
+     24
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/stl-trailing-bytes.stl": {
+  "exit_code": 0,
+  "trimesh_error": "ModuleNotFoundError: No module named 'charset_normalizer'",
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     24,
+     24
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/stl-colour-viscam.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     24,
+     24
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/stl-colour-magics.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    24,
+    24
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     24,
+     24
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/stl-ascii-crlf-tabs.stl": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    12,
+    12
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    12,
+    12
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     12,
+     12
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/ply-ascii-extra.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    3,
+    3
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    3,
+    3
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     3,
+     3
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/ply-binary_little_endian.ply": {
+  "exit_code": 0,
+  "trimesh_error": "ValueError: PLY is unexpected length!",
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    3,
+    3
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     3,
+     3
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/ply-binary_big_endian.ply": {
+  "exit_code": 0,
+  "trimesh_error": "ValueError: PLY is unexpected length!",
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    3,
+    3
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     3,
+     3
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/ply-point-cloud.ply": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    0,
+    0
+   ],
+   "points": [
+    4,
+    4
+   ],
+   "same_triangles": true,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    0,
+    0
+   ],
+   "points": [
+    4,
+    4
+   ],
+   "same_triangles": true,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     0,
+     0
+    ],
+    "same_triangles": true,
+    "largest_difference": null
+   }
+  }
+ },
+ "edge/off-face-colours.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    3,
+    3
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    3,
+    3
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     3,
+     3
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/off-coff.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    3,
+    3
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    3,
+    3
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     3,
+     3
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/off-noff.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1,
+    1
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1,
+    1
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1,
+     1
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/off-header-on-one-line.off": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1,
+    1
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    1,
+    1
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     1,
+     1
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/3mf-everything.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    4,
+    4
+   ],
+   "triangles": [
+    48,
+    48
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    4,
+    4
+   ],
+   "triangles": [
+    48,
+    48
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     4,
+     4
+    ],
+    "triangles": [
+     48,
+     48
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/3mf-production-path.3mf": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    12,
+    12
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true
+  },
+  "written_back": {
+   "parts": [
+    1,
+    1
+   ],
+   "triangles": [
+    12,
+    12
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 0.0,
+   "same_points": true,
+   "agree": true,
+   "meshport_again": {
+    "parts": [
+     1,
+     1
+    ],
+    "triangles": [
+     12,
+     12
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/dae-z_up.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    3,
+    4
+   ],
+   "triangles": [
+    6,
+    6
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.0927847086992568e-08,
+   "same_points": true,
+   "agree": false
+  },
+  "written_back": {
+   "parts": [
+    3,
+    4
+   ],
+   "triangles": [
+    6,
+    6
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 9.313225635132483e-09,
+   "same_points": true,
+   "agree": false,
+   "meshport_again": {
+    "parts": [
+     3,
+     3
+    ],
+    "triangles": [
+     6,
+     6
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ },
+ "edge/dae-y_up.dae": {
+  "exit_code": 0,
+  "read": {
+   "parts": [
+    3,
+    4
+   ],
+   "triangles": [
+    6,
+    6
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 1.0927847086992568e-08,
+   "same_points": true,
+   "agree": false
+  },
+  "written_back": {
+   "parts": [
+    3,
+    4
+   ],
+   "triangles": [
+    6,
+    6
+   ],
+   "points": [
+    0,
+    0
+   ],
+   "same_triangles": true,
+   "largest_difference": 9.313225635132483e-09,
+   "same_points": true,
+   "agree": false,
+   "meshport_again": {
+    "parts": [
+     3,
+     3
+    ],
+    "triangles": [
+     6,
+     6
+    ],
+    "same_triangles": true,
+    "largest_difference": 0.0
+   }
+  }
+ }
+}

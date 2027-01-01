@@ -12,7 +12,7 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
-__version__ = "0.5.0"
+__version__ = "0.6.0"
 
 from .scene import (
     Animation,
@@ -31,8 +31,12 @@ from .scene import (
 
 FORMATS = {"fbx": "FBX", "glb": "glTF binary", "gltf": "glTF", "3ds": "Autodesk 3DS",
            "usd": "USD", "usda": "USD text", "usdc": "USD binary", "usdz": "USD package", "abc": "Alembic",
-           "blend": "Blender (read only)", "obj": "Wavefront OBJ"}
+           "blend": "Blender (read only)", "obj": "Wavefront OBJ", "step": "STEP (read only)", "stp": "STEP (read only)",
+           "brep": "OpenCASCADE BREP (read only)", "brp": "OpenCASCADE BREP (read only)", "igs": "IGES (read only)",
+           "iges": "IGES (read only)", "stl": "STL", "3mf": "3D Manufacturing Format", "ply": "PLY",
+           "off": "OFF", "dae": "COLLADA"}
 _USD = ("usd", "usda", "usdc", "usdz")
+_CAD = ("step", "stp", "brep", "brp", "igs", "iges")  # exact shapes, made into triangles as closely as the detail asked for
 
 __all__ = ["FORMATS", "Animation", "Channel", "Image", "Light", "Material", "Mesh", "MeshportError", "Morph", "Node", "Scene",
            "Skin", "TextureSampler", "__version__", "load", "read", "save", "write"]
@@ -61,6 +65,30 @@ def _module(fmt: str):
     if fmt == "obj":
         from . import obj
         return obj
+    if fmt in ("step", "stp"):
+        from . import step
+        return step
+    if fmt in ("brep", "brp"):
+        from . import brep
+        return brep
+    if fmt in ("igs", "iges"):
+        from . import iges
+        return iges
+    if fmt == "stl":
+        from . import stl
+        return stl
+    if fmt == "3mf":
+        from . import threemf
+        return threemf
+    if fmt == "ply":
+        from . import ply
+        return ply
+    if fmt == "off":
+        from . import off
+        return off
+    if fmt == "dae":
+        from . import dae
+        return dae
     raise MeshportError(f"meshport doesn't handle .{fmt} files (it handles {', '.join(FORMATS)})")
 
 
@@ -69,8 +97,19 @@ def _sniff(data: bytes) -> str | None:
         return "glb"
     if data[:20] == b"Kaydara FBX Binary  ":
         return "fbx"
+    from .stl import detect as stl
+    if len(data) >= 84 and 84 + 50 * int.from_bytes(data[80:84], "little") == len(data):  # binary STL: by its size
+        return "stl"
+    if data[:4] in (b"ply\n", b"ply\r"):
+        return "ply"
     if data[:2] == b"MM" and data[6:8] in (b"\x02\x00", b"==", b"\x00\xb0"):  # then version, editor or keyframer
         return "3ds"
+    if data[:64].lstrip(b"\xef\xbb\xbf \t\r\n").startswith(b"ISO-10303-21"):
+        return "step"
+    if b"CASCADE Topology V" in data[:512]:
+        return "brep"
+    if data[72:73] in (b"S", b"C", b"B") and data[73:80].strip().lstrip(b"0") == b"1":  # line 1 of an IGES file's first section
+        return "iges"
     if data[:5] == b"Ogawa":
         return "abc"
     if data[:7] == b"BLENDER":
@@ -83,6 +122,10 @@ def _sniff(data: bytes) -> str | None:
             head = None  # (zstd without a decompressor installed, for one: reading it says so)
         if head is None or head[:7] == b"BLENDER":
             return "blend"
+    if data[:4] == b"PK\x03\x04":
+        from .threemf import detect as three_mf
+        if three_mf(data):
+            return "3mf"
     from .usd import detect
     usd = detect(data)
     if usd:
@@ -92,22 +135,36 @@ def _sniff(data: bytes) -> str | None:
         return "fbx"
     if head.startswith(b"{") and b'"asset"' in data[:1 << 16]:
         return "gltf"
+    if head.startswith(b"<") and b"<COLLADA" in head:
+        return "dae"
+    if stl(data):  # text STL
+        return "stl"
+    from .off import detect as off
+    if off(data):
+        return "off"
     from .obj import detect as obj
     if obj(data):
         return "obj"
     return None
 
 
-def read(data: bytes, fmt: str | None = None, base_dir: str | os.PathLike | None = None) -> Scene:
-    """Parse file bytes. The format is detected from the content when not given."""
+def read(data: bytes, fmt: str | None = None, base_dir: str | os.PathLike | None = None, detail: str | None = None) -> Scene:
+    """Parse file bytes. The format is detected from the content when not given. detail ("coarse",
+    "normal" or "fine"; normal when not given) is how closely the triangles made from a STEP, BREP or
+    IGES file follow its surfaces."""
     fmt = fmt or _sniff(data)
     if fmt is None:
         raise MeshportError("Couldn't tell what kind of 3D file this is")
-    return _module(fmt).read(data, base_dir)
+    mod = _module(fmt)
+    if detail is None:
+        return mod.read(data, base_dir)
+    if fmt.lower().lstrip(".") not in _CAD:
+        raise MeshportError("Detail is for STEP, BREP and IGES files: other files hold their triangles already")
+    return mod.read(data, base_dir, detail)
 
 
 def write(scene: Scene, fmt: str, ascii: bool = False) -> bytes:
-    """File bytes. 3DS and USD layers (other than .usdz) only name their textures: save()
+    """File bytes. 3DS, COLLADA and USD layers (other than .usdz) only name their textures: save()
     writes them next to the file. ascii=True writes FBX as text instead of binary."""
     fmt = fmt.lower().lstrip(".")
     if ascii and fmt != "fbx":
@@ -116,6 +173,12 @@ def write(scene: Scene, fmt: str, ascii: bool = False) -> bytes:
         raise MeshportError("OBJ is a set of files (.obj, .mtl, textures): write it with save()")
     if fmt == "blend":
         raise MeshportError("meshport reads .blend files but can't write them")
+    if fmt in ("step", "stp"):
+        raise MeshportError("meshport reads STEP files but can't write them")
+    if fmt in ("brep", "brp"):
+        raise MeshportError("meshport reads BREP files but can't write them")
+    if fmt in ("igs", "iges"):
+        raise MeshportError("meshport reads IGES files but can't write them")
     mod = _module(fmt)
     if fmt in ("glb", "gltf"):
         return mod.write(scene, binary=fmt == "glb")
@@ -126,17 +189,17 @@ def write(scene: Scene, fmt: str, ascii: bool = False) -> bytes:
     return mod.write(scene)
 
 
-def load(path: str | os.PathLike, fmt: str | None = None) -> Scene:
-    """Read a file. External textures are looked up next to it."""
+def load(path: str | os.PathLike, fmt: str | None = None, detail: str | None = None) -> Scene:
+    """Read a file. External textures are looked up next to it. detail: as for read()."""
     path = Path(path)
     data = path.read_bytes()
-    return read(data, fmt or _sniff(data) or path.suffix, path.parent)
+    return read(data, fmt or _sniff(data) or path.suffix, path.parent, detail)
 
 
 def save(scene: Scene, path: str | os.PathLike, fmt: str | None = None, ascii: bool = False) -> list[Path]:
     """Write a file; the format comes from the extension unless given. Returns every file
-    written (OBJ also writes a .mtl and textures next to it, 3DS its textures, and USD other
-    than .usdz its textures in a textures folder). ascii=True writes FBX as text."""
+    written (OBJ also writes a .mtl and textures next to it, 3DS and COLLADA their textures, and
+    USD other than .usdz its textures in a textures folder). ascii=True writes FBX as text."""
     path = Path(path)
     fmt = (fmt or path.suffix).lower().lstrip(".")
     if ascii and fmt != "fbx":
@@ -150,5 +213,14 @@ def save(scene: Scene, path: str | os.PathLike, fmt: str | None = None, ascii: b
     if fmt in _USD:
         from . import usd
         return usd.write_file(scene, path, "usdc" if fmt == "usd" else fmt)
+    if fmt == "stl":
+        from . import stl
+        return stl.write_file(scene, path)
+    if fmt == "3mf":
+        from . import threemf
+        return threemf.write_file(scene, path)
+    if fmt == "dae":
+        from . import dae
+        return dae.write_file(scene, path)
     path.write_bytes(write(scene, fmt, ascii))
     return [path]
