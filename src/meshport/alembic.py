@@ -872,6 +872,7 @@ def _bending(scene: Scene, animation) -> list[Node]:
 def write(scene: Scene) -> bytes:
     """Alembic has no skins or blend shapes: they're applied where they stand, and the meshes'
     nodes keep their animation; a mesh they bend over time gets its points every frame."""
+    scene.require_surface_meshes("Alembic")
     return _Writer().write(scene)
 
 

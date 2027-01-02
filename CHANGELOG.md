@@ -10,6 +10,7 @@ Newest first. Each entry is dated by when it landed.
 
 ### Fixed
 
+- 2027-01-02: glTF and GLB, FBX, USD and Alembic refuse point clouds rather than silently dropping their points, including scenes with both surfaces and clouds. No output files are written in this case.
 - OBJ files with a comment at the end of a vertex, texture coordinate, normal or face line are read whole. Contributed by [@0xDemigod](https://github.com/0xDemigod) in [#29](https://github.com/crisptech/meshport/pull/29).
 - Binary STL files keep each triangle's colour (VisCAM attribute bytes), so coloured parts no longer come back grey. Contributed by [@SatyaA27](https://github.com/SatyaA27) in [#31](https://github.com/crisptech/meshport/pull/31).
 - glTF and GLB keep the alpha cutoff of masked materials, so leaves and fences keep their cut-out edges. Contributed by [@piyushkumarr16](https://github.com/piyushkumarr16) in [#21](https://github.com/crisptech/meshport/pull/21).

@@ -621,6 +621,7 @@ def _merge_parts(name: str, parts: list) -> tuple[Mesh, tuple[np.ndarray, np.nda
 
 def write(scene: Scene, binary: bool = True) -> bytes:
     """GLB bytes (binary=True) or a self-contained .gltf JSON document."""
+    scene.require_surface_meshes("GLB" if binary else "glTF")
     doc, blob = _Writer(scene).build()
     if not binary:
         if blob:

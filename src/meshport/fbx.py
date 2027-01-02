@@ -793,6 +793,7 @@ def _flip_winding(sizes, corners, normals, colors, uvs):
 
 def write(scene: Scene, ascii: bool = False) -> bytes:
     """The scene as FBX 7.4 bytes, binary or ASCII, textures embedded."""
+    scene.require_surface_meshes("FBX")
     records = _Writer(scene).records()
     return write_ascii(records).encode("utf-8") if ascii else write_binary(records)
 

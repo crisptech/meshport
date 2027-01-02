@@ -544,6 +544,12 @@ class Scene:
                 seen.setdefault(id(node.mesh), node.mesh)
         return list(seen.values())
 
+    def require_surface_meshes(self, fmt: str) -> None:
+        """Refuse point clouds before a surface-only writer would discard them."""
+        for mesh in self.meshes:
+            if len(mesh.positions) and not len(mesh.face_sizes):
+                raise MeshportError(f"meshport can't write point clouds as {fmt} (mesh {mesh.name!r})")
+
     def bounds(self) -> np.ndarray | None:
         """World-space (2, 3) min/max over every mesh, or None for an empty scene."""
         lo, hi = [], []

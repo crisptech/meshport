@@ -2087,6 +2087,7 @@ def _crate_type(type_name: str) -> tuple[int, bool]:
 def write(scene: Scene, fmt: str = "usdz") -> bytes:
     """.usdz bytes (everything inside), or a .usda/.usdc/.usd layer (textures go next to it:
     use save())."""
+    scene.require_surface_meshes("USD")
     writer = _LayerWriter(scene)
     layer = writer.build()
     if fmt == "usda":
@@ -2102,6 +2103,7 @@ def write_file(scene: Scene, path: str | os.PathLike, fmt: str) -> list[Path]:
     if fmt == "usdz":
         path.write_bytes(write(scene, "usdz"))
         return [path]
+    scene.require_surface_meshes("USD")
     writer = _LayerWriter(scene)
     writer.folder = path.parent
     layer = writer.build()
